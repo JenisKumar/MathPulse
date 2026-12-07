@@ -49,11 +49,24 @@ def domain_match(person: dict, area: str | None) -> bool:
     return area in areas
 
 
+def load_review() -> dict[str, dict]:
+    """Human second-pass impact verdicts (data/review/impact_review.csv), keyed by claim_id.
+
+    Blank area/activity keep the LLM value; impact 'none' records "reviewed, no verdict".
+    """
+    path = DATA / "review" / "impact_review.csv"
+    if not path.exists():
+        return {}
+    return {r["claim_id"]: r for r in read_csv(path).fillna("").to_dict("records")}
+
+
 def run() -> dict:
     people = {r["person_id"]: r for r in read_csv(DATA / "people.csv").to_dict("records")}
     sources = {r["source_id"]: r for r in read_csv(DATA / "sources.csv").to_dict("records")}
     dm_points = config()["credibility"]["points"]["domain_match"]
     voices_in = read_jsonl(OUT / "voices_resolved.jsonl")
+    review = load_review()
+    n_overrides = 0
     voices, claims = [], []
     for v in voices_in:
         person, source = people[v["person_id"]], sources[v["source_id"]]
@@ -63,13 +76,23 @@ def run() -> dict:
         cls = effective_class(person)
         claim_ids = []
         for c in v["claims"]:
+            c = dict(c)
+            c["impact_source"] = "llm" if c.get("impact") else None
+            r = review.get(c["claim_id"])
+            if r and not c.get("impact"):
+                c["area"] = r["area"] or c.get("area")
+                c["activity"] = r["activity"] or c.get("activity")
+                if r["impact"] in ("impacted", "not_impacted"):
+                    c["impact"], c["explicitness"] = r["impact"], r["explicitness"] or "implicit"
+                    c["impact_source"] = "review"
+                    n_overrides += 1
             dm = domain_match(person, c.get("area"))
             cscore = score + (dm_points if dm else 0)
             claims.append({
                 "claim_id": c["claim_id"], "voice_id": v["voice_id"], "source_id": v["source_id"],
                 "person_id": v["person_id"], "quote": c["quote"], "char_start": c["char_start"],
                 "char_end": c["char_end"], "quote_check": c["quote_check"], "area": c.get("area"),
-                "activity": c.get("activity"), "impact": c.get("impact"), "explicitness": c.get("explicitness", "explicit"),
+                "activity": c.get("activity"), "impact": c.get("impact"), "impact_source": c.get("impact_source"), "explicitness": c.get("explicitness", "explicit"),
                 "domain_match": dm, "claim_score": cscore, "claim_tier": "primary" if primary else tier_of(cscore),
             })
             claim_ids.append(c["claim_id"])
@@ -85,4 +108,5 @@ def run() -> dict:
     write_jsonl(voices, OUT / "voices.jsonl")
     write_jsonl(claims, OUT / "claims.jsonl")
     tiers = {t: sum(1 for v in voices if v["tier"] == t) for t in ("High", "Medium", "Low", "primary")}
-    return stage_log("S5_score", len(voices_in), len(voices), 0, claims=len(claims), tiers=tiers)
+    return stage_log("S5_score", len(voices_in), len(voices), 0, claims=len(claims), tiers=tiers,
+                     review_overrides=n_overrides)

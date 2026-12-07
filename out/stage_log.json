@@ -44,7 +44,8 @@
       "Medium": 14,
       "Low": 15,
       "primary": 3
-    }
+    },
+    "review_overrides": 30
   },
   "S6_agree": {
     "stage": "S6_agree",
@@ -56,14 +57,14 @@
   "S7_aggregate": {
     "stage": "S7_aggregate",
     "in": 90,
-    "out": 38,
+    "out": 39,
     "dropped": 0,
-    "r2_rows": 38,
+    "r2_rows": 39,
     "r2_status": {
-      "impacted": 8,
+      "impacted": 9,
       "not_impacted": 0,
-      "contested": 3,
-      "insufficient": 6
+      "contested": 4,
+      "insufficient": 4
     }
   }
 }

@@ -33,12 +33,21 @@
       ]
     },
     {
-      "text": "Logic formal methods: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "text": "Logic formal methods: candidate investment area, credible voices agree it is impacted. 9 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "A05-V01-C1"
       ],
       "keys": [
         "area:logic_formal_methods"
+      ]
+    },
+    {
+      "text": "Applied computational: candidate investment area, credible voices agree it is impacted. 2 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "C11-V01-C1"
+      ],
+      "keys": [
+        "area:applied_computational"
       ]
     },
     {
@@ -51,7 +60,7 @@
       ]
     },
     {
-      "text": "Verification: candidate investment area, credible voices agree it is impacted. 12 High-tier sources say impacted, 0 say not.",
+      "text": "Verification: candidate investment area, credible voices agree it is impacted. 15 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "A05-V01-C1"
       ],
@@ -60,7 +69,7 @@
       ]
     },
     {
-      "text": "Publishing: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "text": "Publishing: candidate investment area, credible voices agree it is impacted. 8 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "A07-V02-C1"
       ],
@@ -69,7 +78,7 @@
       ]
     },
     {
-      "text": "Careers training: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "text": "Careers training: candidate investment area, credible voices agree it is impacted. 9 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "B14-V01-C4"
       ],
@@ -78,7 +87,7 @@
       ]
     },
     {
-      "text": "Number theory: contested among credible voices, fund verification research. 18 High-tier sources say impacted, 1 say not.",
+      "text": "Number theory: contested among credible voices, fund verification research. 19 High-tier sources say impacted, 3 say not.",
       "evidence_claim_ids": [
         "A14-V03-C1"
       ],
@@ -87,36 +96,45 @@
       ]
     },
     {
-      "text": "Whole field: contested among credible voices, fund verification research. 11 High-tier sources say impacted, 1 say not.",
+      "text": "Whole field: contested among credible voices, fund verification research. 16 High-tier sources say impacted, 1 say not.",
       "evidence_claim_ids": [
-        "B14-V01-C2"
+        "A13-V03-C1"
       ],
       "keys": [
         "area:whole_field"
       ]
     },
     {
-      "text": "Proof: contested among credible voices, fund verification research. 19 High-tier sources say impacted, 1 say not.",
+      "text": "Proof: contested among credible voices, fund verification research. 21 High-tier sources say impacted, 2 say not.",
       "evidence_claim_ids": [
         "A14-V03-C1"
       ],
       "keys": [
         "activity:proof"
       ]
+    },
+    {
+      "text": "Refereeing: contested among credible voices, fund verification research (thin evidence). 1 High-tier sources say impacted, 1 say not.",
+      "evidence_claim_ids": [
+        "B12-V01-C3"
+      ],
+      "keys": [
+        "activity:refereeing"
+      ]
     }
   ],
   "department": [
     {
-      "text": "Refereeing: status insufficient. 1 High-tier sources say impacted, 0 say not.",
+      "text": "Refereeing: status contested (thin evidence). 1 High-tier sources say impacted, 1 say not.",
       "evidence_claim_ids": [
-        "A09-V01-C3"
+        "B12-V01-C3"
       ],
       "keys": [
         "activity:refereeing"
       ]
     },
     {
-      "text": "Verification: status impacted. 12 High-tier sources say impacted, 0 say not.",
+      "text": "Verification: status impacted. 15 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "A05-V01-C1"
       ],
@@ -125,7 +143,7 @@
       ]
     },
     {
-      "text": "Publishing: status impacted. 7 High-tier sources say impacted, 0 say not.",
+      "text": "Publishing: status impacted. 8 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "A07-V02-C1"
       ],
@@ -143,7 +161,7 @@
       ]
     },
     {
-      "text": "Careers training: status impacted. 7 High-tier sources say impacted, 0 say not.",
+      "text": "Careers training: status impacted. 9 High-tier sources say impacted, 0 say not.",
       "evidence_claim_ids": [
         "B14-V01-C4"
       ],

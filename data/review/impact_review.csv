@@ -1,0 +1,71 @@
+claim_id,area,activity,impact,explicitness,reviewer,rationale
+A01-V01-C4,,,impacted,implicit,claude-code-review,Primary source states aim to enable further progress in mathematics (primary: excluded from R2)
+A02-V01-C2,,,none,,claude-code-review,Caveat that unformalised results may have errors; no claim about AI impact on verification
+A03-V01-C3,,,impacted,implicit,claude-code-review,"Describes the event as an end of one era and a dawn for science (primary: excluded from R2)"
+A03-V01-C5,,,none,,claude-code-review,About timing of the announcement; no area or activity impact
+A05-V01-C2,,,impacted,implicit,claude-code-review,Says nobody fully understands the AI proof: understanding proofs becomes new work
+A05-V01-C5,,,impacted,explicit,claude-code-review,Says AI gives new powerful tools to assist doing mathematics
+A06-V01-C1,,,impacted,implicit,claude-code-review,Expects mathematicians to study and use the released content
+A06-V01-C2,,,none,,claude-code-review,No area or activity impact stated
+A06-V02-C1,,,none,,claude-code-review,Approves of releasing results; a norm judgement not an impact claim
+A07-V04-C1,,,impacted,implicit,claude-code-review,States the release includes major advances
+A07-V05-C2,,,none,,claude-code-review,Fragment; no impact claim
+A09-V01-C2,,,none,,claude-code-review,Factual statement about the Leiden declaration
+A09-V01-C4,,,impacted,implicit,claude-code-review,Warns that AI companies may set the field's norms
+A10-V01-C2,,,none,,claude-code-review,Prediction that the proof will be simplified; no impact claim
+A11-V01-C1,,,none,,claude-code-review,Describes what formal proof checks; critical of understanding but no impact verdict
+A11-V01-C2,,,none,,claude-code-review,Criticises this proof for not explaining why; about one proof not the area
+A11-V02-C1,,,none,,claude-code-review,About soundness checks of the Lean code
+A12-V01-C2,,,impacted,implicit,claude-code-review,Expects the AI-assisted RH proof to be correct (number theory result)
+A12-V02-C1,,,none,,claude-code-review,Judges the write-up quality; no impact claim
+A12-V03-C1,,,impacted,implicit,claude-code-review,Credits an LLM set-up built to do mathematics (proof practice)
+A12-V04-C2,,,none,,claude-code-review,About timing; no impact claim
+A13-V03-C1,,,impacted,implicit,claude-code-review,Calls the event a historic moment for the field
+A13-V03-C2,,,none,,claude-code-review,Celebration; no area or activity impact
+A13-V03-C3,,,impacted,implicit,claude-code-review,Says much work is needed to understand the AI proof
+A13-V04-C1,,,impacted,implicit,claude-code-review,Describes the event as an end and a loss of a guiding problem
+A13-V05-C2,,,none,,claude-code-review,Journalist comment on AI benchmarks; no area impact
+A14-V01-C1,,,impacted,implicit,claude-code-review,Formal checking gives high confidence before human understanding
+A14-V01-C2,,,impacted,implicit,claude-code-review,Says major open problems have now fallen
+A14-V02-C1,,,impacted,explicit,claude-code-review,States a dramatic transformation in what is possible in mathematics
+A14-V02-C2,,,impacted,implicit,claude-code-review,Says reaching understanding of the proof will be long and difficult
+A15-V01-C1,,,impacted,implicit,claude-code-review,Proof exists only as unreadable Lean that people are translating back
+A15-V01-C3,,,impacted,explicit,claude-code-review,Says mathematics has a powerful new tool
+A15-V02-C4,,,none,,claude-code-review,About credit for the proof; no impact claim
+B01-V01-C2,,,none,,claude-code-review,Clarifies a list of open problems; no impact claim
+B02-V01-C3,,,none,,claude-code-review,Judges writing quality of AI papers; no impact claim
+B03-V01-C1,,,none,,claude-code-review,Criticism of the company; no area or activity
+B04-V01-C2,,,impacted,implicit,claude-code-review,Concern about calls to formalise everything quickly
+B05-V01-C2,,publishing,impacted,implicit,claude-code-review,Proposes a disclosure statement in articles (publishing practice)
+B06-V01-C3,,,none,,claude-code-review,About how OpenAI released incomplete formalisations
+B07-V01-C2,,,impacted,implicit,claude-code-review,Says digesting the proof will take time
+B08-V01-C1,whole_field,,impacted,implicit,claude-code-review,Describes a massive incursion on the mathematical landscape
+B08-V01-C2,,,impacted,implicit,claude-code-review,Says no one understands the proof yet
+B08-V01-C3,,,impacted,implicit,claude-code-review,Calls for shunning mathematicians who work for OpenAI (careers)
+B09-V01-C1,,,none,,claude-code-review,Hedge on correctness; no impact claim
+B09-V01-C2,,,none,,claude-code-review,About the release format; no impact claim
+B10-V01-C2,,,none,,claude-code-review,Defends releasing a proof not fully understood; norm judgement
+B10-V01-C4,,,impacted,implicit,claude-code-review,Adjusts the message to students in response to AI proving
+B10-V02-C1,,,none,,claude-code-review,Reported criticism of release; norm judgement
+B11-V01-C1,,,none,,claude-code-review,Factual statement of the announcement
+B11-V01-C2,,,none,,claude-code-review,Personal feelings; no area or activity
+B12-V01-C2,,,none,,claude-code-review,Argument about acknowledging AI firms; no impact claim
+B12-V01-C3,,,not_impacted,explicit,claude-code-review,"Refereeing criteria unchanged: validity and importance, as always (context: 'Is this really a new value system ... No')"
+B13-V01-C2,,,not_impacted,explicit,claude-code-review,Says knowing RH is true changes almost nothing; AI proofs of little benefit
+C01-V02-C2,,,none,,claude-code-review,Method advice for digesting proofs; no impact verdict
+C07-V01-C2,,,none,,claude-code-review,Society-level concern; no mathematical area or activity
+C08-V01-C1,,,none,,claude-code-review,Explicitly not a judgement of impact
+C12-V02-C1,,,impacted,implicit,claude-code-review,Expects the release to contain ideas humans find useful
+C12-V02-C2,,,impacted,implicit,claude-code-review,AI changes mathematics with costs and benefits
+C12-V03-C1,,,impacted,implicit,claude-code-review,Calls the matrix multiplication result shocking
+C12-V05-C1,,,none,,claude-code-review,General opinion; no impact claim
+C12-V05-C2,,,none,,claude-code-review,General opinion; no impact claim
+C13-V01-C2,,,none,,claude-code-review,Speculation on timing
+C13-V03-C1,,,none,,claude-code-review,About forum discussion
+C13-V03-C2,,,none,,claude-code-review,About forum discussion
+C13-V04-C1,,,none,,claude-code-review,Disputes a comment; no impact claim
+C14-V01-C2,,,none,,claude-code-review,Describes the output as unreadable; no impact verdict in the quote
+C14-V03-C1,,,none,,claude-code-review,Exclamation; no impact claim
+C14-V04-C1,,,none,,claude-code-review,Describes peer review as the bar; no claim that AI changes it
+C16-V01-C1,,,none,,claude-code-review,About funding priorities before AI
+C16-V01-C2,,,none,,claude-code-review,About grants before AI

@@ -23,9 +23,13 @@ quotes, sentiment and impact tags. Every number on the site traces back to a quo
 | High-tier mathematicians, **without COI voices** | 50 | +0.28 | |
 
 **R2, by distinct High-tier sources.**
-- **Impacted:** verification (12), publishing (7), careers & training (7), logic & formal methods (7), conjecture (3), combinatorics, analysis & PDE, geometry & topology (2 each).
-- **Contested:** proof (19 vs 1), number theory (18 vs 1), whole field (11 vs 1).
-- **Insufficient evidence:** refereeing, teaching, mathematics education.
+- **Impacted:** verification (15), logic & formal methods (9), careers & training (9), publishing (8), conjecture (3), combinatorics, analysis & PDE, geometry & topology, applied & computational (2 each).
+- **Contested:** proof (21 vs 2), number theory (19 vs 3), whole field (16 vs 1), refereeing (1 vs 1, thin).
+- **Insufficient evidence:** teaching, mathematics education, algebra, probability & statistics.
+
+Impact tags come from the LLM extraction plus a second-pass review of the 70 quotes it left untagged
+(`data/review/impact_review.csv`: 28 impacted, 2 not impacted, 40 no verdict, each with a rationale).
+Every claim carries `impact_source` (`llm` or `review`).
 
 The full tables, the drill-down and the decision brief are on the site. Corpus: 47 sources (45 with
 verified voices), 78 rejected with reasons, 76 people and organisations, 90 voices and 185 quotes, of

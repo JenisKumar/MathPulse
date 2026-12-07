@@ -100,6 +100,7 @@ class ClaimOut(BaseModel):
     area: Optional[str] = None
     activity: Optional[str] = None
     impact: Optional[str] = None
+    impact_source: Optional[Literal["llm", "review"]] = None
     explicitness: str
     domain_match: bool
     claim_score: int

@@ -103,6 +103,22 @@
           "default": null,
           "title": "Impact"
         },
+        "impact_source": {
+          "anyOf": [
+            {
+              "enum": [
+                "llm",
+                "review"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Impact Source"
+        },
         "explicitness": {
           "title": "Explicitness",
           "type": "string"
