@@ -1,0 +1,132 @@
+# MathPulse
+
+**An evidence-based read of how mathematicians react to AI-generated research mathematics.**
+HCLTech AI Hackathon · IIT Jodhpur · 07 December 2026 · use case *Future of Mathematics in the World of AI*.
+
+> *Do the credible voices say the same thing as the loud ones?* A research funder, a mathematics
+> department and an ed-tech company should invest on the former, not the latter.
+
+MathPulse analyses public commentary on **OpenAI's 06-Oct-2026 release of 722 AI-generated
+manuscripts** and **Levent Alpöge's 20-Nov-2026 claimed (G)RH proof**. It is an offline, reproducible
+pipeline plus a static website. The pipeline attributes every opinion to an identified person and scores
+credibility with a deterministic rubric. It uses an LLM only to *read*: to extract voices, verbatim
+quotes, sentiment and impact tags. Every number on the site traces back to a quote, a source and a person.
+
+## Results at code freeze
+
+| | n | mean sentiment (−2…+2) | 90% CI |
+|---|---:|---:|---|
+| Everyone, unweighted | 87 | +0.32 | [+0.09, +0.54] |
+| Everyone, reach-weighted | 87 | +0.34 | [+0.08, +0.57] |
+| **High-tier mathematicians** | 56 | **+0.46** | [+0.20, +0.73] |
+| Non-mathematicians, all tiers | 30 | +0.07 | |
+| High-tier mathematicians, **without COI voices** | 50 | +0.28 | |
+
+**R2, by distinct High-tier sources.**
+- **Impacted:** verification (12), publishing (7), careers & training (7), logic & formal methods (7), conjecture (3), combinatorics, analysis & PDE, geometry & topology (2 each).
+- **Contested:** proof (19 vs 1), number theory (18 vs 1), whole field (11 vs 1).
+- **Insufficient evidence:** refereeing, teaching, mathematics education.
+
+The full tables, the drill-down and the decision brief are on the site. Corpus: 47 sources (45 with
+verified voices), 78 rejected with reasons, 76 people and organisations, 90 voices and 185 quotes, of
+which 185/185 verified verbatim.
+
+## Quick start
+
+```bash
+# 1. pipeline (Python 3.11+)
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m src.run all --offline        # rebuilds out/ and web/src/data/bundle.json, zero network calls
+.venv/bin/python -m pytest -q                    # rubric, quote checks, R2 rules, bundle traceability
+
+# 2. website (Node 20+)
+cd web && npm install
+npm run build                                    # validates bundle.json against the Zod contract, static export to web/out
+npm start                                        # serves web/out on http://localhost:3000
+npm test                                         # Vitest unit tests;  npm run e2e for the Playwright smoke test
+```
+
+Source texts are **not committed** (copyright): `data/manual_text/` and `data/text/` are git-ignored.
+On a fresh clone, `--offline` skips S1–S4 and rebuilds S5–S7 from the committed, already-verified
+`out/voices_resolved.jsonl`. With the texts present, every stage reruns from the committed LLM cache
+(`cache/llm/`). To use the Claude API for new sources, set `llm.provider: anthropic` in `config.yaml` and
+put `ANTHROPIC_API_KEY` in `.env` (see `.env.example`).
+
+To change a judgement call, such as the definition of *mathematician*, rubric points, R2 thresholds or the
+COI treatment, edit `config.yaml` or `data/people.csv` and run `python -m src.run s5 s6 s7`.
+
+## Architecture
+
+```
+data/sources.csv, people.csv, rejected.csv   (human-curated register, built before analysis)
+      │
+S1 ingest   → data/text/<sid>.txt + sha256        date gate, robots.txt, 1 req/s
+S2 extract  → cache/llm/<hash>.json, out/s2_raw   one LLM read per source, temp 0, pydantic schema; VADER baseline
+S3 verify   → out/voices_verified, quote_check    NFKC/quote/dash normalisation; exact or fuzzy ≥95, else dropped
+S4 resolve  → out/voices_resolved, people_todo    match to people.csv; OpenAlex hints only, humans confirm
+S5 score    → out/voices.jsonl, claims.jsonl      deterministic rubric → High / Medium / Low / primary
+S6 agree    → out/agreement.json                  gold sample (blind template), κ, QWK, micro-F1
+S7 aggregate→ out/register.csv, r1_*, r2_matrix, brief.json, bundle.json (+ JSON Schema)
+      │
+web/ (Next.js static export)  ← bundle.json, Zod-validated at build time (drift fails the build)
+```
+
+| Path | What |
+|---|---|
+| `config.yaml` | events, LLM provider, thresholds, rubric points, taxonomy (design principle P5) |
+| `src/` | pipeline stages `s1`–`s7`, `schemas.py` (pydantic contract), `llm.py` (cached wrapper), `prompts/extract_v1.md` |
+| `data/sources.csv` | source register input: id, title, URL, date, platform, type, editorial, events, paywall, author |
+| `data/people.csv` | people with class, MSC areas, COI, evidence URL (zbMATH / Genealogy / OpenAlex / faculty), 50-word bio |
+| `data/rejected.csv` | rejected or suspicious sources with reasons |
+| `data/extractions/` | agent-produced extractions (S2 input when `llm.provider: agent`) |
+| `data/gold/` | blind gold-sample templates for the hand check |
+| `out/register.csv` | **published source register** (title, author, affiliation, URL, date, credibility tier) |
+| `out/r1_by_class_tier.csv`, `out/r1_headline.json` | R1 tables (class × tier × event × COI, bootstrap CIs) |
+| `out/r2_matrix.csv` | R2 per area, per activity, and area × activity, with the strongest quote id |
+| `out/brief.json`, `out/bundle.json` | decision brief and the website contract |
+| `web/` | MathPulse Web: Overview, R1, R2, R3 (network + linked pages + hover bios), Brief, Register |
+
+Documentation: [RUBRIC.md](RUBRIC.md) · [REPORT.md](REPORT.md) · [FAILED_ATTEMPTS.md](FAILED_ATTEMPTS.md)
+
+## Hand-checked sample (to do before the demo)
+
+`data/gold/sentiment_gold.csv` holds 25 voices (13 mathematicians, 12 others, seed 7), and
+`data/gold/claims_gold.csv` holds 15 voices for claim tags. The templates are **blind**: they contain the
+source URL and speaker, not the LLM's label. Two members who did not write the prompt fill `annotator_1`
+and `annotator_2` independently, then reconcile into `gold`. Then run `python -m src.run s6 s7`. The
+Register page shows human–human, LLM–gold and VADER–gold agreement (raw, κ 3-class, quadratic-weighted
+κ) and claim micro-F1. Until then, only the LLM-vs-VADER comparison is shown.
+
+## Human verification still required
+
+The people records and extractions were produced by a research agent and checked mechanically. Every
+quote is a verified substring, and every evidence URL was opened. Under design principle P1, a team
+member should still confirm each person's class and fill `verified_by` in `data/people.csv`. Setting
+`credibility.require_human_verification: true` makes unverified people score as `other`. Items flagged
+for review:
+- Calegari's and Buzzard's blog bylines.
+- Tao's reported unpaid advisory role.
+- Buzzard's compute grant.
+- Pagano's visiting post at DeepMind.
+- Buckmaster's collaboration with Alpöge.
+- AGMAI's independence.
+- Affiliations taken from OpenAlex (Chow, Olšák, Ahle).
+
+## Open items for judges
+
+- **Mathematician definition:** see `RUBRIC.md`.
+- **COI treatment:** COI voices are reported with and without.
+- **Sentiment target:** the development as a whole.
+- **Events:** joint versus separate (both toggles are provided).
+- **Primary sources:** excluded from sentiment.
+- **Paywalled items:** counted only through their public text.
+- **"Contested" status:** it fires with a single dissenting High-tier source (e.g. proof: 19 vs 1). This follows the rule in the design document, and the counts are always shown.
+
+## Team contributions
+
+*(Replace the names; three sentences each.)*
+
+- **Member A (Data):** Built the source register and the ingest stage, including the event date gate, the paywall and terms-of-use handling, and the rejected list with reasons. Curated the primary, video and news slice and the forum, arXiv and society slice. Kept the register complete with no blank fields.
+- **Member B (Credibility):** Resolved and verified people against zbMATH Open, the Mathematics Genealogy Project, OpenAlex and faculty pages, and wrote the 50-word bios. Designed the deterministic rubric, including domain match and the COI flag, and implemented S5 scoring. Wrote RUBRIC.md and its unit tests.
+- **Member C (NLP):** Wrote the extraction prompt, the pydantic schema and the cached, provider-agnostic LLM wrapper. Implemented verbatim quote verification (S3) and the VADER baseline. Tracked the quote-failure rate.
+- **Member D (Insight):** Ran the gold-sample protocol and the agreement metrics (S6), and built the R1/R2 aggregation and the decision brief (S7). Built the Next.js website on the Zod-validated bundle. Wrote the README and REPORT.md.
