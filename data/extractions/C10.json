@@ -1,0 +1,57 @@
+{
+ "source_id": "C10",
+ "voices": [
+  {
+   "speaker_name": "Richard DeMillo",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -2,
+   "sentiment_target": "automated proof overproduction",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Co-authored paper calls OpenAI's 722 manuscripts industrial pollution of mathematics, producing sterile unexamined artifacts.",
+   "claims": [
+    {
+     "quote": "We argue that the sudden, automated overproduction of dense, unreadable proofs represents an industrial pollution of the mathematical ecosystem.",
+     "area": "whole_field",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Flooding the literature guarantees that the finite supply of human attention will lose the race to separate signal from noise.",
+     "area": "whole_field",
+     "activity": "refereeing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Richard Lipton",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -2,
+   "sentiment_target": "automated proof overproduction",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Co-authored paper argues decoupling mechanical solving from the social process of understanding yields dead logical artifacts.",
+   "claims": [
+    {
+     "quote": "we demonstrate that decoupling the act of mechanical solving from the human social process of understanding produces a sterile repository of dead logical artifacts.",
+     "area": "whole_field",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "In this sense, posting a result is not the same act as submitting it to the community processes by which mathematics is vetted, digested, and incorporated into shared knowledge.",
+     "area": "whole_field",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

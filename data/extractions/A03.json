@@ -1,0 +1,52 @@
+{
+ "source_id": "A03",
+ "voices": [
+  {
+   "speaker_name": "Levent Alpöge",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "own Claude-assisted RH proof",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Alpöge believes he and Claude proved RH and GRH, formalized in Lean; awed by Claude, he releases only Lean code for now.",
+   "claims": [
+    {
+     "quote": "In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater.",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "This puts us in the rather extraordinary situation this age has made possible, in which I am presenting the world with a complete argument before having mastered a massive neighbourhood around its mathematics.",
+     "area": null,
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "There is an obvious cynical view, to do with the timing, but it is false, and I am pleased that I am in circumstances where it is obviously false.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

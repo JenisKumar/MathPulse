@@ -1,0 +1,120 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "C14",
+  "text_sha256": "8ec3bec2c78997bb1b2231617045452fc87a2bec1d8508ae0f61ad876bf3f0de",
+  "response": {
+    "source_id": "C14",
+    "voices": [
+      {
+        "speaker_name": "David Andersen",
+        "mode": "authored",
+        "event_tag": "both",
+        "sentiment": 1,
+        "sentiment_target": "digesting AI proofs into human form",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Expects the Lean proof to be modularized into human-understandable parts, as happened with OpenAI's matrix multiplication result.",
+        "claims": [
+          {
+            "quote": "I think we're going to see a lot of effort to take the pile of lean, modularize it into parts that we can digest, and make a human-understandable version of that. And that's where a lot of the real progress will come from",
+            "area": "whole_field",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Consider the n^2.25 matrix multiply result OpenAI dumped a month or so ago. It was an unreadable pile of chatgpt.",
+            "area": "applied_computational",
+            "activity": "publishing",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Ben Tilly",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "foundational soundness of the proof",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Argues formally verified checkers mean the RH proof is acceptable within ZFC.",
+        "claims": [
+          {
+            "quote": "In other words you can ignore Lean. We have a proof from ZFC, of the Riemann Hypothesis. We have a proof, acceptable in ZFC, that this proof is correct.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Eli Bendersky",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "the RH proof",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Excited; suggests agents simplify the proof, while asking whether vibe-coded con-leche can be trusted.",
+        "claims": [
+          {
+            "quote": "3) This is so exciting. Please prove P != NP already and spare us the tension",
+            "area": null,
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "2) con-leche is vibe coded; isn't it a concern w.r.t. trusting its soundness?",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Thomas Ahle",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 0,
+        "sentiment_target": "what counts as proven",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Notes some mathematicians only count a result proven after peer-reviewed journal publication.",
+        "claims": [
+          {
+            "quote": "For some mathematicians it's only \"proven\" once it's peer reviewed and published in a respectable journal.",
+            "area": null,
+            "activity": "refereeing",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Robin Houston",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 1,
+        "sentiment_target": "community review effort",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Reports community review and refactoring already under way on Lean Zulip.",
+        "claims": [
+          {
+            "quote": "The project of review, refactoring, etc. is already in full swing on the Lean zulip.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

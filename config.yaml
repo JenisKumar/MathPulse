@@ -1,0 +1,65 @@
+# MathPulse configuration: every judgement call lives here (design principle P5).
+version: "1.0.0"
+
+events:
+  openai_722:
+    label: "OpenAI release of 722 AI-generated manuscripts"
+    date: "2026-10-06"
+  alpoge_riemann:
+    label: "Levent Alpöge's claimed (G)RH proof"
+    date: "2026-11-20"
+
+llm:
+  # provider: "agent" reads data/extractions/<sid>.json (extractions written by a
+  # Claude Code research agent with the same prompt + schema, then quote-verified);
+  # "anthropic" calls the Messages API (needs ANTHROPIC_API_KEY in .env).
+  provider: agent
+  model: claude-sonnet-5-5
+  agent_model_label: claude-code-agent (Claude Opus 5.5)
+  prompt_version: "v1"
+  temperature: 0
+  max_tokens: 8000
+
+verify:
+  fuzzy_threshold: 95          # rapidfuzz partial ratio for a "near" match
+
+credibility:
+  points:
+    mathematician: 3
+    adjacent_academic: 2
+    identifiable: 1            # name + public affiliation
+    editorial: 1
+    firsthand: 1
+    domain_match: 1            # claim level
+    hearsay: -2
+  tiers:                       # score thresholds
+    high: 4
+    medium: 2
+  require_human_verification: false   # true => unverified people score as "other"
+  source_tier:
+    primary: High (primary)
+    expert: High
+    reporting: Medium-High
+    social: Low
+
+r1:
+  bootstrap_samples: 2000
+  ci: 0.90
+  seed: 42
+
+r2:
+  min_high_sources: 2          # lower to 1 to show "thin evidence" cells (risk table)
+  include_coi: true
+  include_primary: false
+
+gold:
+  sentiment_sample: 25
+  mathematician_share: 13
+  claim_sample: 15
+  seed: 7
+
+taxonomy:
+  areas: [number_theory, combinatorics, algebra_algebraic_geometry, analysis_pde, geometry_topology,
+          probability_statistics, logic_formal_methods, applied_computational, math_education, whole_field]
+  activities: [conjecture, proof, verification, refereeing, teaching, publishing, careers_training]
+  person_classes: [mathematician, adjacent_academic, journalist, industry, other]

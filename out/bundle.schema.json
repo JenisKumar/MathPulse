@@ -1,0 +1,790 @@
+{
+  "$defs": {
+    "BriefBullet": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence_claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Claim Ids",
+          "type": "array"
+        },
+        "keys": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Keys",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "evidence_claim_ids"
+      ],
+      "title": "BriefBullet",
+      "type": "object"
+    },
+    "ClaimOut": {
+      "properties": {
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "voice_id": {
+          "title": "Voice Id",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "person_id": {
+          "title": "Person Id",
+          "type": "string"
+        },
+        "quote": {
+          "title": "Quote",
+          "type": "string"
+        },
+        "char_start": {
+          "title": "Char Start",
+          "type": "integer"
+        },
+        "char_end": {
+          "title": "Char End",
+          "type": "integer"
+        },
+        "quote_check": {
+          "enum": [
+            "exact",
+            "near"
+          ],
+          "title": "Quote Check",
+          "type": "string"
+        },
+        "area": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area"
+        },
+        "activity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Activity"
+        },
+        "impact": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Impact"
+        },
+        "explicitness": {
+          "title": "Explicitness",
+          "type": "string"
+        },
+        "domain_match": {
+          "title": "Domain Match",
+          "type": "boolean"
+        },
+        "claim_score": {
+          "title": "Claim Score",
+          "type": "integer"
+        },
+        "claim_tier": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low",
+            "primary"
+          ],
+          "title": "Claim Tier",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "voice_id",
+        "source_id",
+        "person_id",
+        "quote",
+        "char_start",
+        "char_end",
+        "quote_check",
+        "explicitness",
+        "domain_match",
+        "claim_score",
+        "claim_tier"
+      ],
+      "title": "ClaimOut",
+      "type": "object"
+    },
+    "PersonOut": {
+      "properties": {
+        "person_id": {
+          "title": "Person Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "affiliation": {
+          "title": "Affiliation",
+          "type": "string"
+        },
+        "person_class": {
+          "enum": [
+            "mathematician",
+            "adjacent_academic",
+            "journalist",
+            "industry",
+            "other"
+          ],
+          "title": "Person Class",
+          "type": "string"
+        },
+        "is_mathematician": {
+          "title": "Is Mathematician",
+          "type": "boolean"
+        },
+        "is_org": {
+          "title": "Is Org",
+          "type": "boolean"
+        },
+        "math_areas": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Math Areas",
+          "type": "array"
+        },
+        "coi": {
+          "title": "Coi",
+          "type": "boolean"
+        },
+        "evidence_url": {
+          "title": "Evidence Url",
+          "type": "string"
+        },
+        "suggested_by": {
+          "title": "Suggested By",
+          "type": "string"
+        },
+        "bio_50w": {
+          "title": "Bio 50W",
+          "type": "string"
+        },
+        "verified_by": {
+          "title": "Verified By",
+          "type": "string"
+        },
+        "source_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "voice_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Voice Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "person_id",
+        "name",
+        "affiliation",
+        "person_class",
+        "is_mathematician",
+        "is_org",
+        "math_areas",
+        "coi",
+        "evidence_url",
+        "suggested_by",
+        "bio_50w",
+        "verified_by"
+      ],
+      "title": "PersonOut",
+      "type": "object"
+    },
+    "R1Cell": {
+      "properties": {
+        "group": {
+          "title": "Group",
+          "type": "string"
+        },
+        "tier": {
+          "title": "Tier",
+          "type": "string"
+        },
+        "event": {
+          "title": "Event",
+          "type": "string"
+        },
+        "coi": {
+          "title": "Coi",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Mean"
+        },
+        "ci_low": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ci Low"
+        },
+        "ci_high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ci High"
+        },
+        "dist": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Dist",
+          "type": "object"
+        }
+      },
+      "required": [
+        "group",
+        "tier",
+        "event",
+        "coi",
+        "n",
+        "mean",
+        "ci_low",
+        "ci_high",
+        "dist"
+      ],
+      "title": "R1Cell",
+      "type": "object"
+    },
+    "R2Row": {
+      "properties": {
+        "level": {
+          "enum": [
+            "area",
+            "activity",
+            "area_activity"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "area": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Area"
+        },
+        "activity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Activity"
+        },
+        "status": {
+          "enum": [
+            "impacted",
+            "not_impacted",
+            "contested",
+            "insufficient"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "thin_evidence": {
+          "title": "Thin Evidence",
+          "type": "boolean"
+        },
+        "high_impacted_sources": {
+          "title": "High Impacted Sources",
+          "type": "integer"
+        },
+        "high_not_impacted_sources": {
+          "title": "High Not Impacted Sources",
+          "type": "integer"
+        },
+        "medium_impacted_sources": {
+          "title": "Medium Impacted Sources",
+          "type": "integer"
+        },
+        "medium_not_impacted_sources": {
+          "title": "Medium Not Impacted Sources",
+          "type": "integer"
+        },
+        "n_claims": {
+          "title": "N Claims",
+          "type": "integer"
+        },
+        "strongest_claim_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Strongest Claim Id"
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "level",
+        "key",
+        "status",
+        "thin_evidence",
+        "high_impacted_sources",
+        "high_not_impacted_sources",
+        "medium_impacted_sources",
+        "medium_not_impacted_sources",
+        "n_claims",
+        "strongest_claim_id",
+        "claim_ids"
+      ],
+      "title": "R2Row",
+      "type": "object"
+    },
+    "SourceOut": {
+      "properties": {
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "date": {
+          "title": "Date",
+          "type": "string"
+        },
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "source_type": {
+          "enum": [
+            "primary",
+            "expert",
+            "reporting",
+            "social"
+          ],
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source_tier": {
+          "title": "Source Tier",
+          "type": "string"
+        },
+        "editorial": {
+          "title": "Editorial",
+          "type": "boolean"
+        },
+        "event_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Event Tags",
+          "type": "array"
+        },
+        "paywalled": {
+          "title": "Paywalled",
+          "type": "boolean"
+        },
+        "text_origin": {
+          "title": "Text Origin",
+          "type": "string"
+        },
+        "reach": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reach"
+        },
+        "author_person_id": {
+          "title": "Author Person Id",
+          "type": "string"
+        },
+        "author_name": {
+          "title": "Author Name",
+          "type": "string"
+        },
+        "author_affiliation": {
+          "title": "Author Affiliation",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        },
+        "text_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text Sha256"
+        },
+        "voice_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Voice Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_id",
+        "title",
+        "url",
+        "date",
+        "platform",
+        "source_type",
+        "source_tier",
+        "editorial",
+        "event_tags",
+        "paywalled",
+        "text_origin",
+        "author_person_id",
+        "author_name",
+        "author_affiliation"
+      ],
+      "title": "SourceOut",
+      "type": "object"
+    },
+    "VoiceOut": {
+      "properties": {
+        "voice_id": {
+          "title": "Voice Id",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "person_id": {
+          "title": "Person Id",
+          "type": "string"
+        },
+        "speaker_name": {
+          "title": "Speaker Name",
+          "type": "string"
+        },
+        "mode": {
+          "title": "Mode",
+          "type": "string"
+        },
+        "event_tag": {
+          "title": "Event Tag",
+          "type": "string"
+        },
+        "sentiment": {
+          "title": "Sentiment",
+          "type": "integer"
+        },
+        "sentiment_target": {
+          "title": "Sentiment Target",
+          "type": "string"
+        },
+        "firsthand": {
+          "title": "Firsthand",
+          "type": "boolean"
+        },
+        "hearsay": {
+          "title": "Hearsay",
+          "type": "boolean"
+        },
+        "stance_summary": {
+          "title": "Stance Summary",
+          "type": "string"
+        },
+        "baseline_sentiment": {
+          "title": "Baseline Sentiment",
+          "type": "integer"
+        },
+        "baseline_compound": {
+          "title": "Baseline Compound",
+          "type": "number"
+        },
+        "score": {
+          "title": "Score",
+          "type": "integer"
+        },
+        "tier": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low",
+            "primary"
+          ],
+          "title": "Tier",
+          "type": "string"
+        },
+        "score_breakdown": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Score Breakdown",
+          "type": "object"
+        },
+        "person_class": {
+          "title": "Person Class",
+          "type": "string"
+        },
+        "is_mathematician": {
+          "title": "Is Mathematician",
+          "type": "boolean"
+        },
+        "coi": {
+          "title": "Coi",
+          "type": "boolean"
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "voice_id",
+        "source_id",
+        "person_id",
+        "speaker_name",
+        "mode",
+        "event_tag",
+        "sentiment",
+        "sentiment_target",
+        "firsthand",
+        "hearsay",
+        "stance_summary",
+        "baseline_sentiment",
+        "baseline_compound",
+        "score",
+        "tier",
+        "score_breakdown",
+        "person_class",
+        "is_mathematician",
+        "coi",
+        "claim_ids"
+      ],
+      "title": "VoiceOut",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "config": {
+      "additionalProperties": true,
+      "title": "Config",
+      "type": "object"
+    },
+    "stats": {
+      "additionalProperties": true,
+      "title": "Stats",
+      "type": "object"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/SourceOut"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "people": {
+      "items": {
+        "$ref": "#/$defs/PersonOut"
+      },
+      "title": "People",
+      "type": "array"
+    },
+    "voices": {
+      "items": {
+        "$ref": "#/$defs/VoiceOut"
+      },
+      "title": "Voices",
+      "type": "array"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/ClaimOut"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "rejected": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Rejected",
+      "type": "array"
+    },
+    "r1_cells": {
+      "items": {
+        "$ref": "#/$defs/R1Cell"
+      },
+      "title": "R1 Cells",
+      "type": "array"
+    },
+    "r1_headline": {
+      "additionalProperties": true,
+      "title": "R1 Headline",
+      "type": "object"
+    },
+    "r2": {
+      "items": {
+        "$ref": "#/$defs/R2Row"
+      },
+      "title": "R2",
+      "type": "array"
+    },
+    "brief": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/BriefBullet"
+        },
+        "type": "array"
+      },
+      "title": "Brief",
+      "type": "object"
+    },
+    "agreement": {
+      "additionalProperties": true,
+      "title": "Agreement",
+      "type": "object"
+    },
+    "stage_log": {
+      "additionalProperties": true,
+      "title": "Stage Log",
+      "type": "object"
+    },
+    "rubric": {
+      "additionalProperties": true,
+      "title": "Rubric",
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "generated_at",
+    "config",
+    "stats",
+    "sources",
+    "people",
+    "voices",
+    "claims",
+    "rejected",
+    "r1_cells",
+    "r1_headline",
+    "r2",
+    "brief",
+    "agreement",
+    "stage_log",
+    "rubric"
+  ],
+  "title": "Bundle",
+  "type": "object"
+}

@@ -1,0 +1,56 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "C03",
+  "text_sha256": "28dae9530b6fa05ae66ae38ab8972a6418e3125f520b4b7f9692a36d701f4cf7",
+  "response": {
+    "source_id": "C03",
+    "voices": [
+      {
+        "speaker_name": "Jialong Deng",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": -1,
+        "sentiment_target": "missing citations in OpenAI release",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Says OpenAI manuscripts generalize his earlier results without citing them and OpenAI offers no way to contact authors.",
+        "claims": [
+          {
+            "quote": "I noticed that some of these manuscripts, particularly Families 335 and 336, generalize two results from my earlier paper, posted on arXiv on September 2, 2026, but do not mention it.",
+            "area": "geometry_topology",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "I contacted OpenAI Support, but they informed me that they could not forward my message to the responsible researchers or provide a correspondence address.",
+            "area": null,
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Chenglong Ma",
+        "mode": "quoted",
+        "event_tag": "openai_722",
+        "sentiment": -2,
+        "sentiment_target": "OpenAI result mirroring his draft",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Claims an OpenAI manuscript's proof strategy and notation match his preliminary draft uploaded to ChatGPT.",
+        "claims": [
+          {
+            "quote": "“The result is also contained in a paper [8] released by OpenAI on October 6, 2026, in which the proof strategy and specific choices of notation are identical to a preliminary version of the present paper that was uploaded to ChatGPT on September 8, 2026.”",
+            "area": "number_theory",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "C07",
+  "text_sha256": "e1e184fe3190941a2cc8a913a06cfedbaaaa4d0808807a598b3f46ff978e3257",
+  "response": {
+    "source_id": "C07",
+    "voices": [
+      {
+        "speaker_name": "Association for Human Mathematics",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": -2,
+        "sentiment_target": "AI-generated Lean RH proof",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Says no human can be responsible for or understand the proof; corporate proof production threatens science and society; urges AI-free research.",
+        "claims": [
+          {
+            "quote": "At this time, no human being can reasonably claim to be responsible for, or even to understand, such a document. Neither can any mathematician confirm with full certainty that the proof is correct.",
+            "area": "number_theory",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "We are gravely concerned that this uncontrolled growth poses a threat to society writ large.",
+            "area": null,
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

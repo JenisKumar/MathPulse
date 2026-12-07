@@ -1,0 +1,101 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "A12",
+  "text_sha256": "41afb3c52b0d2de5fea7370b1d92ab45e809c494a2f0f54f57a7bf95c078299e",
+  "response": {
+    "source_id": "A12",
+    "voices": [
+      {
+        "speaker_name": "James Maynard",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 1,
+        "sentiment_target": "Alpöge's RH claim",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Suspects the proof is correct; would be a historic milestone if it fully checks out.",
+        "claims": [
+          {
+            "quote": "If this fully checks out, it is clearly a historic milestone in mathematics,",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "I suspect that the proof will turn out to be correct,",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Andrew Granville",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": -1,
+        "sentiment_target": "Alpöge's write-up and timing",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Alpöge should have prepared a clearer write-up; the released document is garbled; links timing to stock drop.",
+        "claims": [
+          {
+            "quote": "What he released is garbled,",
+            "area": "number_theory",
+            "activity": "publishing",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Tristan Buckmaster",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "Alpöge's AI set-up",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Credits Alpöge for building an impressive LLM-based set-up for doing mathematics.",
+        "claims": [
+          {
+            "quote": "Levent himself built this amazing set-up to do math.",
+            "area": null,
+            "activity": "proof",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Levent Alpöge",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "own proof claim and timing",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Believes he found a proof with Claude; rejects cynical reading of the timing.",
+        "claims": [
+          {
+            "quote": "I believe I have, working with Claude, discovered a proof of the Riemann hypothesis,",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "There is an obvious cynical view, to do with the timing, but it is false,",
+            "area": null,
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

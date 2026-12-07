@@ -1,0 +1,31 @@
+{
+ "source_id": "B07",
+ "voices": [
+  {
+   "speaker_name": "Terence Tao",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "status of Alpöge's GRH Lean proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Neutrally reports Alpöge's enormous Lean-only GRH proof as the least digested of three results; expects digestion to take time.",
+   "claims": [
+    {
+     "quote": "Levent Alpöge, using an internal AI model, has generated an (enormous) Lean-only proof of the Generalized Riemann Hypothesis.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I imagine the digestion process will take some time, though in this case at least we have a human author to communicate with to assist with this task.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

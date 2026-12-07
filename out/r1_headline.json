@@ -1,0 +1,62 @@
+{
+  "with": {
+    "everyone_unweighted": {
+      "n": 87,
+      "mean": 0.322,
+      "ci": [
+        0.092,
+        0.54
+      ]
+    },
+    "everyone_reach_weighted": {
+      "n": 87,
+      "mean": 0.337,
+      "ci": [
+        0.077,
+        0.568
+      ]
+    },
+    "high_tier_mathematicians": {
+      "n": 56,
+      "mean": 0.464,
+      "ci": [
+        0.196,
+        0.732
+      ]
+    },
+    "other_all_tiers": {
+      "n": 30,
+      "mean": 0.067
+    }
+  },
+  "without": {
+    "everyone_unweighted": {
+      "n": 81,
+      "mean": 0.198,
+      "ci": [
+        -0.062,
+        0.432
+      ]
+    },
+    "everyone_reach_weighted": {
+      "n": 81,
+      "mean": 0.281,
+      "ci": [
+        0.005,
+        0.52
+      ]
+    },
+    "high_tier_mathematicians": {
+      "n": 50,
+      "mean": 0.28,
+      "ci": [
+        0.02,
+        0.56
+      ]
+    },
+    "other_all_tiers": {
+      "n": 30,
+      "mean": 0.067
+    }
+  }
+}

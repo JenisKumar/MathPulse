@@ -1,0 +1,45 @@
+{
+ "source_id": "B02",
+ "voices": [
+  {
+   "speaker_name": "Frank Calegari",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI number theory results",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Reviewing OpenAI's algebraic number theory papers: some nice tricks and amazing results, others incremental or poorly written; nothing superhuman except quasi-Riemann.",
+   "claims": [
+    {
+     "quote": "I view this result as definitely something a human could come up with. It’s a really nice trick rather than a fundamental breakthrough.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Broadly speaking, for the problems in the Langlands program that I am interested in, while OpenAI did an amazing job, nothing it did at this point seems at all superhuman in the way that the proof of the quasi-Riemann hypothesis seems, and perhaps other results in other fields seem, although I can’t comment on those.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I feel that some of these papers are among the least well written, in the sense that certain optimizations are taking place without being motivated at all.",
+     "area": "number_theory",
+     "activity": "publishing",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "My first impression is that these are technical improvements on results already in the literature, and that they represent no genuine progress towards the higher-rank version of BSD.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "not_impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "source_id": "C12",
+ "voices": [
+  {
+   "speaker_name": "Frank Thorne",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "impact on junior mathematicians",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Says the release yanked the board from under grad students and postdocs whose job market rewards existing rules.",
+   "claims": [
+    {
+     "quote": "Well, the board has just been yanked from underneath them. People like me can afford the sort of idealism and soul-searching that the parent comment describes, but junior mathematicians face a very unenviable set of circumstances.",
+     "area": "whole_field",
+     "activity": "careers_training",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Gareth McCaughan",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "value of OpenAI's math dump",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Expects the dump to contain useful ideas, though AIs explain poorly; overall a cost-benefit trade-off, not pure cost.",
+   "claims": [
+    {
+     "quote": "I'd be surprised if OpenAI's big math dump didn't turn out to contain some ideas, and connections between ideas, that humans find useful.",
+     "area": "whole_field",
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Whether what AIs are doing to mathematics at the moment is good on balance is highly debatable, of course, but it's a matter of trading off costs and benefits, rather than there being costs and no benefits.",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "David Andersen",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "matrix multiplication claim",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Finds the claimed matrix multiplication exponent result shocking and hopes it holds up.",
+   "claims": [
+    {
+     "quote": "I find the claimed matrix multiply result (w<= 2.25) shocking. I hope it holds up.",
+     "area": "applied_computational",
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Thomas Ahle",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 0,
+   "sentiment_target": "AI citation of prior literature",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Says current math AI is very bad at citing prior literature but recommends using an AI research assistant when reading the papers.",
+   "claims": [
+    {
+     "quote": "The current/frontier generation of math AI is unfortunately very bad at citing the relevant literature for techniques its using.",
+     "area": null,
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "But it's definitely worth it having a research assistant AI with you when reading these papers.",
+     "area": null,
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "James Stanley",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 2,
+   "sentiment_target": "AI solving open problems",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Rejects calls to stop AI solving problems; earlier answers do not stop others developing understanding.",
+   "claims": [
+    {
+     "quote": "If someone can solve open problems in mathematics then they should do so, isn't it as simple as that?",
+     "area": null,
+     "activity": "conjecture",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I don't see how anybody loses by the answer being discovered sooner.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

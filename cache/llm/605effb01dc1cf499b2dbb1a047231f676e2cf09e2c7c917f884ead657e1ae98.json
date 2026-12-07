@@ -1,0 +1,103 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "A15",
+  "text_sha256": "412805871db7d3f08444514db1044e175671650b05ff996f65452f9e72244572",
+  "response": {
+    "source_id": "A15",
+    "voices": [
+      {
+        "speaker_name": "Kevin Buzzard",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 1,
+        "sentiment_target": "the proof and AI in maths",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Nobody understands the proof yet, but understanding will come in weeks; AI is a powerful new tool, maths is not dead.",
+        "claims": [
+          {
+            "quote": "At the minute, the proof is just millions of lines of gobbledygook written in a strange programming language,",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "The rumours that maths is dead have been greatly exaggerated,",
+            "area": "whole_field",
+            "activity": null,
+            "impact": "not_impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "What’s actually happening is that mathematics has a very exciting and powerful brand new tool.",
+            "area": "whole_field",
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Abhishek Saha",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "Alpöge's claimed proof",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "If correct, it shatters his model; AI is revolutionising maths; credit belongs to Alpöge; skills mathematicians need will shift.",
+        "claims": [
+          {
+            "quote": "This claimed proof, if correct, shatters my model of reality,",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "AI is creating a revolution in mathematics,",
+            "area": "whole_field",
+            "activity": null,
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Asking the right questions, creating new research directions, writing good expositions, and acting as an effective director or conductor for AI will become increasingly important, while technical brilliance in constructing proofs may become less so.",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "The honour of proving RH, if the proof holds up, belongs largely to him. He should get a Fields Medal for this.",
+            "area": "number_theory",
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Levent Alpöge",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "working with Claude",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Claude far outpaced him near the finish line.",
+        "claims": [
+          {
+            "quote": "Claude far outpaced me near the finish line",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "source_id": "B05",
+ "voices": [
+  {
+   "speaker_name": "Charles Bordenave",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -2,
+   "sentiment_target": "OpenAI release and impact on young mathematicians",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Likens the release to a bombardment ruining theses and careers; calls for boycotting OpenAI tools, protecting positions, and an academic open-source model.",
+   "claims": [
+    {
+     "quote": "It was the image of a bombardment that came to my mind on the day OpenAI announced the resolution of 372 major problems in mathematics across 719 manuscripts: destroyed theses, shattered academic lives, research fields in ruins, and the evidence of a brutal shift of era in which a company asserts its superpower without regard for those it has just crushed.",
+     "area": "whole_field",
+     "activity": "careers_training",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Let us stop using OpenAI tools to conduct research and let us write in our articles “We did not use for this project generative AI provided by OpenAI, whose practices do not meet the standards of our community”.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "A decline in positions is to be feared as early as 2027 in North American universities, and it could spread throughout the world.",
+     "area": "whole_field",
+     "activity": "careers_training",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Obviously, the production of new knowledge in mathematics has exploded and one can only marvel at the truly superhuman feats accomplished by generative AIs.",
+     "area": "whole_field",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

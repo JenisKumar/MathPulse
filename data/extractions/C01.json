@@ -1,0 +1,135 @@
+{
+ "source_id": "C01",
+ "voices": [
+  {
+   "speaker_name": "Sam Hopkins",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "understanding huge AI proofs",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Accepts the Lean check gives confidence but says mathematicians must still achieve human understanding of an enormous, poorly explained AI proof.",
+   "claims": [
+    {
+     "quote": "This Lean code has been formally checked and verified, which should give confidence in the correctness of this proof of the GRH.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "But the apparent size of, and lack of exposition for, this AI-produced proof make this seem like a daunting task for any single mathematician.",
+     "area": "whole_field",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Timothy Chow",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "strategies to understand the proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Suggests interrogating frontier models and separating known from new ideas as the feasible route to understanding the AI-generated RH proof.",
+   "claims": [
+    {
+     "quote": "Anyway, the point is, interrogating a frontier model in this fashion seems to be the only feasible way to get started understanding the proof.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Probably the first order of business is to tease out the \"well-known ideas\" from the new \"not-already-well-known\" ideas.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Will Sawin",
+   "mode": "authored",
+   "event_tag": "both",
+   "sentiment": 1,
+   "sentiment_target": "collective exposition of AI proofs",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Mathematicians should understand big AI proofs collectively by expositing parts; he has done so for an OpenAI result and understands more of it.",
+   "claims": [
+    {
+     "quote": "For proofs of big conjectures, mathematicans should attain human understanding mainly by working together.",
+     "area": "whole_field",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "as I attempted to do for OpenAI's recent upper bound on the unit distance problem (though in that case I now understand more of the proof, which of course is not nearly as long as the RH proof, and hope to eventually produce a more detailed exposition)",
+     "area": "combinatorics",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Stanley Yao Xiao",
+   "mode": "authored",
+   "event_tag": "both",
+   "sentiment": 0,
+   "sentiment_target": "adapting training and incentives",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Calls for revised curricula, rewards for readable expository work, and AI-company-funded programmes to digest huge AI-assisted proofs.",
+   "claims": [
+    {
+     "quote": "I think part of the answer is a plan to adapt graduate, and possibly undergraduate curricula, so that future mathematicians will be accustomed to a world where gigantic, computer (AI)-assisted proofs come into being, with the human author(s) only vaguely able to explain them.",
+     "area": "whole_field",
+     "activity": "teaching",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Funding should be sought from the AI companies that undoubtedly benefited from this, for instance.",
+     "area": "whole_field",
+     "activity": "careers_training",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Franka Waaldijk",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": -2,
+   "sentiment_target": "corporate AI proof claims",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Objects to a claimed RH proof dropped without human-readable form; community should only verify AI claims backed by paid, independent experts.",
+   "claims": [
+    {
+     "quote": "Now just at the release of Anthropic on the stock markets, a claimed proof of RH is dropped on us like a bombshell. There is however no proof in human-written (or resembling) form.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "AI, you're welcome to (dis)prove famous conjectures. But do not claim to have done so without a human-readable verification method supported by some real experts not in your employment.",
+     "area": "whole_field",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

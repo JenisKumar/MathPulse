@@ -1,0 +1,9 @@
+{
+  "exact": 185,
+  "near": 0,
+  "failed": 0,
+  "total": 185,
+  "failure_rate": 0.0,
+  "threshold": 95,
+  "failures": []
+}

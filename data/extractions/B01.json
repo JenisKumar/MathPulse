@@ -1,0 +1,31 @@
+{
+ "source_id": "B01",
+ "voices": [
+  {
+   "speaker_name": "Frank Calegari",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI results vs his problem list",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Before the release he posted hard number-theory problems; afterwards scored OpenAI 5/100 on them yet called the results jaw-droppingly amazing.",
+   "claims": [
+    {
+     "quote": "So that’s on the one hand 5/100 but on the other hand still OMFG Jaw-droppingly amazing (and of course who knows how well it would have done had it been given the list of questions…)",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I don’t mention these in any way to “move the goalposts”, but rather to be a little more explicit about what makes them interesting.",
+     "area": "number_theory",
+     "activity": "conjecture",
+     "impact": null,
+     "explicitness": "implicit"
+    }
+   ]
+  }
+ ]
+}

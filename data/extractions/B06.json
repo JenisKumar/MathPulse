@@ -1,0 +1,38 @@
+{
+ "source_id": "B06",
+ "voices": [
+  {
+   "speaker_name": "Kevin Buzzard",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 0,
+   "sentiment_target": "Lean verification claims for the OpenAI dump",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Explains tests needed before 'checked in Lean' claims hold; notes many OpenAI dump papers untested and some Lean code omits the headline theorem.",
+   "claims": [
+    {
+     "quote": "The summary is: there is an important signal that can be extracted from Lean code, but if this code is AI-generated then you need to do some tests first. We explain the tests, and note that in many cases (such as the OpenAI theorem dump) these tests have not yet been systematically done.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "It is worth noting that of the 290 OpenAI theorems which come with Lean code, around 38 of them have the property that the Lean code does not even state, let alone prove, the main theorem of the paper.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "my impression is that OpenAI decided to go live when some of the formalizations were incomplete, so just dumped what they had.",
+     "area": null,
+     "activity": "publishing",
+     "impact": null,
+     "explicitness": "implicit"
+    }
+   ]
+  }
+ ]
+}

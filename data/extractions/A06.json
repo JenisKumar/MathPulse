@@ -1,0 +1,69 @@
+{
+ "source_id": "A06",
+ "voices": [
+  {
+   "speaker_name": "Jordan Ellenberg",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI's 722-paper release",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Measured optimism: mathematicians will study the new content over time and find much use for it; no hurry.",
+   "claims": [
+    {
+     "quote": "350 is a lot, but time will pass and mathematicians will study the new content obtained here and see what use can be made of it (I am hopeful that the answer will be: a lot!)",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "There’s no hurry and it will all get done.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Jeremy Avigad",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI releasing its results",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Supports OpenAI releasing results since keeping secrets is against the spirit of mathematics.",
+   "claims": [
+    {
+     "quote": "It’s against the spirit of mathematics to keep secrets, so I think it is generally a good idea for OpenAI to release their results.",
+     "area": null,
+     "activity": "publishing",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Terence Tao",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "bulk AI solving of open problems",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Warns that large-scale harvesting of open problems by AI short-circuits follow-up knowledge and leaves fields less fertile.",
+   "claims": [
+    {
+     "quote": "solutions to open problems are now being harvested at large scale in an unsustainable fashion, leaving entire fields of mathematics much less fertile than when such problems were solved in the traditional ‘Math 1.0’ fashion.",
+     "area": "whole_field",
+     "activity": "conjecture",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "C15",
+ "voices": [
+  {
+   "speaker_name": "Christian Jäh",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "whether it is the right proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Admits surprise RH was reachable; wonders whether the proof explains anything or is brute force.",
+   "claims": [
+    {
+     "quote": "I would not have thought that the Riemann Hypothesis is in the convex hull of our knowledge.",
+     "area": "number_theory",
+     "activity": "conjecture",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Is the proof of RH then some kind of \"brute force solution\" or is it really explaining what is going on?",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}
