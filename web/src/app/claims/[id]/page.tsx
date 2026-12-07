@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { PersonName } from "@/components/PersonName";
 import { Badge, Card, CardBody, CardHeader, PageTitle, TierBadge } from "@/components/ui";
@@ -18,7 +19,7 @@ export default async function ClaimPage({ params }: { params: Promise<{ id: stri
   const v = voices.get(c.voice_id)!;
   const p = people.get(c.person_id)!;
   const s = sources.get(c.source_id)!;
-  const rows: [string, React.ReactNode][] = [
+  const rows: [string, ReactNode][] = [
     ["Quote check", <Badge key="q" tone={c.quote_check === "exact" ? "high" : "medium"}>{c.quote_check}</Badge>],
     ["Character offsets", `${c.char_start}–${c.char_end} in the normalised source text`],
     ["Area / activity", `${humanize(c.area)} / ${humanize(c.activity)}`],
