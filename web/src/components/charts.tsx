@@ -38,7 +38,7 @@ export function MeanCIChart({ items, height, ariaLabel }: { items: MeanItem[]; h
             const a = api.coord([api.value(1), y]);
             const b = api.coord([api.value(2), y]);
             const h = api.size([0, 1])[1] * 0.25;
-            const style = { stroke: "#111", lineWidth: 1.5 };
+            const style = { stroke: "#94a3b8", lineWidth: 1.5 };
             return {
               type: "group",
               children: [
