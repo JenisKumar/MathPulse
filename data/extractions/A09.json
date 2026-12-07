@@ -1,0 +1,45 @@
+{
+ "source_id": "A09",
+ "voices": [
+  {
+   "speaker_name": "Ursula Martin",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "OpenAI's manner of release",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Preprints are sloppy with no responsible human author; OpenAI ignored the Leiden declaration; AI firms should not set maths norms.",
+   "claims": [
+    {
+     "quote": "Now that mathematicians have started analysing the AI-assisted proofs, it’s clear that many of the 700 preprints are presented in a sloppy, rough-and-ready style, making them hard to understand.",
+     "area": "whole_field",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Some AI companies have agreed to follow the declaration. OpenAI has not.",
+     "area": null,
+     "activity": "publishing",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "It will take mathematicians a lot of time and effort to check the work in the preprints and rewrite it in a professional format that is suitable for judgement by peer reviewers.",
+     "area": null,
+     "activity": "refereeing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "It would be a disservice to the field if AI companies are allowed to set the norms on how to do mathematics without wide-ranging input from academics.",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

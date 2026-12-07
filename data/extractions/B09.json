@@ -1,0 +1,38 @@
+{
+ "source_id": "B09",
+ "voices": [
+  {
+   "speaker_name": "John Carlos Baez",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "Alpöge's claimed RH proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Treats Alpöge's claim as credible and worth looking at but unreadable so far; stresses nothing proves it correct and expects good mathematics either way.",
+   "claims": [
+    {
+     "quote": "None of this means the proof is correct!  Just worth looking at.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Unfortunately there's nothing to see yet, since Alpöge has chosen to release the proof only in Lean.",
+     "area": "number_theory",
+     "activity": "publishing",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Number theorists will have a great time figuring out if 0, 1, or 2 of these proofs are correct - but more importantly, there should be some good math to be learnt here either way.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "C11",
+ "voices": [
+  {
+   "speaker_name": "Rafael Pass",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI matrix multiplication bound",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Calls OpenAI's ω≤9/4 result a breakthrough and gives a constructive, elementary proof generalizing its construction.",
+   "claims": [
+    {
+     "quote": "In a recent breakthrough, OpenAI~\\cite{original} established this bound in the model of exact scalar arithmetic over the complex numbers, using non-constructive arguments in Strassen's asymptotic spectral framework.",
+     "area": "applied_computational",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "We isolate and generalize a construction of OpenAI~\\cite{original} to obtain a simple packing",
+     "area": "applied_computational",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "implicit"
+    }
+   ]
+  }
+ ]
+}

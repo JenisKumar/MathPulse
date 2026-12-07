@@ -1,0 +1,31 @@
+{
+ "source_id": "C17",
+ "voices": [
+  {
+   "speaker_name": "Andrew Sutherland",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "machine verification of the Lean proof",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Ran and documented independent checks; all kernels and comparators accept the published proof.",
+   "claims": [
+    {
+     "quote": "All checks have finished.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "The published Lean source compiles without errors, the five headline theorems depend only on the three standard axioms, every module has been replayed through the Lean kernel, two independently written kernels, nanoda and con-leche, accept the full exported proof, and lean4lean accepts every compiled module.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

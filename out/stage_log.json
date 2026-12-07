@@ -1,0 +1,69 @@
+{
+  "S1_ingest": {
+    "stage": "S1_ingest",
+    "in": 47,
+    "out": 46,
+    "dropped": 1,
+    "date_gated": 0,
+    "missing_text": [
+      "A04"
+    ]
+  },
+  "S2_extract": {
+    "stage": "S2_extract",
+    "in": 46,
+    "out": 90,
+    "dropped": 0,
+    "cache_hits": 0,
+    "failed_sources": []
+  },
+  "S3_verify": {
+    "stage": "S3_verify",
+    "in": 90,
+    "out": 90,
+    "dropped": 0,
+    "quotes_exact": 185,
+    "quotes_near": 0,
+    "quotes_failed": 0
+  },
+  "S4_resolve": {
+    "stage": "S4_resolve",
+    "in": 90,
+    "out": 90,
+    "dropped": 0,
+    "unresolved": []
+  },
+  "S5_score": {
+    "stage": "S5_score",
+    "in": 90,
+    "out": 90,
+    "dropped": 0,
+    "claims": 185,
+    "tiers": {
+      "High": 58,
+      "Medium": 14,
+      "Low": 15,
+      "primary": 3
+    }
+  },
+  "S6_agree": {
+    "stage": "S6_agree",
+    "in": 90,
+    "out": 0,
+    "dropped": 0,
+    "gold_labelled": 0
+  },
+  "S7_aggregate": {
+    "stage": "S7_aggregate",
+    "in": 90,
+    "out": 38,
+    "dropped": 0,
+    "r2_rows": 38,
+    "r2_status": {
+      "impacted": 8,
+      "not_impacted": 0,
+      "contested": 3,
+      "insufficient": 6
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "source_id": "C13",
+ "voices": [
+  {
+   "speaker_name": "Jeremy Kun",
+   "mode": "authored",
+   "event_tag": "both",
+   "sentiment": -2,
+   "sentiment_target": "timing and form of announcement",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Says they should have collaborated quietly instead of dumping slop; suspects AI-race/IPO pressure drove the announcement.",
+   "claims": [
+    {
+     "quote": "At least, they could quietly collaborate with the community, and thereby wait until they have a more lucid, unambiguously correct proof, rather than dump a pile of slop on the community.",
+     "area": "number_theory",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I can only imagine that the perceived financial pressures around the AI race/IPO caused them to announce this now.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Austin Seipp",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "reliability of Lean proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Explains Lean's small trusted kernel; correctness hinges on theorem statements being right, so some skepticism is warranted.",
+   "claims": [
+    {
+     "quote": "Unless Claude is either 1) finding bugs in the Lean kernel to exploit them, 2) using 'sorry' (a very convenient tool in Lean used as a placeholder for proofs, but it can literally allow you to prove False), then it mostly comes down to: are all the theorems stated correctly? This is trickier than it sounds, of course, so some skepticism is certainly warranted in my opinion!",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Thomas Ptacek",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "dismissive HN reactions",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Defends the HN discussion as useful for short-circuiting standard dismissals, recalling an embarrassing earlier thread on Alpöge.",
+   "claims": [
+    {
+     "quote": "It is in fact quite useful in this context to short circuit a whole raft of standard dismissals!",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "implicit"
+    },
+    {
+     "quote": "We went through this with Alpöge over the Jacobian Conjecture and the resulting thread was pretty embarrassing.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "implicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Simon Willison",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "human role in the proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Rejects claim that the AI did nearly all the work in this case.",
+   "claims": [
+    {
+     "quote": "That's clearly not true here.",
+     "area": null,
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "implicit"
+    }
+   ]
+  }
+ ]
+}

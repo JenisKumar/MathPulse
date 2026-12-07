@@ -1,0 +1,56 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "A10",
+  "text_sha256": "967bcb76d6b7f334a21f251b8a32e282cb4b5117b43d2f3e555dc9e570dfbf17",
+  "response": {
+    "source_id": "A10",
+    "voices": [
+      {
+        "speaker_name": "Levent Alpöge",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "own Claude-assisted RH proof",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Says Claude left him behind; expects the long argument to be massively simplified.",
+        "claims": [
+          {
+            "quote": "Claude flew, and danced, and sparkled near that finish line … Claude began to leave me in awe.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "My intuition insists it will be massively simplified, likely immediately.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Filippo A. E. Nuccio",
+        "mode": "quoted",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 2,
+        "sentiment_target": "content of Alpöge's proof",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Enthusiastic: the argument draws on all of number theory of the last 50 years.",
+        "claims": [
+          {
+            "quote": "WOW, this is gorgeous: it basically contains all number theory produced in the last 50 years, in all branches of the discipline.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

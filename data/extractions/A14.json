@@ -1,0 +1,76 @@
+{
+ "source_id": "A14",
+ "voices": [
+  {
+   "speaker_name": "Alex Kontorovich",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "Lean-verified RH proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Does not yet understand it but trusts Lean's pickiness; still has to do the work; awed.",
+   "claims": [
+    {
+     "quote": "Does that mean I understand it? Not yet. But the computer is extraordinarily picky, way pickier than I am and so if you can satisfy the computer, there’s a very, very good chance you’re going to satisfy me too,",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Navier-Stokes fell and now the Riemann Hypothesis,",
+     "area": "number_theory",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Martin Bridson",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "significance of the announcement",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Historic announcement, but the path to real understanding will be long and difficult.",
+   "claims": [
+    {
+     "quote": "This is an announcement of historic significance, which holds the promise of a dramatic transformation in the perception of what is possible in the struggle to extend the human understanding of mathematics,",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "But the journey from today’s announcement to a place of real understanding will be long and difficult.",
+     "area": null,
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Levent Alpöge",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "working with Claude",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Claude outpaced him near the finish line.",
+   "claims": [
+    {
+     "quote": "Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line,",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

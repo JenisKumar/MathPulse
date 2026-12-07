@@ -1,0 +1,31 @@
+{
+ "source_id": "C06",
+ "voices": [
+  {
+   "speaker_name": "Association for Human Mathematics",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": -2,
+   "sentiment_target": "OpenAI's manuscript release",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Rejects claim the release advances mathematics, calls it a demonstration of power, and urges mathematicians to stop working with OpenAI.",
+   "claims": [
+    {
+     "quote": "Releasing over 700 files at once is not a demonstration of scholarship, but a demonstration of power. We urge mathematicians to discontinue their work with OpenAI and to return to a vision of science that centers human understanding.",
+     "area": "whole_field",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "In ignoring the central premise of the Advisory Group’s position, OpenAI has indicated total disregard for the norms of scientific research",
+     "area": "whole_field",
+     "activity": null,
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "C17",
+  "text_sha256": "7ffe83e97fd137a8bc273d6bd85f9871e10a6c278ed1d6a43ca91407133c8cf2",
+  "response": {
+    "source_id": "C17",
+    "voices": [
+      {
+        "speaker_name": "Andrew Sutherland",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 1,
+        "sentiment_target": "machine verification of the Lean proof",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Ran and documented independent checks; all kernels and comparators accept the published proof.",
+        "claims": [
+          {
+            "quote": "All checks have finished.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "The published Lean source compiles without errors, the five headline theorems depend only on the three standard axioms, every module has been replayed through the Lean kernel, two independently written kernels, nanoda and con-leche, accept the full exported proof, and lean4lean accepts every compiled module.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

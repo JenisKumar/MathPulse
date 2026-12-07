@@ -1,0 +1,10 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "A08",
+  "text_sha256": "a8b6513f00d97f7118bb14c6a1ebc5a55c743eec027e731054cf72fbab31e288",
+  "response": {
+    "source_id": "A08",
+    "voices": []
+  }
+}

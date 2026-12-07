@@ -1,0 +1,29 @@
+{
+  "llm_vs_vader_all": {
+    "n": 90,
+    "raw_agreement": 0.311,
+    "raw_agreement_3class": 0.489,
+    "kappa_3class": 0.167,
+    "kappa_quadratic_5pt": 0.402,
+    "status": "ok"
+  },
+  "human_vs_human": {
+    "n": 0,
+    "status": "pending"
+  },
+  "llm_vs_gold": {
+    "n": 0,
+    "status": "pending"
+  },
+  "vader_vs_gold": {
+    "n": 0,
+    "status": "pending"
+  },
+  "gold_sample_size": 25,
+  "gold_labelled": 0,
+  "gold_mathematicians": 13,
+  "claims_llm_vs_gold": {
+    "status": "pending",
+    "n_voices": 0
+  }
+}

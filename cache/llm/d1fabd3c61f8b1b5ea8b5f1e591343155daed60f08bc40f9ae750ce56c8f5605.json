@@ -1,0 +1,51 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "B14",
+  "text_sha256": "b6f2fd48d9095a21c75c61a7af8b75d3e8055a228d2ea8483313a3ad18cdef5b",
+  "response": {
+    "source_id": "B14",
+    "voices": [
+      {
+        "speaker_name": "Giovanni Brigati",
+        "mode": "authored",
+        "event_tag": "both",
+        "sentiment": 0,
+        "sentiment_target": "AI-proved RH and need for time and funding",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Calls Alpöge's proof historic if error-free; says theorem-proving is no longer a human prerogative; asks society for time and public funding.",
+        "claims": [
+          {
+            "quote": "Assuming there are no errors in the formalization or in the compilation, this is a historic moment. On the other hand, it will take an enormous amount of time for the scientific community to understand and absorb something of this magnitude.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "OpenAI, too, has published hundreds of papers (of varying correctness) in recent months, settling entire areas of mathematics.",
+            "area": "whole_field",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Within our community, every paradigm is in question: publication, research, teaching, our very raison d’être.",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Support us, and keep funding our discoveries, and with them university positions for our students and for our colleagues on precarious contracts.",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

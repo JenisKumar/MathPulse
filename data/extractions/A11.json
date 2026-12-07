@@ -1,0 +1,50 @@
+{
+ "source_id": "A11",
+ "voices": [
+  {
+   "speaker_name": "Maksym Radziwiłł",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": -1,
+   "sentiment_target": "Lean-only proof and Alpöge's note",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Lean proof short-circuits understanding; the note has nonsensical statements and does not answer why.",
+   "claims": [
+    {
+     "quote": "If the symbols are right and follow the rules, then the symbols are a valid proof.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "The object of mathematics as the rest of science is really the question ‘why?’ and this doesn’t answer it at all.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Simon DeDeo",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "verification of Alpöge's Lean code",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Compiled the proof and expects no hidden tricks.",
+   "claims": [
+    {
+     "quote": "I’d be very surprised if there were any secret tricks,",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

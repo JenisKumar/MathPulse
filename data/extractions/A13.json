@@ -1,0 +1,121 @@
+{
+ "source_id": "A13",
+ "voices": [
+  {
+   "speaker_name": "Hector Pasten",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "consequences of the RH proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "If correct and understood, the proof completes a dictionary between branches of math, like a Rosetta Stone.",
+   "claims": [
+    {
+     "quote": "If the proof is correct and understood, this completes a dictionary between different branches of math where the connections were only partial,",
+     "area": "number_theory",
+     "activity": null,
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Carlo Pagano",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "new ideas in the proof",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "If true, new ideas likely open new avenues in number theory with immense impact.",
+   "claims": [
+    {
+     "quote": "If true, even from a first high level scan of the summary of the proposed argument, it is very plausible to me that the new ideas in the proof will open up brand new avenues of thinking in number theory and have an immense impact beside the obviously extremely influential result in itself,",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Andrew Sutherland",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "Alpöge–Claude RH proof",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "After compiling it, calls it a historic moment and human triumph, while much work remains to understand it.",
+   "claims": [
+    {
+     "quote": "This is indeed an historic moment,",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "I know there will be a wide range of reactions in our community, but to me this is a human triumph, and a day for celebration.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "There is much work to be done to understand the mathematical details of the proof,",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Levent Alpöge",
+   "mode": "quoted",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "own proof claim",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Elegiac but optimistic: sees the result as a dawn of something greater.",
+   "claims": [
+    {
+     "quote": "It is natural to feel that this is an end, in my case a loss of a principal guiding light,",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Joseph Howlett",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "significance of the RH proof",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Reporter states the proof will transform mathematics and is the most staggering possible AI achievement.",
+   "claims": [
+    {
+     "quote": "There is no superlative strong enough for how this will transform mathematics, instantly unlocking a deluge of truths contingent upon the ambitious conjecture.",
+     "area": "whole_field",
+     "activity": null,
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "But after a year of watching LLMs surpass one math benchmark after another, there is no more staggering achievement it could possibly reach.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

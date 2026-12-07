@@ -1,0 +1,44 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "B03",
+  "text_sha256": "0c4eeb5688199c43e712e7e4f3eebf2ef0755960194db626564e51aa86b0cf1c",
+  "response": {
+    "source_id": "B03",
+    "voices": [
+      {
+        "speaker_name": "Michael Harris",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": -2,
+        "sentiment_target": "OpenAI's conduct and the 722-paper release",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Condemns the release as pillaging of the mathematical commons, alleges rights violations, and refuses to read or help verify the papers as an unpaid 'Mechanical Turk'.",
+        "claims": [
+          {
+            "quote": "It’s just another episode in the long series of obfuscations and broken promises, starting with its name, that have made OpenAI a byword for mendacity.",
+            "area": null,
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Since these papers were used to train OpenAI’s commercial models, and were cited in the paper dump that served as a backdrop to OpenAI’s ongoing marketing operation, I contend that OpenAI violated our rights as authors.",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "In other words, OpenAI expects the mathematical community to set aside its own priorities and to devote its time and energy to verifying and explicating OpenAI’s 722 papers, placing mathematicians in the subordinate position relative to the tech industry of the Mechanical Turks, a development I anticipated just over a year ago.",
+            "area": "whole_field",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

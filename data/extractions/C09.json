@@ -1,0 +1,31 @@
+{
+ "source_id": "C09",
+ "voices": [
+  {
+   "speaker_name": "Lean FRO and Mathlib Initiative",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 2,
+   "sentiment_target": "correctness of Alpöge's Lean proof",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Certifies statement and proof correct after community checks with multiple independent kernels; congratulates Alpöge.",
+   "claims": [
+    {
+     "quote": "We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement.",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

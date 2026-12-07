@@ -1,0 +1,44 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "A02",
+  "text_sha256": "9fcd404dcfb526f7de20aa083f4addd14b143c108f46a0b90087833eed312088",
+  "response": {
+    "source_id": "A02",
+    "voices": [
+      {
+        "speaker_name": "OpenAI",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": 1,
+        "sentiment_target": "status of released manuscripts",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Repository README frames manuscripts as raw research data at mixed verification stages, warns unformalized results may have issues, defers on credit.",
+        "claims": [
+          {
+            "quote": "This collection includes results at different stages of verification. Not all have accompanying Lean formalizations.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly.",
+            "area": null,
+            "activity": "verification",
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

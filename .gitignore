@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MathPulse
+.env
+.venv/
+node_modules/
+web/.next/
+web/out/
+# Full source texts are kept locally only (copyright); quotes + offsets live in out/
+data/text/
+data/manual_text/*.txt
+data/staging/*/text/
+data/staging/

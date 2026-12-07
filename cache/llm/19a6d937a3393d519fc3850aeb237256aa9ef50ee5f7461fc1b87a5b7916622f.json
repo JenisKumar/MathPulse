@@ -1,0 +1,37 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "B04",
+  "text_sha256": "0573b206ced67f4bb038611ce23b0ebc6c00da32207c03b5ca92d675d4821c72",
+  "response": {
+    "source_id": "B04",
+    "voices": [
+      {
+        "speaker_name": "Jeremy Avigad",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": -1,
+        "sentiment_target": "OpenAI dump's readability and formalisation",
+        "firsthand": true,
+        "hearsay": false,
+        "stance_summary": "Joint post (7 formalisation experts): the dump has astonishing mathematics but disregards readers; mismatched informal/formal pairs; urges careful, community-led formalisation.",
+        "claims": [
+          {
+            "quote": "OpenAI’s later dump contains astonishing and important mathematics, and at the same time shows a remarkable disregard for readers and for building understanding (some results have been retracted, many of the informal/formal pairs diverge in subtle or significant ways, and most of the informal writeups are impenetrable).",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "We are generally optimistic about the role AI can play, but we are deeply concerned by some recent calls to formalize everything as quickly as possible.",
+            "area": "logic_formal_methods",
+            "activity": "verification",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

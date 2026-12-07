@@ -1,0 +1,4 @@
+source_id,title,author,public_affiliation,url,date,credibility_tier,source_type,platform,paywalled,event,text_origin,verified_voices
+A08,OpenAI posts 700 maths preprints online: mathematicians are up in arms,Davide Castelvecchi,Nature,https://www.nature.com/articles/d41586-026-03196-8,2026-10-07,Medium-High,reporting,news,true,openai_722,abstract,0
+A09,‘Mathematics is more than a mechanical process’ — why I think the field will survive OpenAI’s disruption,Ursula Martin,University of Oxford,https://www.nature.com/articles/d41586-026-03622-x,2026-11-06,High,expert,news,true,openai_722,abstract,1
+A12,Mathematicians astounded by AI and human-written proofs of iconic Riemann hypothesis,Davide Castelvecchi,Nature,https://www.nature.com/articles/d41586-026-03812-7,2026-11-20,Medium-High,reporting,news,true,alpoge_riemann,abstract,4

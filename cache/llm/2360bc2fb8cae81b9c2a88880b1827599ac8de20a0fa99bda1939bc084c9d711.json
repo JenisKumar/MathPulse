@@ -1,0 +1,44 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "B08",
+  "text_sha256": "da68d90db3640747c005e3a7a987b16a2d1e80ea2caecfcc0f18ee5a00097a04",
+  "response": {
+    "source_id": "B08",
+    "voices": [
+      {
+        "speaker_name": "Michael Harris",
+        "mode": "authored",
+        "event_tag": "both",
+        "sentiment": -2,
+        "sentiment_target": "OpenAI's incursion and the unreadable RH proof",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Frames OpenAI's release as a massive incursion; says the Alpöge RH proof matches his 'million pages of code' prediction with no understanding yet; urges shunning OpenAI hires.",
+        "claims": [
+          {
+            "quote": "My decision to begin the talk with the parallel between the despair felt by the indigenous inhabitants of North America at the massive arrival of settlers in their homeland and the despair felt by members of my audience at OpenAI’s massive incursion on the mathematical landscape turned out to be prescient.",
+            "area": null,
+            "activity": null,
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "So my prediction was of the right order of magnitude. No one is talking of understanding yet, and very little sense can be extracted from the sketch in Alpöge’s four-page announcement, but some, starting with Alpöge himself, anticipate that some kind of understanding will eventually emerge.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Concretely, a mathematician who chooses to work for OpenAI after October 6 should be shunned.",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": null,
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

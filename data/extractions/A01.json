@@ -1,0 +1,45 @@
+{
+ "source_id": "A01",
+ "voices": [
+  {
+   "speaker_name": "OpenAI",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 2,
+   "sentiment_target": "own release of AI maths results",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "OpenAI presents the release as new results from an internal model, with Lean formalizations and funding to help mathematicians understand AI results.",
+   "claims": [
+    {
+     "quote": "We’re releasing a broad range of new mathematical results produced by an internal frontier model.",
+     "area": "whole_field",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "As part of our GitHub repository, we are sharing formalizations of many of the proofs in Lean, a programming language that allows mathematical proofs to be checked by a computer.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "For this release, we’re publishing the results in a GitHub repository, with protocols for paper revisions and citations.",
+     "area": "whole_field",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "We want this progress to push the frontier of human knowledge and enable further progress in mathematics.",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

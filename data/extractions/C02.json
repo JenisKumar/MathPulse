@@ -1,0 +1,107 @@
+{
+ "source_id": "C02",
+ "voices": [
+  {
+   "speaker_name": "Will Sawin",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI number theory results",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Reviewed the 31 number-theory result families; judges all consistent with conventional wisdom rather than surprising.",
+   "claims": [
+    {
+     "quote": "There are 31 \"result families\" in the Number Theory section of the OpenAI research catalog. Of these, I think it's likely that all of them are with conventional wisdom, in the sense that >50% of experts thought that the statement was >50% likely to be true.",
+     "area": "number_theory",
+     "activity": "conjecture",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Nik Weaver",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "Naimark's problem counterexample",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Highlights the claimed ZFC counterexample to Naimark's problem as a result that contradicted his own expectation.",
+   "claims": [
+    {
+     "quote": "It's been known since 2004 that the existence of a counterexample is consistent with ZFC, and I think it's probably fair to say that the conventional wisdom was that a positive solution would also be consistent with ZFC. That's certainly what I expected, at least.",
+     "area": "analysis_pde",
+     "activity": "conjecture",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Joshua P. Swanson",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "algebraic combinatorics results",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Went through one result in detail: clever and fast but not crazy; results agree with expectations and likely add no new techniques.",
+   "claims": [
+    {
+     "quote": "I've gone through 169 in some detail and so will remark on the novelty of the proof.",
+     "area": "combinatorics",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Clever, and done very fast, but not crazy. My impression is that the other two are similarly clever and fast but probably don't introduce really new techniques.",
+     "area": "combinatorics",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Pace Nielsen",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "zeta critical strip results",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Finds most surprising that conventional methods yielded three proofs narrowing the zeta critical strip.",
+   "claims": [
+    {
+     "quote": "IMO, the biggest thing that goes against conventional wisdom is that there would be 3(!) proofs using conventional technology, to show the critical strip for the Riemann zeta-function can be narrowed.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "implicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Timothy Chow",
+   "mode": "authored",
+   "event_tag": "openai_722",
+   "sentiment": 0,
+   "sentiment_target": "surprising OpenAI results",
+   "firsthand": false,
+   "hearsay": true,
+   "stance_summary": "Relays Scott Aaronson's view that the Unitary Synthesis result contradicted expectations, and notes opinion on the Unique Games Conjecture.",
+   "claims": [
+    {
+     "quote": "This is the opposite of what most of us expected, and could have implications for e.g. the computational problem of decoding Hawking radiation from a black hole and many other problems in quantum complexity theory",
+     "area": "applied_computational",
+     "activity": "conjecture",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

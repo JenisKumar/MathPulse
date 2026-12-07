@@ -1,0 +1,83 @@
+{
+ "source_id": "C05",
+ "voices": [
+  {
+   "speaker_name": "Miroslav Olšák",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 1,
+   "sentiment_target": "trust base of Lean verification",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Explains sandboxed export and multiple kernels; no known exploit, but challenge statements and some tooling still need trust.",
+   "claims": [
+    {
+     "quote": "Currently, there is no known exploit to any of the Lean kernels, and it is practically impossible for a bug to be lurking in the con-... unless it for a hardware issue.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "Alpöge also proved certain generalizations, but I am unsure if people looked into the exact generalizations in this paranoid settings",
+     "area": "number_theory",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Chris Bailey",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": 0,
+   "sentiment_target": "weak points in proof checking",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Exploiting all checkers at once is increasingly hard, but nobody inspects export contents deeply; exporter/comparator remain the weakest link.",
+   "claims": [
+    {
+     "quote": "No one in practice (not even for this RH announcement) is visually inspecting pretty-printed export contents in any real depth",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "if I had to point to the weakest part of the whole process relatively speaking, it would be this.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Timothy Chow",
+   "mode": "authored",
+   "event_tag": "both",
+   "sentiment": 1,
+   "sentiment_target": "gold-standard Lean checking",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Summarises what a human must check; formally verified kernels like con-leche give strong guarantees; notes OpenAI configs had unexplained allowances.",
+   "claims": [
+    {
+     "quote": "it's a much stronger guarantee than simply, \"We tried really hard to find bugs and didn't find any.\"",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "it seems that in the big OpenAI release, definition_names was nonempty in some cases for no good reason",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "C16",
+ "voices": [
+  {
+   "speaker_name": "Eric McCorkle",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": -1,
+   "sentiment_target": "how RH research was valued",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Argues the LLM proof shows nobody really cared about proving RH, since funding and careers never supported it.",
+   "claims": [
+    {
+     "quote": "My takeaway regarding the LLM-generated proof of the Remann Hypothesis is that we didn't actually care about proving it.",
+     "area": "number_theory",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "If you'd tried to get grant money, you'd have been denied.",
+     "area": null,
+     "activity": "careers_training",
+     "impact": null,
+     "explicitness": "implicit"
+    }
+   ]
+  }
+ ]
+}

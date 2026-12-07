@@ -1,0 +1,38 @@
+{
+ "source_id": "B11",
+ "voices": [
+  {
+   "speaker_name": "David Bessis",
+   "mode": "authored",
+   "event_tag": "alpoge_riemann",
+   "sentiment": -1,
+   "sentiment_target": "AI-assisted RH proof and fall of the theorem economy",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Sees the Alpöge announcement as realising his 'nuclear scenario'; feels vindicated yet puzzled, worried and sad; calls it both disaster and near-miracle.",
+   "claims": [
+    {
+     "quote": "Two days after my talk, on November 20, Levent Alpöge announced his proposed AI-assisted proof of the Riemann hypothesis.",
+     "area": "number_theory",
+     "activity": "proof",
+     "impact": null,
+     "explicitness": "implicit"
+    },
+    {
+     "quote": "In theory, I should feel vindicated and happy. In practice, I am also puzzled, worried, and sad.",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "The mix of colors (two greens, two reds, and the rest in between) reflects my ambivalence about the fall of the theorem economy, which I view as both a first-order disaster and a near-miracle.",
+     "area": "whole_field",
+     "activity": "careers_training",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "source_id": "A07",
+ "voices": [
+  {
+   "speaker_name": "Johan Commelin",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "Lean formalizations in OpenAI release",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Lean statements need human expert review; some formalizations appear weaker than paper claims.",
+   "claims": [
+    {
+     "quote": "That’s not something that can be established automatically, it needs human experts to read the Lean code",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "some of the formalizations [appear to] prove weaker statements than what’s claimed in the paper. Or only formalize parts of the result claimed on paper.",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Chaim Goodman-Strauss",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "readability of OpenAI papers",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "An aperiodic-tile paper has novel ideas but is needlessly hard to read, likely representative of the corpus.",
+   "claims": [
+    {
+     "quote": "unnecessarily difficult to read… I figure this is pretty representative across the corpus.",
+     "area": "geometry_topology",
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Mihalis Dafermos",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": -1,
+   "sentiment_target": "OpenAI papers in his area",
+   "firsthand": true,
+   "hearsay": false,
+   "stance_summary": "Papers in his area are too vaguely written to constitute a verifiable proof.",
+   "claims": [
+    {
+     "quote": "In their current form at least, the papers are written in a very synoptic style and look far from constituting in of themselves a proof, let alone a proof that a person could verify,",
+     "area": "analysis_pde",
+     "activity": "proof",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Jeremy Avigad",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": 1,
+   "sentiment_target": "OpenAI release",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Sees major advances in the release and expects the community to learn from developing Lean translation processes.",
+   "claims": [
+    {
+     "quote": "It’s clear that the OpenAI release includes major advances",
+     "area": "whole_field",
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "We will learn a lot from the processes the mathematical community will develop to address the problem [of translating back and forth from Lean].",
+     "area": "logic_formal_methods",
+     "activity": "verification",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    }
+   ]
+  },
+  {
+   "speaker_name": "Daniel Litt",
+   "mode": "quoted",
+   "event_tag": "openai_722",
+   "sentiment": 0,
+   "sentiment_target": "status of OpenAI papers",
+   "firsthand": false,
+   "hearsay": false,
+   "stance_summary": "Suggests treating the papers as research findings or raw data rather than results; a very unusual situation.",
+   "claims": [
+    {
+     "quote": "something like ‘research findings’ or ‘raw data’ at this point",
+     "area": null,
+     "activity": "publishing",
+     "impact": "impacted",
+     "explicitness": "explicit"
+    },
+    {
+     "quote": "very unusual situation",
+     "area": null,
+     "activity": null,
+     "impact": null,
+     "explicitness": "explicit"
+    }
+   ]
+  }
+ ]
+}

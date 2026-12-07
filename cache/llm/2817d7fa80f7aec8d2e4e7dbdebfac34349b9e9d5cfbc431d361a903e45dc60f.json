@@ -1,0 +1,89 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "C04",
+  "text_sha256": "55b412e5f1cff41e7df516bbeda1803e9be8d175e9960237392549d2a9906ba9",
+  "response": {
+    "source_id": "C04",
+    "voices": [
+      {
+        "speaker_name": "Will Sawin",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": 1,
+        "sentiment_target": "protecting human priority",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Advises posting a nearly finished writeup if an AI solution appears; human solvers will still get credit.",
+        "claims": [
+          {
+            "quote": "If you actually have a writeup that is 90% finished, I think there is no problem",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Almost everyone will want to give credit to a human solver when they solved it first and were just slower to write it up",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "David White",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": 0,
+        "sentiment_target": "panic-publishing after AI news",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Urges mathematicians, especially tenured ones, to resist panic-publishing in response to AI results and keep quality over quantity.",
+        "claims": [
+          {
+            "quote": "If thousands of mathematicians now think \"I had better dump my nearly finished work onto arXiv before AI gets there,\" we may collectively overwhelm arXiv, journals, and referees with work that we ourselves would previously have regarded as premature.",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Anyway, for those  with job security, this seems like a good moment to resist the panic rather than contribute to it.",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      },
+      {
+        "speaker_name": "Alex Elzenaar",
+        "mode": "authored",
+        "event_tag": "openai_722",
+        "sentiment": -2,
+        "sentiment_target": "pressure on junior mathematicians",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "PhD student describes stress and considering leaving mathematics given AI scooping and faster publishing expectations.",
+        "claims": [
+          {
+            "quote": "Since all this started I have been considering leaving mathematics because it is too much on top of the already stressful postdoc market",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "it is already really bad that we have to deal with possibly being scooped by a tech company",
+            "area": "whole_field",
+            "activity": "publishing",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}

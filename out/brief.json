@@ -1,0 +1,173 @@
+{
+  "funder": [
+    {
+      "text": "Loud vs credible: everyone averages 0.322 (n=87) on the -2..+2 scale; High-tier mathematicians average 0.464 (n=56).",
+      "evidence_claim_ids": [],
+      "keys": []
+    },
+    {
+      "text": "Combinatorics: candidate investment area, credible voices agree it is impacted. 2 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "C01-V03-C2"
+      ],
+      "keys": [
+        "area:combinatorics"
+      ]
+    },
+    {
+      "text": "Analysis pde: candidate investment area, credible voices agree it is impacted. 2 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A07-V03-C1"
+      ],
+      "keys": [
+        "area:analysis_pde"
+      ]
+    },
+    {
+      "text": "Geometry topology: candidate investment area, credible voices agree it is impacted. 2 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A07-V02-C1"
+      ],
+      "keys": [
+        "area:geometry_topology"
+      ]
+    },
+    {
+      "text": "Logic formal methods: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A05-V01-C1"
+      ],
+      "keys": [
+        "area:logic_formal_methods"
+      ]
+    },
+    {
+      "text": "Conjecture: candidate investment area, credible voices agree it is impacted. 3 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "C02-V01-C1"
+      ],
+      "keys": [
+        "activity:conjecture"
+      ]
+    },
+    {
+      "text": "Verification: candidate investment area, credible voices agree it is impacted. 12 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A05-V01-C1"
+      ],
+      "keys": [
+        "activity:verification"
+      ]
+    },
+    {
+      "text": "Publishing: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A07-V02-C1"
+      ],
+      "keys": [
+        "activity:publishing"
+      ]
+    },
+    {
+      "text": "Careers training: candidate investment area, credible voices agree it is impacted. 7 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "B14-V01-C4"
+      ],
+      "keys": [
+        "activity:careers_training"
+      ]
+    },
+    {
+      "text": "Number theory: contested among credible voices, fund verification research. 18 High-tier sources say impacted, 1 say not.",
+      "evidence_claim_ids": [
+        "A14-V03-C1"
+      ],
+      "keys": [
+        "area:number_theory"
+      ]
+    },
+    {
+      "text": "Whole field: contested among credible voices, fund verification research. 11 High-tier sources say impacted, 1 say not.",
+      "evidence_claim_ids": [
+        "B14-V01-C2"
+      ],
+      "keys": [
+        "area:whole_field"
+      ]
+    },
+    {
+      "text": "Proof: contested among credible voices, fund verification research. 19 High-tier sources say impacted, 1 say not.",
+      "evidence_claim_ids": [
+        "A14-V03-C1"
+      ],
+      "keys": [
+        "activity:proof"
+      ]
+    }
+  ],
+  "department": [
+    {
+      "text": "Refereeing: status insufficient. 1 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A09-V01-C3"
+      ],
+      "keys": [
+        "activity:refereeing"
+      ]
+    },
+    {
+      "text": "Verification: status impacted. 12 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A05-V01-C1"
+      ],
+      "keys": [
+        "activity:verification"
+      ]
+    },
+    {
+      "text": "Publishing: status impacted. 7 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "A07-V02-C1"
+      ],
+      "keys": [
+        "activity:publishing"
+      ]
+    },
+    {
+      "text": "Teaching: status insufficient. 1 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "C01-V04-C1"
+      ],
+      "keys": [
+        "activity:teaching"
+      ]
+    },
+    {
+      "text": "Careers training: status impacted. 7 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "B14-V01-C4"
+      ],
+      "keys": [
+        "activity:careers_training"
+      ]
+    }
+  ],
+  "edtech": [
+    {
+      "text": "Math education: status insufficient. 0 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [],
+      "keys": [
+        "area:math_education"
+      ]
+    },
+    {
+      "text": "Teaching: status insufficient. 1 High-tier sources say impacted, 0 say not.",
+      "evidence_claim_ids": [
+        "C01-V04-C1"
+      ],
+      "keys": [
+        "activity:teaching"
+      ]
+    }
+  ]
+}

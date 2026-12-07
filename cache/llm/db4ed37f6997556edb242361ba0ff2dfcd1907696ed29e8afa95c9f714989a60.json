@@ -1,0 +1,51 @@
+{
+  "model": "claude-code-agent (Claude Opus 5.5)",
+  "prompt_version": "v1",
+  "source_id": "B13",
+  "text_sha256": "649eb58f8c81e2f459e9c5ec74c8ef34424f3fe2567fbd11370be888c7951a2f",
+  "response": {
+    "source_id": "B13",
+    "voices": [
+      {
+        "speaker_name": "Ben Green",
+        "mode": "authored",
+        "event_tag": "alpoge_riemann",
+        "sentiment": 0,
+        "sentiment_target": "Alpöge's RH proof and its lack of understanding",
+        "firsthand": false,
+        "hearsay": false,
+        "stance_summary": "Accepts the Lean proof as essentially certain but says no one understands it; expects a monograph in 1-2 years; alarmed for young researchers and AI pace.",
+        "claims": [
+          {
+            "quote": "While we now have a proof of the Riemann Hypothesis, we are far from a mathematical understanding of the situation. At the time of writing, I do not believe that any human mathematician could come close to giving a coherent colloquium talk even on the broad strategy of the proof.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Such proofs are of little, if any, benefit to humanity. Indeed, knowing only that the Riemann Hypothesis is true changes almost nothing in the world: everyone believed it to be true anyway.",
+            "area": "number_theory",
+            "activity": "proof",
+            "impact": null,
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "There are profound concerns, however, for what a career in maths might look like for younger researchers, and unless managed carefully there is a real danger that human understanding of the subject will decrease dramatically in the long run.",
+            "area": "whole_field",
+            "activity": "careers_training",
+            "impact": "impacted",
+            "explicitness": "explicit"
+          },
+          {
+            "quote": "Widely available AI models are now operating at a level and a speed considerably beyond that of the top experts, and can be used to generate new mathematical arguments by users with very limited understanding of what they have done. This should be extremely alarming to us all.",
+            "area": "whole_field",
+            "activity": null,
+            "impact": "impacted",
+            "explicitness": "explicit"
+          }
+        ]
+      }
+    ]
+  }
+}
