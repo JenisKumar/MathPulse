@@ -1,0 +1,53 @@
+kind,annotator,id,label,area,activity,impact,person_class,note
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A06-V03,-1,,,,,unsustainable harvesting
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A07-V01,-1,,,,,formalizations flawed
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A07-V03,-1,,,,,papers not verifiable proofs
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A09-V01,-1,,,,,"sloppy preprints, critical of OpenAI"
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A12-V01,2,,,,,historic milestone
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A13-V04,1,,,,,mixed: end but proud
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A13-V05,2,,,,,no superlative strong enough
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A14-V03,2,,,,,"great time, Claude outpaced me"
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",A15-V02,2,,,,,revolution in mathematics
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",B06-V01,-1,,,,,incomplete formalizations dumped
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",B08-V01,-2,,,,,"shun OpenAI, despair"
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",B10-V02,-1,,,,,outrageous to release
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",B11-V01,0,,,,,ambivalent disaster and miracle
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C01-V01,1,,,,,verified but daunting
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C01-V05,-1,,,,,no human-readable proof
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C04-V02,0,,,,,resist panic but overwhelm worry
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C05-V02,0,,,,,technical neutral on trust
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C10-V02,-2,,,,,dead logical artifacts
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C12-V04,1,,,,,"useful assistant, citation weakness"
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C12-V05,2,,,,,solving open problems is good
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C14-V03,1,,,,,excited but soundness concern
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C14-V04,0,,,,,neutral observation on peer review
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C14-V05,0,,,,,neutral report of review
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C16-V01,-1,,,,,we did not care about RH
+sentiment,"AI annotator 1 (Claude Sonnet, blind)",C18-V01,1,,,,,"proof real, hard to read"
+claims,"AI annotator 1 (Claude Sonnet, blind)",A07-V01,,logic_formal_methods,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A07-V02,,,publishing,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A07-V03,,,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A07-V03,,,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A07-V05,,whole_field,publishing,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A13-V05,,whole_field,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A13-V05,,whole_field,conjecture,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A15-V01,,whole_field,,not_impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",A15-V01,,logic_formal_methods,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B05-V01,,whole_field,careers_training,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B05-V01,,whole_field,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B05-V01,,whole_field,publishing,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B07-V01,,number_theory,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B07-V01,,number_theory,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B14-V01,,whole_field,publishing,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B14-V01,,whole_field,teaching,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B14-V01,,whole_field,careers_training,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B14-V01,,number_theory,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",B14-V01,,whole_field,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C01-V01,,number_theory,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C01-V01,,logic_formal_methods,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C01-V02,,number_theory,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C01-V03,,number_theory,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C05-V01,,logic_formal_methods,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C17-V01,,logic_formal_methods,verification,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C18-V01,,number_theory,proof,impacted,,
+claims,"AI annotator 1 (Claude Sonnet, blind)",C18-V01,,logic_formal_methods,verification,impacted,,

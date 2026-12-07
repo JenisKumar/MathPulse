@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T09:52:57+00:00",
+  "generated_at": "2026-12-07T09:59:57+00:00",
   "config": {
     "llm": {
       "provider": "agent",
@@ -83,8 +83,8 @@
     "voices": 90,
     "claims": 185,
     "voices_non_primary": 87,
-    "mathematician_voices": 57,
-    "high_tier_voices": 58,
+    "mathematician_voices": 58,
+    "high_tier_voices": 59,
     "impact_claims": 145,
     "rejected": 78,
     "paywalled": 3,
@@ -1294,7 +1294,7 @@
       "evidence_url": "https://zbmath.org/authors/saha.abhishek",
       "suggested_by": "web-research",
       "bio_50w": "Abhishek Saha's zbMATH Open profile, linked to a Queen Mary University of London homepage, lists 36 publications since 2008, nearly all in number theory (35), with topological and Lie groups. Frequent co-authors are Ameya Pitale and Ralf Schmidt; he publishes in Compositio Mathematica and Mathematische Annalen. Al Jazeera calls him a mathematics professor.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A15"
       ],
@@ -1316,7 +1316,7 @@
       "evidence_url": "https://agmai.org/",
       "suggested_by": "web-research",
       "bio_50w": "AGMAI is a nine-member group hosted at the Institute for Advanced Study that advises AI companies on interactions with mathematical research. Members include Charles, De Lellis, Gowers, Hairer, Srivastava, Tillmann, Vakil, Witten and Wood. It formed after OpenAI approached some members; it says it operates independently and members are unpaid.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C08"
       ],
@@ -1338,7 +1338,7 @@
       "evidence_url": "https://ahmath.org/",
       "suggested_by": "web-research",
       "bio_50w": "The Association for Human Mathematics is a membership organisation founded in September 2026 that its website says has over 1,200 members. It publishes statements, recommendations on hiring, tenure, doctoral advising and LLM use in journal review, and runs working groups. Its Communications Working Group issued statements on the OpenAI release and the RH announcement.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C06",
         "C07"
@@ -1363,7 +1363,7 @@
       "evidence_url": "https://aelzenaar.github.io/",
       "suggested_by": "web-research",
       "bio_50w": "Alex Elzenaar is a doctoral student in the School of Mathematics at Monash University, advised by Jessica Purcell, with thesis submission expected in mid-2027. His research connects classical geometry and algebra, especially building and studying group representations arising from geometry, linked to low-dimensional topology, knot theory and conformal geometry. PhD student, so classified adjacent.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C04"
       ],
@@ -1386,7 +1386,7 @@
       "evidence_url": "https://zbmath.org/authors/kontorovich.alex-v",
       "suggested_by": "web-research",
       "bio_50w": "Alex V. Kontorovich's zbMATH Open profile, linked to a Rutgers homepage, lists 62 publications since 2002, mainly in number theory (49), with Lie groups, group theory and dynamical systems. His most frequent co-author is Jean Bourgain. The Associated Press describes him as distinguished professor and chair of mathematics at Rutgers.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A14"
       ],
@@ -1409,7 +1409,7 @@
       "evidence_url": "https://zbmath.org/authors/granville.andrew-j",
       "suggested_by": "web-research",
       "bio_50w": "Andrew James Granville's zbMATH Open profile, linked to his Université de Montréal homepage, lists 195 publications since 1985, overwhelmingly in number theory (179) with combinatorics (25). His most frequent co-author is Kannan Soundararajan, followed by Carl Pomerance; he publishes often in American Mathematical Monthly and Acta Arithmetica.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A12"
       ],
@@ -1434,7 +1434,7 @@
       "evidence_url": "https://zbmath.org/authors/sutherland.andrew-v",
       "suggested_by": "web-research",
       "bio_50w": "Andrew V. Sutherland's zbMATH Open profile, which links to his MIT mathematics homepage, lists 65 publications since 2008, mainly in number theory (62) and algebraic geometry (39), plus four indexed software packages. His most frequent co-author is Francesc Fité. He is cited over a thousand times in zbMATH Open.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A05",
         "A13",
@@ -1462,7 +1462,7 @@
       "evidence_url": "https://zbmath.org/authors/moitra.ankur",
       "suggested_by": "web-research",
       "bio_50w": "Ankur Moitra's zbMATH Open profile lists 75 publications since 2009, mostly in computer science (54), combinatorics (16), statistics (14) and operations research. He publishes in venues such as SIAM Journal on Computing, Journal of the ACM and the Annals of Statistics. The MoMath panel description calls him a mathematics professor at MIT.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [],
       "voice_ids": []
     },
@@ -1480,7 +1480,7 @@
       "evidence_url": "https://austinseipp.com",
       "suggested_by": "web-research",
       "bio_50w": "Austin Seipp is a computer programmer in Austin, Texas. His Hacker News profile says he maintains the Jujutsu version control system and works at ersc.io. His homepage tracks his writing on projects and interests. He is not a professional mathematician, but his comment drew on familiarity with theorem provers such as Lean and Rocq.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C13"
       ],
@@ -1503,7 +1503,7 @@
       "evidence_url": "https://zbmath.org/authors/green.ben",
       "suggested_by": "web-research",
       "bio_50w": "Ben Green is a mathematician working mainly in number theory and combinatorics, including additive combinatorics. zbMATH Open lists about one hundred publications, mostly in number theory, records a Clay Research Award and EMS Prize, and links his Oxford homepage. In his LRB piece he describes himself as holding a professorship at Oxford University.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B13"
       ],
@@ -1523,7 +1523,7 @@
       "evidence_url": "https://news.ycombinator.com/user?id=btilly",
       "suggested_by": "web-research",
       "bio_50w": "Ben Tilly is a programmer whose Hacker News profile (btilly) says he has worked as a programmer since the last millennium and has taken part in many programming communities under the names Ben Tilly or tilly. The profile gives no employer. He commented on the foundations behind the Lean verification of the RH proof.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C14"
       ],
@@ -1546,7 +1546,7 @@
       "evidence_url": "https://zbmath.org/authors/conrad.brian",
       "suggested_by": "web-research",
       "bio_50w": "Brian Conrad is a mathematician working in arithmetic geometry and number theory. zbMATH Open lists about 55 publications, chiefly in algebraic geometry and number theory. Sources in this corpus describe him as at Stanford, as having closely reviewed Alessandro Masullo's proposed GRH proof, and quote him (via the New York Times) criticising Alpöge's release.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B10"
       ],
@@ -1568,7 +1568,7 @@
       "evidence_url": "https://zbmath.org/authors/pagano.carlo",
       "suggested_by": "web-research",
       "bio_50w": "Carlo Pagano's zbMATH Open profile lists 37 publications since 2017, mainly in number theory (25), with group theory and dynamical systems. His most frequent co-author by far is Peter Koymans, and his work appears in Acta Mathematica and IMRN. Scientific American describes him as a Concordia professor and visiting researcher at Google DeepMind.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A13"
       ],
@@ -1591,7 +1591,7 @@
       "evidence_url": "https://zbmath.org/authors/goodman-strauss.chaim",
       "suggested_by": "web-research",
       "bio_50w": "Chaim Goodman-Strauss's zbMATH Open profile lists 28 publications since 1997, mainly in convex and discrete geometry (15) and combinatorics (9), with group theory and dynamical systems. Co-authors include John Horton Conway and Heidi Burgiel. Quanta Magazine quoted him as being at the Museum of Mathematics, commenting on an aperiodic-tiling manuscript.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A07"
       ],
@@ -1614,7 +1614,7 @@
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=144854",
       "suggested_by": "web-research",
       "bio_50w": "Charles Bordenave is a probabilist. The Mathematics Genealogy Project records his PhD from École Polytechnique (2006) under François Baccelli. zbMATH Open lists about seventy publications, chiefly in probability theory, combinatorics and linear algebra, including random matrices and random graphs. In his Proofs and Prompts essay he describes himself as CNRS research director at Aix-Marseille University.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B05"
       ],
@@ -1637,7 +1637,7 @@
       "evidence_url": "https://arxiv.org/abs/2610.10072",
       "suggested_by": "web-research",
       "bio_50w": "Chenglong Ma is the sole author of arXiv:2610.10072, a 35-page math.NT/math.AT preprint posted on 7 October 2026 on invariant primes in Lubin-Tate space and the Hovey-Strickland classification. Jialong Deng's MathOverflow post describes him as a PhD student. His institution is not confirmed in the sources opened.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C03"
       ],
@@ -1659,7 +1659,7 @@
       "evidence_url": "https://github.com/ammkrn",
       "suggested_by": "web-research",
       "bio_50w": "Chris Bailey is the GitHub user ammkrn and author of nanoda_lib, a library implementing type inference and checking based on the Lean theorem prover; nanoda is one of the independent kernels used to check the RH proof. His GitHub profile gives no employer or location. Not to be confused with the attorney at christopherabailey.com.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C05"
       ],
@@ -1681,7 +1681,7 @@
       "evidence_url": "https://openalex.org/A5051410875",
       "suggested_by": "web-research",
       "bio_50w": "Christian P. Jäh is a mathematician at the Mathematisches Institut, University of Göttingen, working on real and complex analysis, especially PDE in the Hörmander tradition, according to his Mathstodon profile. OpenAlex (ORCID 0000-0002-0417-1275) lists 12 works on differential equations, boundary problems and mathematical physics. His Mathstodon account has about 290 followers.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C15"
       ],
@@ -1704,7 +1704,7 @@
       "evidence_url": "https://zbmath.org/authors/romik.dan",
       "suggested_by": "web-research",
       "bio_50w": "Dan Romik is a mathematician working in combinatorics and probability. zbMATH Open lists about 48 publications, chiefly in combinatorics and probability theory, with some number theory and statistical mechanics. In his Proofs and Prompts post he describes himself as a professor at UC Davis and founder of Rhombic Research.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B12"
       ],
@@ -1727,7 +1727,7 @@
       "evidence_url": "https://zbmath.org/authors/litt.daniel",
       "suggested_by": "web-research",
       "bio_50w": "Daniel Litt's zbMATH Open profile lists 35 publications since 2010, mainly in algebraic geometry (25) and number theory (12), with manifolds and cell complexes. His most frequent co-author is Aaron Landesman, and his work appears in Compositio Mathematica and Algebraic Geometry. Quanta Magazine identifies him with the University of Toronto.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A07"
       ],
@@ -1749,7 +1749,7 @@
       "evidence_url": "http://www.cs.cmu.edu/~dga/",
       "suggested_by": "web-research",
       "bio_50w": "David G. Andersen is a Professor in the Computer Science Department at Carnegie Mellon University and CTO of Enriched Ag. OpenAlex lists 232 works in networking, databases and data storage systems. His Hacker News profile (dgacmu) gives the same roles and mentions earlier time at the University of Utah, MIT and Google Brain.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C12",
         "C14"
@@ -1774,7 +1774,7 @@
       "evidence_url": "https://zbmath.org/authors/bessis.david",
       "suggested_by": "web-research",
       "bio_50w": "David Bessis is a former research mathematician turned writer. zbMATH Open lists about fourteen publications, mainly in group theory with some geometry and manifold topology. In his Substack post he states he quit mathematical research over fifteen years ago and now writes about mathematics and cognition, including a book on the subject.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B11"
       ],
@@ -1797,7 +1797,7 @@
       "evidence_url": "https://personal.denison.edu/~whiteda/",
       "suggested_by": "web-research",
       "bio_50w": "David White is an associate professor of mathematics at Denison University, with affiliations in Computer Science and the Data Analytics Program. His research is split between homotopy theory, focusing on localization and model categories, and applied statistics and data science, including work on the opioid epidemic in Ohio. He is writing a data science book.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C04"
       ],
@@ -1817,7 +1817,7 @@
       "evidence_url": "https://www.scientificamerican.com/author/davide-castelvecchi/",
       "suggested_by": "web-research",
       "bio_50w": "Davide Castelvecchi is described on his Scientific American author page as a staff reporter at Nature with a lifelong interest in quantum spin. The page lists his Nature stories republished by Scientific American, including mathematics and science news. Nature credits him as author of its reports on OpenAI's preprints and the Riemann claims.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A08",
         "A12"
@@ -1836,7 +1836,7 @@
       "evidence_url": "https://eli.thegreenplace.net/pages/about",
       "suggested_by": "web-research",
       "bio_50w": "Eli Bendersky runs a personal website and blog, started in 2003, that has mostly become an outlet for technical, mathematics and programming posts. His about page says the blog reflects his personal opinions only and is never written for his employer, whom it does not name. He is a software engineer, not a mathematician.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C14"
       ],
@@ -1858,7 +1858,7 @@
       "evidence_url": "https://indieweb.social/@emc2",
       "suggested_by": "web-research",
       "bio_50w": "Eric McCorkle describes himself on his Mastodon profile as a senior research scientist in infosec, distributed systems, formal methods and quantum computing, a non-profit employee, a tech industry veteran and an election worker. His account on indieweb.social has about 920 followers. The profile does not name his employer, and he is not a mathematician.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C16"
       ],
@@ -1880,7 +1880,7 @@
       "evidence_url": "https://zbmath.org/authors/nuccio-mortarino-majno-di-capriglio.filippo-alberto-edoardo",
       "suggested_by": "web-research",
       "bio_50w": "Filippo Alberto Edoardo Nuccio Mortarino Majno di Capriglio's zbMATH Open profile, linked to a Saint-Étienne university homepage, lists 17 publications since 2007, almost all in number theory (14) with commutative algebra. Co-authors include Luca Caputo, Anne Baanen and Sander Dahmen. Quanta describes him as a number theorist at Jean Monnet University.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A10"
       ],
@@ -1903,7 +1903,7 @@
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=59351",
       "suggested_by": "web-research",
       "bio_50w": "Frank Calegari is a number theorist. The Mathematics Genealogy Project records his PhD from the University of California, Berkeley (2002), advised by Kenneth Ribet. zbMATH Open lists over fifty publications, mostly in number theory with some algebraic geometry, and links his University of Chicago homepage. He writes the blog Persiflage.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B01",
         "B02",
@@ -1929,7 +1929,7 @@
       "evidence_url": "https://openalex.org/A5043912491",
       "suggested_by": "web-research",
       "bio_50w": "Frank Thorne is a mathematician at the University of South Carolina. His OpenAlex profile (ORCID 0000-0001-9738-8168) lists 52 works in analytic number theory and arithmetic geometry. His Hacker News profile (impendia) describes him as a mathematics professor at South Carolina interested in analytic number theory, consistent with the OpenAlex record.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C12"
       ],
@@ -1941,8 +1941,8 @@
       "person_id": "franka-waaldijk",
       "name": "Franka Waaldijk",
       "affiliation": "Independent (Netherlands)",
-      "person_class": "adjacent_academic",
-      "is_mathematician": false,
+      "person_class": "mathematician",
+      "is_mathematician": true,
       "is_org": false,
       "math_areas": [
         "logic_formal_methods",
@@ -1952,7 +1952,7 @@
       "evidence_url": "https://www.fwaaldijk.nl/mathematics.html",
       "suggested_by": "web-research",
       "bio_50w": "Franka Waaldijk is a Netherlands-based researcher in intuitionism, topology and the foundations of constructive mathematics. Her math page describes ongoing slow research, a submitted paper on exact computation over topological spaces, work on a constructive Jordan-Brouwer separation proof, and a book on natural topology co-written with Wim Couwenberg. Current institutional position not stated.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C01"
       ],
@@ -1974,7 +1974,7 @@
       "evidence_url": "http://www.mccaughan.org.uk/g/",
       "suggested_by": "web-research",
       "bio_50w": "Gareth McCaughan's homepage, last updated 2009, says his work combines mathematics and software. He worked at Light Blue Optics, ClickTracks and Synaptics, and before that was a Research Fellow in pure mathematics at Peterhouse, Cambridge. His Hacker News profile (gjm11) links this homepage. Current employment and research activity are not confirmed.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C12",
         "C18"
@@ -1998,7 +1998,7 @@
       "evidence_url": "https://zbmath.org/authors/brigati.giovanni",
       "suggested_by": "web-research",
       "bio_50w": "Giovanni Brigati is a mathematician working in analysis and partial differential equations. zbMATH Open lists about twelve publications, mainly on partial differential equations, with work touching statistical mechanics, operator theory and calculus of variations. In his Proofs and Prompts open letter he describes himself as associate professor at Université de Haute-Alsace.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B14"
       ],
@@ -2018,7 +2018,7 @@
       "evidence_url": "https://www.bostonglobe.com/2026/11/21/nation/anthropic-worker-solve-math-problems-ai-riemann-hypothesis/",
       "suggested_by": "web-research",
       "bio_50w": "Hallie Golden is credited as author, affiliated with The Associated Press, on the AP wire story republished by The Boston Globe on 21 November 2026 about Levent Alpöge's Riemann hypothesis claim. The story notes AP Technology Writer Kaitlyn Huamani contributed. No fuller AP biography page could be opened for this record.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A14"
       ],
@@ -2036,7 +2036,7 @@
       "evidence_url": "https://www.aljazeera.com/author/heba-habib",
       "suggested_by": "web-research",
       "bio_50w": "Heba Habib's Al Jazeera author page lists recent explainers and live-update pages, chiefly on the Middle East, shipping through Hormuz and Bab al-Mandeb, energy policy and aviation. She wrote Al Jazeera's 21 November 2026 explainer on the claimed Riemann hypothesis proof, quoting Kevin Buzzard and Abhishek Saha. The page gives no biography.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A15"
       ],
@@ -2057,7 +2057,7 @@
       "evidence_url": "https://zbmath.org/authors/pasten.hector-v",
       "suggested_by": "web-research",
       "bio_50w": "Hector V. Pasten's zbMATH Open profile lists 66 publications since 2010, mainly in number theory (63) and algebraic geometry (24), with logic and complex analysis. His most frequent co-author is Natalia Garcia-Fritz, and he publishes in Journal of Number Theory and Inventiones Mathematicae. Scientific American places him at the Pontifical Catholic University of Chile.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A13"
       ],
@@ -2079,7 +2079,7 @@
       "evidence_url": "https://zbmath.org/authors/maynard.james",
       "suggested_by": "web-research",
       "bio_50w": "James Maynard's zbMATH Open profile, linked to his Oxford mathematics page, lists 49 publications since 2012, all classified in number theory, with some combinatorics. Co-authors include Kevin Ford, Terence Tao and Sergei Konyagin, and he publishes in the Annals of Mathematics. Nature describes him as an Oxford number theorist and Fields medallist.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A12"
       ],
@@ -2099,7 +2099,7 @@
       "evidence_url": "https://incoherency.co.uk/",
       "suggested_by": "web-research",
       "bio_50w": "James Stanley writes the blog incoherency.co.uk, covering software, 3D printing, electronics, CNC, CPU design, cryptography, puzzles, AI and other projects. His Hacker News profile (jstanley) gives his name and links to the site. The pages opened do not state an employer or academic affiliation; he is not a professional mathematician.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C12"
       ],
@@ -2121,7 +2121,7 @@
       "evidence_url": "https://zbmath.org/authors/avigad.jeremy",
       "suggested_by": "web-research",
       "bio_50w": "Jeremy Avigad's zbMATH Open profile, linked to his Carnegie Mellon homepage, lists 83 publications since 1996, mainly in mathematical logic and foundations (63) and computer science (32), with history of mathematics. He publishes in Annals of Pure and Applied Logic, Journal of Automated Reasoning and The Journal of Symbolic Logic.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A06",
         "A07",
@@ -2147,7 +2147,7 @@
       "evidence_url": "https://jeremykun.com/about/",
       "suggested_by": "web-research",
       "bio_50w": "Jeremy Kun is a staff software engineer at Google based in Portland, Oregon. He earned a mathematics PhD at the University of Illinois at Chicago under Lev Reyzin, wrote A Programmer's Introduction to Mathematics (2018), and is writing Practical Math for Programmers. He writes the blog Math ∩ Programming.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C13"
       ],
@@ -2169,7 +2169,7 @@
       "evidence_url": "https://sites.google.com/view/jialongdeng",
       "suggested_by": "web-research",
       "bio_50w": "Jialong Deng is a geometer working on Riemannian, Kähler and metric geometry. He completed his PhD at the University of Göttingen with Thomas Schick, was a postdoc at Tsinghua's Yau Mathematical Sciences Center with Akito Futaki, and was an Oberwolfach Leibniz fellow. He reported uncited overlap between OpenAI manuscripts and his September 2026 preprint.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C03"
       ],
@@ -2192,7 +2192,7 @@
       "evidence_url": "https://zbmath.org/authors/commelin.johan-m",
       "suggested_by": "web-research",
       "bio_50w": "Johan M. Commelin's zbMATH Open profile lists 15 publications since 2016, in algebraic geometry (8), computer science (5), logic and foundations (4) and number theory (4). Co-authors include Annette Huber-Klawitter, Adam Topaz and Jeremy Avigad. Quanta Magazine identifies him as director of the Mathlib Initiative, which maintains Lean's mathematics library.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A07"
       ],
@@ -2216,7 +2216,7 @@
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=25152",
       "suggested_by": "web-research",
       "bio_50w": "John Carlos Baez is a mathematical physicist. The Mathematics Genealogy Project records his MIT PhD (1986) under Irving Segal, on conformally invariant quantum fields. zbMATH Open lists about 140 publications, mainly in quantum theory, category theory and relativity, and links his UC Riverside homepage. He posts widely on Mastodon (mathstodon.xyz).",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B09"
       ],
@@ -2239,7 +2239,7 @@
       "evidence_url": "https://zbmath.org/authors/ellenberg.jordan-s",
       "suggested_by": "web-research",
       "bio_50w": "Jordan Stuart Ellenberg's zbMATH Open profile, linked to his University of Wisconsin homepage, lists 72 publications since 1993, chiefly in number theory (43), algebraic geometry (27) and group theory (16). His most frequent co-author is Akshay Venkatesh, and he publishes in Duke Mathematical Journal and the Annals of Mathematics.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A06"
       ],
@@ -2259,7 +2259,7 @@
       "evidence_url": "https://www.scientificamerican.com/author/joseph-howlett/",
       "suggested_by": "web-research",
       "bio_50w": "Joseph Howlett is described on his Scientific American author page as a senior reporter covering physics, math and astronomy. He was previously a math staff writer at Quanta Magazine and holds a PhD in particle physics from Columbia University. His recent stories cover AI results in mathematics, including the Riemann hypothesis claim.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A13"
       ],
@@ -2281,7 +2281,7 @@
       "evidence_url": "http://www.jpswanson.org",
       "suggested_by": "web-research",
       "bio_50w": "Joshua P. Swanson is a research staff member at the IDA Center for Communications Research, La Jolla. From 2021 to spring 2026 he was an RTPC Assistant Professor of Mathematics at USC, after a visiting position at UC San Diego. He received his mathematics PhD from the University of Washington in 2018 under Sara Billey.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C02"
       ],
@@ -2304,7 +2304,7 @@
       "evidence_url": "https://zbmath.org/authors/buzzard.kevin",
       "suggested_by": "web-research",
       "bio_50w": "Kevin Buzzard's zbMATH Open profile, linked to an Imperial College homepage, lists 33 publications since 1996, mainly in number theory (26), with computer science (8) and algebraic geometry. Co-authors include Toby Gee, Frank Calegari and Richard Taylor; venues include Duke Mathematical Journal and Lecture Notes in Computer Science, reflecting formalization work.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A15",
         "B06"
@@ -2326,7 +2326,7 @@
       "evidence_url": "https://www.quantamagazine.org/authors/konstantin-kakaes/",
       "suggested_by": "web-research",
       "bio_50w": "Konstantin Kakaes is listed as a contributing writer on his Quanta Magazine author page; Quanta's 'Transformation' weekly math-and-AI dispatch names him as its author. His recent Quanta articles include 'AI Proved the Quasi-Riemann Hypothesis. What Happens Now?' (October 2026) and a September 2026 article on AI and the Navier–Stokes problem.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A06",
         "A07",
@@ -2349,7 +2349,7 @@
       "evidence_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
       "suggested_by": "web-research",
       "bio_50w": "The Lean FRO and the Mathlib Initiative are the organisations behind the Lean theorem prover and its mathematical library Mathlib. On 21 November 2026 they issued a joint statement on the Lean community blog certifying the statement and proof of Alpöge's Lean formalization of the Riemann Hypothesis. Funding sources were not checked for conflicts.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C09"
       ],
@@ -2372,7 +2372,7 @@
       "evidence_url": "https://alpo.ge/",
       "suggested_by": "web-research",
       "bio_50w": "Levent Alpöge's homepage lists him at Anthropic and as a junior fellow of the Harvard Society of Fellows. He wrote a PhD thesis, 'Points on curves', at Princeton and a senior thesis at Harvard. His papers, mostly in number theory, include work with Bhargava, Ho and Shnidman on Hilbert's tenth problem over number fields.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A03",
         "A10",
@@ -2404,7 +2404,7 @@
       "evidence_url": "https://zbmath.org/authors/radziwill.maksym",
       "suggested_by": "web-research",
       "bio_50w": "Maksym Radziwiłł's zbMATH Open profile lists 69 publications since 2009, predominantly in number theory (56), with dynamical systems, combinatorics and probability. Frequent co-authors are Kaisa Matomäki, Terence Tao and Kannan Soundararajan; he has published in the Annals of Mathematics and Inventiones. Quanta Magazine places him at New York University.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A11"
       ],
@@ -2427,7 +2427,7 @@
       "evidence_url": "https://zbmath.org/authors/bhargava.manjul",
       "suggested_by": "web-research",
       "bio_50w": "Manjul Bhargava's zbMATH Open profile, linked to his Princeton directory page, lists 81 publications since 1997, overwhelmingly in number theory (78) with algebraic geometry (14) and commutative algebra. Frequent co-authors include Arul Shankar and Xiaoheng Wang, and his work appears often in the Annals of Mathematics. He moderated the MoMath panel.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [],
       "voice_ids": []
     },
@@ -2446,7 +2446,7 @@
       "evidence_url": "https://zbmath.org/authors/bridson.martin-r",
       "suggested_by": "web-research",
       "bio_50w": "Martin R. Bridson's zbMATH Open profile, linked to his Oxford mathematics page, lists 144 publications since 1991, chiefly in group theory (146 classifications) and manifolds and cell complexes (77), with differential geometry. Frequent co-authors include Karen Vogtmann and Alan Reid. The Associated Press identifies him as president of the Clay Mathematics Institute.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A14"
       ],
@@ -2469,7 +2469,7 @@
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=22503",
       "suggested_by": "web-research",
       "bio_50w": "Michael Harris is a number theorist working on automorphic forms and arithmetic geometry. The Mathematics Genealogy Project records his PhD from Harvard University (1977) under Barry Mazur. zbMATH Open lists over one hundred publications, mainly in number theory, algebraic geometry and topological groups, and a Clay Research Award. He writes the Silicon Reckoner newsletter.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "B03",
         "B08"
@@ -2494,7 +2494,7 @@
       "evidence_url": "https://zbmath.org/authors/dafermos.mihalis",
       "suggested_by": "web-research",
       "bio_50w": "Mihalis Dafermos's zbMATH Open profile, linked to a Princeton mathematics homepage, lists 41 publications since 1997, chiefly in relativity and gravitational theory (38), partial differential equations (21) and differential geometry (10). His most frequent co-author is Igor Rodnianski, and he publishes in Communications on Pure and Applied Mathematics.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A07"
       ],
@@ -2516,7 +2516,7 @@
       "evidence_url": "https://openalex.org/A5028924645",
       "suggested_by": "web-research",
       "bio_50w": "Miroslav Olšák is a researcher whose OpenAlex profile (ORCID 0000-0002-9361-1921) lists 36 works and 621 citations, with topics in logic, type systems, algebra and set theory, and a last-known affiliation at the University of Cambridge. On MathOverflow he gave a detailed account of Lean kernels and trust assumptions. Classification pending zbMATH check.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C05"
       ],
@@ -2536,7 +2536,7 @@
       "evidence_url": "https://youtu.be/voDtZqijetw",
       "suggested_by": "merge_staging (organisation author)",
       "bio_50w": "Organisation account: National Museum of Mathematics. Listed as the author of source A04; organisations are never classed as mathematicians.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A04"
       ],
@@ -2557,7 +2557,7 @@
       "evidence_url": "https://openalex.org/A5080013038",
       "suggested_by": "web-research",
       "bio_50w": "Nik Weaver is a mathematician in the Mathematics Department at Washington University in St. Louis. OpenAlex lists 88 works, mainly on Banach space theory, operator algebras and operator theory; his department homepage gives his WashU address. On MathOverflow he commented on the OpenAI ZFC counterexample to Naimark's problem, a question close to his own work.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C02"
       ],
@@ -2577,7 +2577,7 @@
       "evidence_url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
       "suggested_by": "merge_staging (organisation author)",
       "bio_50w": "Organisation account: OpenAI. Listed as the author of source A01; organisations are never classed as mathematicians.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A01",
         "A02"
@@ -2601,7 +2601,7 @@
       "evidence_url": "https://mathdept.byu.edu/~pace/",
       "suggested_by": "web-research",
       "bio_50w": "Pace P. Nielsen is a Professor of Mathematics at Brigham Young University in Provo, Utah. OpenAlex lists 74 works, mainly on rings, modules and noncommutative algebra, with earlier ties to UC Irvine. He is a long-standing MathOverflow contributor who commented on the OpenAI results narrowing the zeta critical strip.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C02"
       ],
@@ -2623,7 +2623,7 @@
       "evidence_url": "https://openalex.org/A5081609749",
       "suggested_by": "web-research",
       "bio_50w": "Rafael Pass is a computer scientist whose OpenAlex profile (ORCID 0000-0001-7440-5690) lists 322 works, mainly in cryptography and security, with affiliations at Cornell Tech, Tel Aviv University and the Technion. In October 2026 he posted an arXiv paper giving a constructive, elementary proof of OpenAI's matrix multiplication exponent bound of 9/4.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C11"
       ],
@@ -2646,7 +2646,7 @@
       "evidence_url": "https://openalex.org/A5013154522",
       "suggested_by": "web-research",
       "bio_50w": "Richard A. DeMillo is a computer scientist at the Georgia Institute of Technology. OpenAlex lists 131 works, chiefly on software testing, logic and programming systems, and software engineering. He co-authored the classic DeMillo-Lipton-Perlis argument that proofs are a social process, which his November 2026 arXiv paper with Lipton revisits.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C10"
       ],
@@ -2669,7 +2669,7 @@
       "evidence_url": "https://openalex.org/A5109812838",
       "suggested_by": "web-research",
       "bio_50w": "Richard J. Lipton is a theoretical computer scientist at the Georgia Institute of Technology. OpenAlex lists 402 works, mainly on complexity, graph algorithms and computability. With DeMillo and Perlis he authored the classic argument that proofs are a social process, which he and DeMillo applied to OpenAI's 722 manuscripts in a 2026 arXiv paper.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C10"
       ],
@@ -2689,7 +2689,7 @@
       "evidence_url": "https://news.ycombinator.com/user?id=robinhouston",
       "suggested_by": "web-research",
       "bio_50w": "Robin Houston's Hacker News profile (robinhouston) says he co-founded Flourish, the data visualisation studio, which has since been sold, and that he is looking for his next big project. It also lists a Mathstodon account. He commented that community review and refactoring of the RH Lean proof was under way on Lean Zulip.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C14"
       ],
@@ -2711,7 +2711,7 @@
       "evidence_url": "http://samuelfhopkins.com/",
       "suggested_by": "web-research",
       "bio_50w": "Sam Hopkins is an Associate Professor and Director of Undergraduate Studies in the Department of Mathematics at Howard University, Washington DC, working in algebraic and enumerative combinatorics. He received his PhD from MIT in 2018 (advisor Alex Postnikov) and was an NSF postdoc at the University of Minnesota from 2018 to 2021.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C01"
       ],
@@ -2733,7 +2733,7 @@
       "evidence_url": "https://www.cmu.edu/dietrich/sds/people/faculty/simon-dedeo.html",
       "suggested_by": "web-research",
       "bio_50w": "Simon DeDeo is a professor in Social and Decision Sciences at Carnegie Mellon University and External Professor at the Santa Fe Institute. He holds a PhD in astrophysics from Princeton and an MA in applied mathematics and theoretical physics from Cambridge. His Laboratory for Social Minds builds mathematical theories of social and historical phenomena.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A11"
       ],
@@ -2753,7 +2753,7 @@
       "evidence_url": "https://simonwillison.net/about/",
       "suggested_by": "web-research",
       "bio_50w": "Simon Willison is an independent open source developer who writes about LLMs, coding agents and AI security on his blog, active since 2002. He coined the terms prompt injection and lethal trifecta, created Datasette and the LLM command-line tool, and co-created the Django web framework. He is an influential technology commentator.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C13"
       ],
@@ -2775,7 +2775,7 @@
       "evidence_url": "https://sites.google.com/view/stanleyyaoxiao",
       "suggested_by": "web-research",
       "bio_50w": "Stanley Yao Xiao is an Associate Professor in the Department of Mathematics and Statistics at the University of Northern British Columbia. His research is in number theory, particularly arithmetic statistics, prime number theory and diophantine problems. He has an Erdős number of 2 through joint papers with Cam Stewart and is active on MathOverflow.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C01"
       ],
@@ -2797,7 +2797,7 @@
       "evidence_url": "https://zbmath.org/authors/wolfram.stephen",
       "suggested_by": "web-research",
       "bio_50w": "Stephen Wolfram's zbMATH Open profile lists 27 publications since 1983, mostly in computer science (23), numerical analysis and general topics, including papers in Communications in Mathematical Physics and Journal of Statistical Physics; most are single-authored. The MoMath panel description identifies him as founder and CEO of Wolfram Research.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [],
       "voice_ids": []
     },
@@ -2817,7 +2817,7 @@
       "evidence_url": "https://zbmath.org/authors/tao.terence-c",
       "suggested_by": "web-research",
       "bio_50w": "Terence Tao's zbMATH Open profile, linked to his UCLA homepage, lists 435 publications since 1992 across number theory (142), partial differential equations (98), harmonic analysis (83) and dynamical systems (63). Frequent co-authors include Ben Green and Van Vu, and he has published repeatedly in the Annals of Mathematics.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A06",
         "B07"
@@ -2839,7 +2839,7 @@
       "evidence_url": "https://youtu.be/DHNFtd0yfds",
       "suggested_by": "merge_staging (organisation author)",
       "bio_50w": "Organisation account: The Pretrained Pod (hosts Pierce Freeman and Richard Diehl Martinez). Listed as the author of source A05; organisations are never classed as mathematicians.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A05"
       ],
@@ -2859,7 +2859,7 @@
       "evidence_url": "https://thomasahle.com",
       "suggested_by": "web-research",
       "bio_50w": "Thomas Dybdahl Ahle is a computer scientist whose homepage lists research publications, including a 2025 Nature Communications paper on a thermodynamic computing system for AI applications. OpenAlex (ORCID 0000-0001-9747-0479) lists 28 works on algorithms, data compression and complexity, with a last-known affiliation at Meta. Current employer not confirmed.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C12",
         "C14"
@@ -2881,7 +2881,7 @@
       "evidence_url": "https://sockpuppet.org/me/",
       "suggested_by": "web-research",
       "bio_50w": "Thomas H. Ptacek is a security researcher and software developer who works as a developer at Fly.io. His bio says he is best known as a co-founder of the security firm Latacora, and he has a long record in software security. He is a prolific Hacker News commenter (tptacek) and has no mathematics research role.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C13"
       ],
@@ -2904,7 +2904,7 @@
       "evidence_url": "https://openalex.org/A5111797947",
       "suggested_by": "web-research",
       "bio_50w": "Timothy Y. Chow is a mathematician whose OpenAlex profile lists 53 works, mainly in combinatorics, graph theory and complexity, with past affiliations at MIT, the University of Michigan and Tellabs and a current Princeton affiliation. He is a very active MathOverflow contributor (about 100,000 reputation) and commentator on formal verification.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C01",
         "C02",
@@ -2930,7 +2930,7 @@
       "evidence_url": "https://zbmath.org/authors/buckmaster.tristan",
       "suggested_by": "web-research",
       "bio_50w": "Tristan Buckmaster's zbMATH Open profile lists 36 publications since 2013, mainly in partial differential equations (29) and fluid mechanics (19). His most frequent co-author is Vlad Vicol, and he publishes in Communications on Pure and Applied Mathematics. Nature reports he collaborated with Anthropic's Levent Alpöge on Navier–Stokes work.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A12"
       ],
@@ -2953,7 +2953,7 @@
       "evidence_url": "https://zbmath.org/authors/martin.ursula",
       "suggested_by": "web-research",
       "bio_50w": "Ursula Martin's zbMATH Open profile, linked to her Oxford Mathematical Institute page, lists 45 publications since 1982, mainly in computer science (31), group theory (8), history of mathematics and logic. Co-authors include Alison Pease and Tobias Nipkow. She describes herself in Nature as a co-author of the Leiden Declaration on AI and Mathematics.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "A09"
       ],
@@ -2977,7 +2977,7 @@
       "evidence_url": "http://williamsawin.com",
       "suggested_by": "web-research",
       "bio_50w": "Will Sawin is a professor of mathematics at Princeton University. His research applies étale cohomology to analytic number theory via exponential sums, and covers the slice rank method in combinatorics, equidistribution in algebraic number theory and random groups with Cohen-Lenstra heuristics.",
-      "verified_by": "",
+      "verified_by": "AI checker (Claude Sonnet)",
       "source_ids": [
         "C01",
         "C02",
@@ -4498,14 +4498,14 @@
       "stance_summary": "Objects to a claimed RH proof dropped without human-readable form; community should only verify AI claims backed by paid, independent experts.",
       "baseline_sentiment": 2,
       "baseline_compound": 0.6249,
-      "score": 3,
-      "tier": "Medium",
+      "score": 4,
+      "tier": "High",
       "score_breakdown": {
-        "adjacent_academic": 2,
+        "mathematician": 3,
         "identifiable": 1
       },
-      "person_class": "adjacent_academic",
-      "is_mathematician": false,
+      "person_class": "mathematician",
+      "is_mathematician": true,
       "coi": false,
       "claim_ids": [
         "C01-V05-C1",
@@ -7716,8 +7716,8 @@
       "impact_source": "llm",
       "explicitness": "explicit",
       "domain_match": false,
-      "claim_score": 3,
-      "claim_tier": "Medium"
+      "claim_score": 4,
+      "claim_tier": "High"
     },
     {
       "claim_id": "C01-V05-C2",
@@ -7733,9 +7733,9 @@
       "impact": "impacted",
       "impact_source": "llm",
       "explicitness": "explicit",
-      "domain_match": false,
-      "claim_score": 3,
-      "claim_tier": "Medium"
+      "domain_match": true,
+      "claim_score": 5,
+      "claim_tier": "High"
     },
     {
       "claim_id": "C02-V01-C1",
@@ -9468,12 +9468,12 @@
       "tier": "High",
       "event": "all",
       "coi": "with",
-      "n": 58,
-      "mean": 0.483,
-      "ci_low": 0.224,
-      "ci_high": 0.741,
+      "n": 59,
+      "mean": 0.441,
+      "ci_low": 0.169,
+      "ci_high": 0.712,
       "dist": {
-        "-2": 4,
+        "-2": 5,
         "-1": 10,
         "0": 10,
         "1": 22,
@@ -9485,12 +9485,12 @@
       "tier": "High",
       "event": "all",
       "coi": "without",
-      "n": 52,
-      "mean": 0.308,
-      "ci_low": 0.057,
-      "ci_high": 0.577,
+      "n": 53,
+      "mean": 0.264,
+      "ci_low": 0.0,
+      "ci_high": 0.51,
       "dist": {
-        "-2": 4,
+        "-2": 5,
         "-1": 10,
         "0": 10,
         "1": 22,
@@ -9533,423 +9533,423 @@
     },
     {
       "group": "everyone",
+      "tier": "High",
+      "event": "alpoge_riemann",
+      "coi": "with",
+      "n": 35,
+      "mean": 0.771,
+      "ci_low": 0.429,
+      "ci_high": 1.114,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 11,
+        "2": 12
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "High",
+      "event": "alpoge_riemann",
+      "coi": "without",
+      "n": 29,
+      "mean": 0.517,
+      "ci_low": 0.138,
+      "ci_high": 0.864,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 11,
+        "2": 6
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "all",
+      "coi": "with",
+      "n": 13,
+      "mean": -0.385,
+      "ci_low": -1.154,
+      "ci_high": 0.308,
+      "dist": {
+        "-2": 6,
+        "-1": 0,
+        "0": 2,
+        "1": 3,
+        "2": 2
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "all",
+      "coi": "without",
+      "n": 13,
+      "mean": -0.385,
+      "ci_low": -1.154,
+      "ci_high": 0.308,
+      "dist": {
+        "-2": 6,
+        "-1": 0,
+        "0": 2,
+        "1": 3,
+        "2": 2
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "openai_722",
+      "coi": "with",
+      "n": 9,
+      "mean": -0.889,
+      "ci_low": -1.556,
+      "ci_high": -0.222,
+      "dist": {
+        "-2": 5,
+        "-1": 0,
+        "0": 2,
+        "1": 2,
+        "2": 0
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "openai_722",
+      "coi": "without",
+      "n": 9,
+      "mean": -0.889,
+      "ci_low": -1.556,
+      "ci_high": -0.222,
+      "dist": {
+        "-2": 5,
+        "-1": 0,
+        "0": 2,
+        "1": 2,
+        "2": 0
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "alpoge_riemann",
+      "coi": "with",
+      "n": 5,
+      "mean": 0.8,
+      "ci_low": -0.6,
+      "ci_high": 1.8,
+      "dist": {
+        "-2": 1,
+        "-1": 0,
+        "0": 0,
+        "1": 2,
+        "2": 2
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Medium",
+      "event": "alpoge_riemann",
+      "coi": "without",
+      "n": 5,
+      "mean": 0.8,
+      "ci_low": -0.6,
+      "ci_high": 1.8,
+      "dist": {
+        "-2": 1,
+        "-1": 0,
+        "0": 0,
+        "1": 2,
+        "2": 2
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "all",
+      "coi": "with",
+      "n": 15,
+      "mean": 0.467,
+      "ci_low": 0.0,
+      "ci_high": 0.933,
+      "dist": {
+        "-2": 1,
+        "-1": 2,
+        "0": 4,
+        "1": 5,
+        "2": 3
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "all",
+      "coi": "without",
+      "n": 15,
+      "mean": 0.467,
+      "ci_low": 0.0,
+      "ci_high": 0.933,
+      "dist": {
+        "-2": 1,
+        "-1": 2,
+        "0": 4,
+        "1": 5,
+        "2": 3
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "openai_722",
+      "coi": "with",
+      "n": 4,
+      "mean": 0.25,
+      "ci_low": -1.0,
+      "ci_high": 1.5,
+      "dist": {
+        "-2": 1,
+        "-1": 0,
+        "0": 1,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "openai_722",
+      "coi": "without",
+      "n": 4,
+      "mean": 0.25,
+      "ci_low": -1.0,
+      "ci_high": 1.5,
+      "dist": {
+        "-2": 1,
+        "-1": 0,
+        "0": 1,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "alpoge_riemann",
+      "coi": "with",
+      "n": 12,
+      "mean": 0.333,
+      "ci_low": -0.25,
+      "ci_high": 0.917,
+      "dist": {
+        "-2": 1,
+        "-1": 2,
+        "0": 3,
+        "1": 4,
+        "2": 2
+      }
+    },
+    {
+      "group": "everyone",
+      "tier": "Low",
+      "event": "alpoge_riemann",
+      "coi": "without",
+      "n": 12,
+      "mean": 0.333,
+      "ci_low": -0.25,
+      "ci_high": 0.917,
+      "dist": {
+        "-2": 1,
+        "-1": 2,
+        "0": 3,
+        "1": 4,
+        "2": 2
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "all",
+      "coi": "with",
+      "n": 58,
+      "mean": 0.414,
+      "ci_low": 0.138,
+      "ci_high": 0.672,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 11,
+        "1": 20,
+        "2": 12
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "all",
+      "coi": "without",
+      "n": 52,
+      "mean": 0.231,
+      "ci_low": -0.038,
+      "ci_high": 0.481,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 11,
+        "1": 20,
+        "2": 6
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "openai_722",
+      "coi": "with",
+      "n": 29,
+      "mean": -0.069,
+      "ci_low": -0.379,
+      "ci_high": 0.241,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 6,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "openai_722",
+      "coi": "without",
+      "n": 29,
+      "mean": -0.069,
+      "ci_low": -0.379,
+      "ci_high": 0.241,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 6,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "alpoge_riemann",
+      "coi": "with",
+      "n": 34,
+      "mean": 0.765,
+      "ci_low": 0.412,
+      "ci_high": 1.118,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 10,
+        "2": 12
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "All",
+      "event": "alpoge_riemann",
+      "coi": "without",
+      "n": 28,
+      "mean": 0.5,
+      "ci_low": 0.107,
+      "ci_high": 0.859,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 10,
+        "2": 6
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "High",
+      "event": "all",
+      "coi": "with",
+      "n": 57,
+      "mean": 0.421,
+      "ci_low": 0.14,
+      "ci_high": 0.684,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 10,
+        "1": 20,
+        "2": 12
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "High",
+      "event": "all",
+      "coi": "without",
+      "n": 51,
+      "mean": 0.235,
+      "ci_low": -0.039,
+      "ci_high": 0.51,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 10,
+        "1": 20,
+        "2": 6
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "High",
+      "event": "openai_722",
+      "coi": "with",
+      "n": 28,
+      "mean": -0.071,
+      "ci_low": -0.393,
+      "ci_high": 0.25,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 5,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "mathematician",
+      "tier": "High",
+      "event": "openai_722",
+      "coi": "without",
+      "n": 28,
+      "mean": -0.071,
+      "ci_low": -0.393,
+      "ci_high": 0.25,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 5,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "mathematician",
       "tier": "High",
       "event": "alpoge_riemann",
       "coi": "with",
       "n": 34,
-      "mean": 0.853,
-      "ci_low": 0.529,
-      "ci_high": 1.176,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 11,
-        "2": 12
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "High",
-      "event": "alpoge_riemann",
-      "coi": "without",
-      "n": 28,
-      "mean": 0.607,
-      "ci_low": 0.25,
-      "ci_high": 0.964,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 11,
-        "2": 6
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "all",
-      "coi": "with",
-      "n": 14,
-      "mean": -0.5,
-      "ci_low": -1.143,
-      "ci_high": 0.214,
-      "dist": {
-        "-2": 7,
-        "-1": 0,
-        "0": 2,
-        "1": 3,
-        "2": 2
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "all",
-      "coi": "without",
-      "n": 14,
-      "mean": -0.5,
-      "ci_low": -1.143,
-      "ci_high": 0.214,
-      "dist": {
-        "-2": 7,
-        "-1": 0,
-        "0": 2,
-        "1": 3,
-        "2": 2
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "openai_722",
-      "coi": "with",
-      "n": 9,
-      "mean": -0.889,
-      "ci_low": -1.556,
-      "ci_high": -0.222,
-      "dist": {
-        "-2": 5,
-        "-1": 0,
-        "0": 2,
-        "1": 2,
-        "2": 0
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "openai_722",
-      "coi": "without",
-      "n": 9,
-      "mean": -0.889,
-      "ci_low": -1.556,
-      "ci_high": -0.222,
-      "dist": {
-        "-2": 5,
-        "-1": 0,
-        "0": 2,
-        "1": 2,
-        "2": 0
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "alpoge_riemann",
-      "coi": "with",
-      "n": 6,
-      "mean": 0.333,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
-      "dist": {
-        "-2": 2,
-        "-1": 0,
-        "0": 0,
-        "1": 2,
-        "2": 2
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Medium",
-      "event": "alpoge_riemann",
-      "coi": "without",
-      "n": 6,
-      "mean": 0.333,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
-      "dist": {
-        "-2": 2,
-        "-1": 0,
-        "0": 0,
-        "1": 2,
-        "2": 2
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "all",
-      "coi": "with",
-      "n": 15,
-      "mean": 0.467,
-      "ci_low": 0.0,
-      "ci_high": 0.933,
-      "dist": {
-        "-2": 1,
-        "-1": 2,
-        "0": 4,
-        "1": 5,
-        "2": 3
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "all",
-      "coi": "without",
-      "n": 15,
-      "mean": 0.467,
-      "ci_low": 0.0,
-      "ci_high": 0.933,
-      "dist": {
-        "-2": 1,
-        "-1": 2,
-        "0": 4,
-        "1": 5,
-        "2": 3
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "openai_722",
-      "coi": "with",
-      "n": 4,
-      "mean": 0.25,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
-      "dist": {
-        "-2": 1,
-        "-1": 0,
-        "0": 1,
-        "1": 1,
-        "2": 1
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "openai_722",
-      "coi": "without",
-      "n": 4,
-      "mean": 0.25,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
-      "dist": {
-        "-2": 1,
-        "-1": 0,
-        "0": 1,
-        "1": 1,
-        "2": 1
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "alpoge_riemann",
-      "coi": "with",
-      "n": 12,
-      "mean": 0.333,
-      "ci_low": -0.25,
-      "ci_high": 0.917,
-      "dist": {
-        "-2": 1,
-        "-1": 2,
-        "0": 3,
-        "1": 4,
-        "2": 2
-      }
-    },
-    {
-      "group": "everyone",
-      "tier": "Low",
-      "event": "alpoge_riemann",
-      "coi": "without",
-      "n": 12,
-      "mean": 0.333,
-      "ci_low": -0.25,
-      "ci_high": 0.917,
-      "dist": {
-        "-2": 1,
-        "-1": 2,
-        "0": 3,
-        "1": 4,
-        "2": 2
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "all",
-      "coi": "with",
-      "n": 57,
-      "mean": 0.456,
-      "ci_low": 0.193,
-      "ci_high": 0.702,
-      "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 11,
-        "1": 20,
-        "2": 12
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "all",
-      "coi": "without",
-      "n": 51,
-      "mean": 0.275,
-      "ci_low": 0.0,
-      "ci_high": 0.529,
-      "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 11,
-        "1": 20,
-        "2": 6
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "openai_722",
-      "coi": "with",
-      "n": 29,
-      "mean": -0.069,
-      "ci_low": -0.379,
-      "ci_high": 0.241,
+      "mean": 0.765,
+      "ci_low": 0.412,
+      "ci_high": 1.118,
       "dist": {
         "-2": 3,
-        "-1": 8,
-        "0": 6,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "openai_722",
-      "coi": "without",
-      "n": 29,
-      "mean": -0.069,
-      "ci_low": -0.379,
-      "ci_high": 0.241,
-      "dist": {
-        "-2": 3,
-        "-1": 8,
-        "0": 6,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "alpoge_riemann",
-      "coi": "with",
-      "n": 33,
-      "mean": 0.848,
-      "ci_low": 0.515,
-      "ci_high": 1.182,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 10,
-        "2": 12
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "All",
-      "event": "alpoge_riemann",
-      "coi": "without",
-      "n": 27,
-      "mean": 0.593,
-      "ci_low": 0.222,
-      "ci_high": 0.926,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 10,
-        "2": 6
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "High",
-      "event": "all",
-      "coi": "with",
-      "n": 56,
-      "mean": 0.464,
-      "ci_low": 0.196,
-      "ci_high": 0.732,
-      "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 10,
-        "1": 20,
-        "2": 12
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "High",
-      "event": "all",
-      "coi": "without",
-      "n": 50,
-      "mean": 0.28,
-      "ci_low": 0.02,
-      "ci_high": 0.56,
-      "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 10,
-        "1": 20,
-        "2": 6
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "High",
-      "event": "openai_722",
-      "coi": "with",
-      "n": 28,
-      "mean": -0.071,
-      "ci_low": -0.393,
-      "ci_high": 0.25,
-      "dist": {
-        "-2": 3,
-        "-1": 8,
-        "0": 5,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "High",
-      "event": "openai_722",
-      "coi": "without",
-      "n": 28,
-      "mean": -0.071,
-      "ci_low": -0.393,
-      "ci_high": 0.25,
-      "dist": {
-        "-2": 3,
-        "-1": 8,
-        "0": 5,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "mathematician",
-      "tier": "High",
-      "event": "alpoge_riemann",
-      "coi": "with",
-      "n": 33,
-      "mean": 0.848,
-      "ci_low": 0.515,
-      "ci_high": 1.182,
-      "dist": {
-        "-2": 2,
         "-1": 2,
         "0": 7,
         "1": 10,
@@ -9961,12 +9961,12 @@
       "tier": "High",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 27,
-      "mean": 0.593,
-      "ci_low": 0.222,
-      "ci_high": 0.926,
+      "n": 28,
+      "mean": 0.5,
+      "ci_low": 0.107,
+      "ci_high": 0.859,
       "dist": {
-        "-2": 2,
+        "-2": 3,
         "-1": 2,
         "0": 7,
         "1": 10,
@@ -10182,12 +10182,12 @@
       "tier": "All",
       "event": "all",
       "coi": "with",
-      "n": 30,
-      "mean": 0.067,
-      "ci_low": -0.4,
-      "ci_high": 0.5,
+      "n": 29,
+      "mean": 0.138,
+      "ci_low": -0.31,
+      "ci_high": 0.586,
       "dist": {
-        "-2": 8,
+        "-2": 7,
         "-1": 2,
         "0": 5,
         "1": 10,
@@ -10199,12 +10199,12 @@
       "tier": "All",
       "event": "all",
       "coi": "without",
-      "n": 30,
-      "mean": 0.067,
-      "ci_low": -0.4,
-      "ci_high": 0.5,
+      "n": 29,
+      "mean": 0.138,
+      "ci_low": -0.31,
+      "ci_high": 0.586,
       "dist": {
-        "-2": 8,
+        "-2": 7,
         "-1": 2,
         "0": 5,
         "1": 10,
@@ -10250,12 +10250,12 @@
       "tier": "All",
       "event": "alpoge_riemann",
       "coi": "with",
-      "n": 19,
-      "mean": 0.368,
-      "ci_low": -0.158,
-      "ci_high": 0.895,
+      "n": 18,
+      "mean": 0.5,
+      "ci_low": -0.056,
+      "ci_high": 1.0,
       "dist": {
-        "-2": 3,
+        "-2": 2,
         "-1": 2,
         "0": 3,
         "1": 7,
@@ -10267,12 +10267,12 @@
       "tier": "All",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 19,
-      "mean": 0.368,
-      "ci_low": -0.158,
-      "ci_high": 0.895,
+      "n": 18,
+      "mean": 0.5,
+      "ci_low": -0.056,
+      "ci_high": 1.0,
       "dist": {
-        "-2": 3,
+        "-2": 2,
         "-1": 2,
         "0": 3,
         "1": 7,
@@ -10386,12 +10386,12 @@
       "tier": "Medium",
       "event": "all",
       "coi": "with",
-      "n": 13,
-      "mean": -0.538,
-      "ci_low": -1.308,
-      "ci_high": 0.154,
+      "n": 12,
+      "mean": -0.417,
+      "ci_low": -1.167,
+      "ci_high": 0.333,
       "dist": {
-        "-2": 7,
+        "-2": 6,
         "-1": 0,
         "0": 1,
         "1": 3,
@@ -10403,12 +10403,12 @@
       "tier": "Medium",
       "event": "all",
       "coi": "without",
-      "n": 13,
-      "mean": -0.538,
-      "ci_low": -1.308,
-      "ci_high": 0.154,
+      "n": 12,
+      "mean": -0.417,
+      "ci_low": -1.167,
+      "ci_high": 0.333,
       "dist": {
-        "-2": 7,
+        "-2": 6,
         "-1": 0,
         "0": 1,
         "1": 3,
@@ -10454,12 +10454,12 @@
       "tier": "Medium",
       "event": "alpoge_riemann",
       "coi": "with",
-      "n": 6,
-      "mean": 0.333,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
+      "n": 5,
+      "mean": 0.8,
+      "ci_low": -0.6,
+      "ci_high": 1.8,
       "dist": {
-        "-2": 2,
+        "-2": 1,
         "-1": 0,
         "0": 0,
         "1": 2,
@@ -10471,12 +10471,12 @@
       "tier": "Medium",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 6,
-      "mean": 0.333,
-      "ci_low": -1.0,
-      "ci_high": 1.5,
+      "n": 5,
+      "mean": 0.8,
+      "ci_low": -0.6,
+      "ci_high": 1.8,
       "dist": {
-        "-2": 2,
+        "-2": 1,
         "-1": 0,
         "0": 0,
         "1": 2,
@@ -10588,133 +10588,133 @@
     {
       "group": "class:mathematician",
       "tier": "All",
+      "event": "all",
+      "coi": "with",
+      "n": 58,
+      "mean": 0.414,
+      "ci_low": 0.138,
+      "ci_high": 0.672,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 11,
+        "1": 20,
+        "2": 12
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "All",
+      "event": "all",
+      "coi": "without",
+      "n": 52,
+      "mean": 0.231,
+      "ci_low": -0.038,
+      "ci_high": 0.481,
+      "dist": {
+        "-2": 5,
+        "-1": 10,
+        "0": 11,
+        "1": 20,
+        "2": 6
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "All",
+      "event": "openai_722",
+      "coi": "with",
+      "n": 29,
+      "mean": -0.069,
+      "ci_low": -0.379,
+      "ci_high": 0.241,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 6,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "All",
+      "event": "openai_722",
+      "coi": "without",
+      "n": 29,
+      "mean": -0.069,
+      "ci_low": -0.379,
+      "ci_high": 0.241,
+      "dist": {
+        "-2": 3,
+        "-1": 8,
+        "0": 6,
+        "1": 12,
+        "2": 0
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "All",
+      "event": "alpoge_riemann",
+      "coi": "with",
+      "n": 34,
+      "mean": 0.765,
+      "ci_low": 0.412,
+      "ci_high": 1.118,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 10,
+        "2": 12
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "All",
+      "event": "alpoge_riemann",
+      "coi": "without",
+      "n": 28,
+      "mean": 0.5,
+      "ci_low": 0.107,
+      "ci_high": 0.859,
+      "dist": {
+        "-2": 3,
+        "-1": 2,
+        "0": 7,
+        "1": 10,
+        "2": 6
+      }
+    },
+    {
+      "group": "class:mathematician",
+      "tier": "High",
       "event": "all",
       "coi": "with",
       "n": 57,
-      "mean": 0.456,
-      "ci_low": 0.193,
-      "ci_high": 0.702,
+      "mean": 0.421,
+      "ci_low": 0.14,
+      "ci_high": 0.684,
       "dist": {
-        "-2": 4,
+        "-2": 5,
         "-1": 10,
-        "0": 11,
+        "0": 10,
         "1": 20,
         "2": 12
       }
     },
     {
       "group": "class:mathematician",
-      "tier": "All",
+      "tier": "High",
       "event": "all",
       "coi": "without",
       "n": 51,
-      "mean": 0.275,
-      "ci_low": 0.0,
-      "ci_high": 0.529,
+      "mean": 0.235,
+      "ci_low": -0.039,
+      "ci_high": 0.51,
       "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 11,
-        "1": 20,
-        "2": 6
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "All",
-      "event": "openai_722",
-      "coi": "with",
-      "n": 29,
-      "mean": -0.069,
-      "ci_low": -0.379,
-      "ci_high": 0.241,
-      "dist": {
-        "-2": 3,
-        "-1": 8,
-        "0": 6,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "All",
-      "event": "openai_722",
-      "coi": "without",
-      "n": 29,
-      "mean": -0.069,
-      "ci_low": -0.379,
-      "ci_high": 0.241,
-      "dist": {
-        "-2": 3,
-        "-1": 8,
-        "0": 6,
-        "1": 12,
-        "2": 0
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "All",
-      "event": "alpoge_riemann",
-      "coi": "with",
-      "n": 33,
-      "mean": 0.848,
-      "ci_low": 0.515,
-      "ci_high": 1.182,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 10,
-        "2": 12
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "All",
-      "event": "alpoge_riemann",
-      "coi": "without",
-      "n": 27,
-      "mean": 0.593,
-      "ci_low": 0.222,
-      "ci_high": 0.926,
-      "dist": {
-        "-2": 2,
-        "-1": 2,
-        "0": 7,
-        "1": 10,
-        "2": 6
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "High",
-      "event": "all",
-      "coi": "with",
-      "n": 56,
-      "mean": 0.464,
-      "ci_low": 0.196,
-      "ci_high": 0.732,
-      "dist": {
-        "-2": 4,
-        "-1": 10,
-        "0": 10,
-        "1": 20,
-        "2": 12
-      }
-    },
-    {
-      "group": "class:mathematician",
-      "tier": "High",
-      "event": "all",
-      "coi": "without",
-      "n": 50,
-      "mean": 0.28,
-      "ci_low": 0.02,
-      "ci_high": 0.56,
-      "dist": {
-        "-2": 4,
+        "-2": 5,
         "-1": 10,
         "0": 10,
         "1": 20,
@@ -10760,12 +10760,12 @@
       "tier": "High",
       "event": "alpoge_riemann",
       "coi": "with",
-      "n": 33,
-      "mean": 0.848,
-      "ci_low": 0.515,
-      "ci_high": 1.182,
+      "n": 34,
+      "mean": 0.765,
+      "ci_low": 0.412,
+      "ci_high": 1.118,
       "dist": {
-        "-2": 2,
+        "-2": 3,
         "-1": 2,
         "0": 7,
         "1": 10,
@@ -10777,12 +10777,12 @@
       "tier": "High",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 27,
-      "mean": 0.593,
-      "ci_low": 0.222,
-      "ci_high": 0.926,
+      "n": 28,
+      "mean": 0.5,
+      "ci_low": 0.107,
+      "ci_high": 0.859,
       "dist": {
-        "-2": 2,
+        "-2": 3,
         "-1": 2,
         "0": 7,
         "1": 10,
@@ -10998,12 +10998,12 @@
       "tier": "All",
       "event": "all",
       "coi": "with",
-      "n": 10,
-      "mean": -0.5,
-      "ci_low": -1.4,
-      "ci_high": 0.1,
+      "n": 9,
+      "mean": -0.333,
+      "ci_low": -1.333,
+      "ci_high": 0.333,
       "dist": {
-        "-2": 5,
+        "-2": 4,
         "-1": 0,
         "0": 0,
         "1": 5,
@@ -11015,12 +11015,12 @@
       "tier": "All",
       "event": "all",
       "coi": "without",
-      "n": 10,
-      "mean": -0.5,
-      "ci_low": -1.4,
-      "ci_high": 0.1,
+      "n": 9,
+      "mean": -0.333,
+      "ci_low": -1.333,
+      "ci_high": 0.333,
       "dist": {
-        "-2": 5,
+        "-2": 4,
         "-1": 0,
         "0": 0,
         "1": 5,
@@ -11066,12 +11066,12 @@
       "tier": "All",
       "event": "alpoge_riemann",
       "coi": "with",
-      "n": 4,
-      "mean": 0.25,
-      "ci_low": -0.5,
+      "n": 3,
+      "mean": 1.0,
+      "ci_low": 1.0,
       "ci_high": 1.0,
       "dist": {
-        "-2": 1,
+        "-2": 0,
         "-1": 0,
         "0": 0,
         "1": 3,
@@ -11083,12 +11083,12 @@
       "tier": "All",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 4,
-      "mean": 0.25,
-      "ci_low": -0.5,
+      "n": 3,
+      "mean": 1.0,
+      "ci_low": 1.0,
       "ci_high": 1.0,
       "dist": {
-        "-2": 1,
+        "-2": 0,
         "-1": 0,
         "0": 0,
         "1": 3,
@@ -11202,12 +11202,12 @@
       "tier": "Medium",
       "event": "all",
       "coi": "with",
-      "n": 8,
-      "mean": -0.875,
-      "ci_low": -1.625,
-      "ci_high": -0.125,
+      "n": 7,
+      "mean": -0.714,
+      "ci_low": -1.571,
+      "ci_high": 0.143,
       "dist": {
-        "-2": 5,
+        "-2": 4,
         "-1": 0,
         "0": 0,
         "1": 3,
@@ -11219,12 +11219,12 @@
       "tier": "Medium",
       "event": "all",
       "coi": "without",
-      "n": 8,
-      "mean": -0.875,
-      "ci_low": -1.625,
-      "ci_high": -0.125,
+      "n": 7,
+      "mean": -0.714,
+      "ci_low": -1.571,
+      "ci_high": 0.143,
       "dist": {
-        "-2": 5,
+        "-2": 4,
         "-1": 0,
         "0": 0,
         "1": 3,
@@ -11270,12 +11270,12 @@
       "tier": "Medium",
       "event": "alpoge_riemann",
       "coi": "with",
-      "n": 3,
-      "mean": 0.0,
-      "ci_low": -1.0,
+      "n": 2,
+      "mean": 1.0,
+      "ci_low": 1.0,
       "ci_high": 1.0,
       "dist": {
-        "-2": 1,
+        "-2": 0,
         "-1": 0,
         "0": 0,
         "1": 2,
@@ -11287,12 +11287,12 @@
       "tier": "Medium",
       "event": "alpoge_riemann",
       "coi": "without",
-      "n": 3,
-      "mean": 0.0,
-      "ci_low": -1.0,
+      "n": 2,
+      "mean": 1.0,
+      "ci_low": 1.0,
       "ci_high": 1.0,
       "dist": {
-        "-2": 1,
+        "-2": 0,
         "-1": 0,
         "0": 0,
         "1": 2,
@@ -12645,16 +12645,16 @@
         ]
       },
       "high_tier_mathematicians": {
-        "n": 56,
-        "mean": 0.464,
+        "n": 57,
+        "mean": 0.421,
         "ci": [
-          0.196,
-          0.732
+          0.14,
+          0.684
         ]
       },
       "other_all_tiers": {
-        "n": 30,
-        "mean": 0.067
+        "n": 29,
+        "mean": 0.138
       }
     },
     "without": {
@@ -12675,16 +12675,16 @@
         ]
       },
       "high_tier_mathematicians": {
-        "n": 50,
-        "mean": 0.28,
+        "n": 51,
+        "mean": 0.235,
         "ci": [
-          0.02,
-          0.56
+          -0.039,
+          0.51
         ]
       },
       "other_all_tiers": {
-        "n": 30,
-        "mean": 0.067
+        "n": 29,
+        "mean": 0.138
       }
     }
   },
@@ -12698,7 +12698,7 @@
       "thin_evidence": false,
       "high_impacted_sources": 19,
       "high_not_impacted_sources": 3,
-      "medium_impacted_sources": 4,
+      "medium_impacted_sources": 3,
       "medium_not_impacted_sources": 0,
       "n_claims": 43,
       "strongest_claim_id": "A14-V03-C1",
@@ -12915,7 +12915,7 @@
       "thin_evidence": false,
       "high_impacted_sources": 16,
       "high_not_impacted_sources": 1,
-      "medium_impacted_sources": 7,
+      "medium_impacted_sources": 6,
       "medium_not_impacted_sources": 0,
       "n_claims": 51,
       "strongest_claim_id": "A13-V03-C1",
@@ -13003,7 +13003,7 @@
       "thin_evidence": false,
       "high_impacted_sources": 21,
       "high_not_impacted_sources": 2,
-      "medium_impacted_sources": 2,
+      "medium_impacted_sources": 1,
       "medium_not_impacted_sources": 0,
       "n_claims": 39,
       "strongest_claim_id": "A14-V03-C1",
@@ -13058,7 +13058,7 @@
       "thin_evidence": false,
       "high_impacted_sources": 15,
       "high_not_impacted_sources": 0,
-      "medium_impacted_sources": 7,
+      "medium_impacted_sources": 6,
       "medium_not_impacted_sources": 0,
       "n_claims": 38,
       "strongest_claim_id": "A05-V01-C1",
@@ -13227,9 +13227,9 @@
       "activity": "proof",
       "status": "contested",
       "thin_evidence": false,
-      "high_impacted_sources": 16,
+      "high_impacted_sources": 17,
       "high_not_impacted_sources": 2,
-      "medium_impacted_sources": 1,
+      "medium_impacted_sources": 0,
       "medium_not_impacted_sources": 0,
       "n_claims": 28,
       "strongest_claim_id": "A14-V03-C1",
@@ -13563,7 +13563,7 @@
       "thin_evidence": false,
       "high_impacted_sources": 2,
       "high_not_impacted_sources": 0,
-      "medium_impacted_sources": 3,
+      "medium_impacted_sources": 2,
       "medium_not_impacted_sources": 0,
       "n_claims": 5,
       "strongest_claim_id": "C01-V03-C1",
@@ -13667,7 +13667,7 @@
   "brief": {
     "funder": [
       {
-        "text": "Loud vs credible: everyone averages 0.322 (n=87) on the -2..+2 scale; High-tier mathematicians average 0.464 (n=56).",
+        "text": "Loud vs credible: everyone averages 0.322 (n=87) on the -2..+2 scale; High-tier mathematicians average 0.421 (n=57).",
         "evidence_claim_ids": [],
         "keys": []
       },
@@ -13865,27 +13865,51 @@
       "status": "ok"
     },
     "human_vs_human": {
-      "n": 0,
-      "status": "pending"
+      "n": 25,
+      "raw_agreement": 0.84,
+      "raw_agreement_3class": 0.88,
+      "kappa_3class": 0.817,
+      "kappa_quadratic_5pt": 0.91,
+      "status": "ok"
     },
     "llm_vs_gold": {
-      "n": 0,
-      "status": "pending"
+      "n": 25,
+      "raw_agreement": 0.64,
+      "raw_agreement_3class": 0.8,
+      "kappa_3class": 0.691,
+      "kappa_quadratic_5pt": 0.896,
+      "status": "ok"
     },
     "vader_vs_gold": {
-      "n": 0,
-      "status": "pending"
+      "n": 25,
+      "raw_agreement": 0.32,
+      "raw_agreement_3class": 0.48,
+      "kappa_3class": 0.188,
+      "kappa_quadratic_5pt": 0.24,
+      "status": "ok"
     },
     "gold_sample_size": 25,
-    "gold_labelled": 0,
-    "gold_mathematicians": 13,
+    "gold_labelled": 25,
+    "gold_mathematicians": 14,
     "claims_llm_vs_gold": {
-      "status": "pending",
-      "n_voices": 0
+      "n_voices": 15,
+      "precision": 0.519,
+      "recall": 0.519,
+      "micro_f1": 0.519
+    },
+    "annotators": {
+      "annotator_1": "AI annotator 1 (Claude Sonnet, blind)",
+      "annotator_2": "AI annotator 2 (Claude Sonnet, blind)",
+      "files": [
+        "review_ai1.csv",
+        "review_ai2.csv"
+      ]
     },
     "claims_human_human": {
-      "status": "pending",
-      "n_voices": 0
+      "n_voices": 15,
+      "precision": 0.636,
+      "recall": 0.259,
+      "micro_f1": 0.368
     }
   },
   "stage_log": {
@@ -13930,8 +13954,8 @@
       "dropped": 0,
       "claims": 185,
       "tiers": {
-        "High": 58,
-        "Medium": 14,
+        "High": 59,
+        "Medium": 13,
         "Low": 15,
         "primary": 3
       },
@@ -13940,9 +13964,9 @@
     "S6_agree": {
       "stage": "S6_agree",
       "in": 90,
-      "out": 0,
+      "out": 25,
       "dropped": 0,
-      "gold_labelled": 0
+      "gold_labelled": 25
     },
     "S7_aggregate": {
       "stage": "S7_aggregate",

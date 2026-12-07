@@ -18,9 +18,9 @@ quotes, sentiment and impact tags. Every number on the site traces back to a quo
 |---|---:|---:|---|
 | Everyone, unweighted | 87 | +0.32 | [+0.09, +0.54] |
 | Everyone, reach-weighted | 87 | +0.34 | [+0.08, +0.57] |
-| **High-tier mathematicians** | 56 | **+0.46** | [+0.20, +0.73] |
-| Non-mathematicians, all tiers | 30 | +0.07 | |
-| High-tier mathematicians, **without COI voices** | 50 | +0.28 | |
+| **High-tier mathematicians** | 57 | **+0.42** | [+0.14, +0.68] |
+| Non-mathematicians, all tiers | 29 | +0.14 | |
+| High-tier mathematicians, **without COI voices** | 51 | +0.24 | |
 
 **R2, by distinct High-tier sources.**
 - **Impacted:** verification (15), logic & formal methods (9), careers & training (9), publishing (8), conjecture (3), combinatorics, analysis & PDE, geometry & topology, applied & computational (2 each).
@@ -93,28 +93,51 @@ web/ (Next.js static export)  ← bundle.json, Zod-validated at build time (drif
 
 Documentation: [RUBRIC.md](RUBRIC.md) · [REPORT.md](REPORT.md) · [FAILED_ATTEMPTS.md](FAILED_ATTEMPTS.md)
 
-## Hand-checked sample (to do before the demo)
+## Agreement sample
+
+**Status at freeze: labelled by AI, not by humans.** No team member was free to annotate before 16:30, so
+the 25-voice sentiment sample and the 15-voice claim sample were labelled by two independent Claude
+Sonnet annotators. Both were blind: they saw only the speaker, the source and the verified quotes, never
+the extraction model's labels. Claude Code settled the 4 sentiment disagreements, with a reason in
+`notes`. Their CSVs are in `data/gold/raw/`.
+
+| Comparison (n = 25) | Raw 5-pt | Raw 3-class | κ 3-class | QWK 5-pt |
+|---|---|---|---|---|
+| Annotator 1 vs annotator 2 | 0.84 | 0.88 | 0.82 | 0.91 |
+| Extraction LLM vs reconciled gold | 0.64 | 0.80 | 0.69 | 0.90 |
+| VADER baseline vs gold | 0.32 | 0.48 | 0.19 | 0.24 |
+
+Claim tags, micro-F1 on (area, activity, impact): LLM vs gold 0.52; annotator 1 vs 2 0.37 (15 voices).
+Because every label here comes from a Claude model, these figures measure consistency between models,
+not human validity. They do show clearly that VADER fails on hedged academic prose. To replace them with
+human labels:
 
 `data/gold/sentiment_gold.csv` holds 25 voices (13 mathematicians, 12 others, seed 7), and
 `data/gold/claims_gold.csv` holds 15 voices for claim tags. The sample is **blind**: annotators see the
 speaker, the source and the verified quotes, never the LLM's label.
 
-1. Two members who did not write the prompt each open the site's **Hand check** page (`/annotate/`, works
+1. Delete `data/gold/sentiment_gold.csv`, `claims_gold.csv` and `annotators.json`, and run `python -m src.run s6` to recreate the blank templates.
+2. Two members who did not write the prompt each open the site's **Hand check** page (`/annotate/`, works
    on a phone over the shared Wi-Fi link), enter their name and label the three tabs: sentiment (25),
    claim tags (15) and people (confirm each person's class against the evidence link). Labels are saved
    in the browser as you go; **Download CSV** when done.
-2. `python -m src.import_review review_a.csv review_b.csv` fills `annotator_1`/`annotator_2`, sets `gold`
+3. `python -m src.import_review review_a.csv review_b.csv` fills `annotator_1`/`annotator_2`, sets `gold`
    where they agree, prints the disagreements to reconcile by discussion (edit `gold`), writes claim tags
    and fills `verified_by` in `data/people.csv`.
-3. `python -m src.run s5 s6 s7` and rebuild the site. The Register page then shows human–human, LLM–gold
+4. `python -m src.run s5 s6 s7` and rebuild the site. The Register page then shows human–human, LLM–gold
    and VADER–gold agreement (raw, κ 3-class, quadratic-weighted κ) and claim micro-F1 (human–human and
    LLM–gold). Until then, only the LLM-vs-VADER comparison is shown.
 
-## Human verification still required
+## People verification
 
-The people records and extractions were produced by a research agent and checked mechanically. Every
-quote is a verified substring, and every evidence URL was opened. Under design principle P1, a team
-member should still confirm each person's class and fill `verified_by` in `data/people.csv`. Setting
+The people records were built by a research agent; every evidence URL was opened when the record was
+made. A second AI pass (Claude Sonnet) then checked all 76 classes against the rubric's definition. It
+re-opened 5 evidence pages and judged the other 71 from the record. Result: 75 confirmed, and Franka
+Waaldijk changed from adjacent academic to **mathematician**, because her own page lists a 1996
+mathematics PhD. The checker also proposed reclassifying Miroslav Olšák, but its only evidence was
+OpenAlex, so he stays an adjacent academic. `verified_by` records "AI checker (Claude Sonnet)": under
+design principle P1 a team member should still confirm, which the Hand check page's People tab makes
+quick. Setting
 `credibility.require_human_verification: true` makes unverified people score as `other`. Items flagged
 for review:
 - Calegari's and Buzzard's blog bylines.
@@ -137,9 +160,8 @@ for review:
 
 ## Team contributions
 
-*(Replace the names; three sentences each.)*
+Team: **Jenis**, **Gaurushi** and **Jeetu**. The design's four roles (A–D) were split across three people.
 
-- **Member A (Data):** Built the source register and the ingest stage, including the event date gate, the paywall and terms-of-use handling, and the rejected list with reasons. Curated the primary, video and news slice and the forum, arXiv and society slice. Kept the register complete with no blank fields.
-- **Member B (Credibility):** Resolved and verified people against zbMATH Open, the Mathematics Genealogy Project, OpenAlex and faculty pages, and wrote the 50-word bios. Designed the deterministic rubric, including domain match and the COI flag, and implemented S5 scoring. Wrote RUBRIC.md and its unit tests.
-- **Member C (NLP):** Wrote the extraction prompt, the pydantic schema and the cached, provider-agnostic LLM wrapper. Implemented verbatim quote verification (S3) and the VADER baseline. Tracked the quote-failure rate.
-- **Member D (Insight):** Ran the gold-sample protocol and the agreement metrics (S6), and built the R1/R2 aggregation and the decision brief (S7). Built the Next.js website on the Zod-validated bundle. Wrote the README and REPORT.md.
+- **Jenis (Data, A, and Insight, D):** Built the source register and the ingest stage, including the event date gate, the paywall and terms-of-use handling, and the rejected list with reasons. Curated the primary, video and news slice and the forum, arXiv and society slice. Kept the register complete with no blank fields, ran the gold-sample protocol and the agreement metrics (S6), built the R1/R2 aggregation and decision brief (S7) and the Next.js website, and wrote the README and REPORT.md.
+- **Gaurushi (Credibility, B):** Resolved people against zbMATH Open, the Mathematics Genealogy Project, OpenAlex and faculty pages, and wrote the 50-word bios. Designed the deterministic rubric, including domain match and the COI flag, and implemented S5 scoring. Wrote RUBRIC.md and its unit tests.
+- **Jeetu (NLP, C):** Wrote the extraction prompt, the pydantic schema and the cached, provider-agnostic LLM wrapper. Implemented verbatim quote verification (S3) and the VADER baseline. Tracked the quote-failure rate.

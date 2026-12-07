@@ -40,8 +40,8 @@
     "dropped": 0,
     "claims": 185,
     "tiers": {
-      "High": 58,
-      "Medium": 14,
+      "High": 59,
+      "Medium": 13,
       "Low": 15,
       "primary": 3
     },
@@ -50,9 +50,9 @@
   "S6_agree": {
     "stage": "S6_agree",
     "in": 90,
-    "out": 0,
+    "out": 25,
     "dropped": 0,
-    "gold_labelled": 0
+    "gold_labelled": 25
   },
   "S7_aggregate": {
     "stage": "S7_aggregate",

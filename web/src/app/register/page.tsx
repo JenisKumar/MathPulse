@@ -27,7 +27,7 @@ export default function RegisterPage() {
   }));
   const ag = b.agreement;
   const rows: [string, M | undefined][] = [
-    ["Human vs human (annotator 1 vs 2)", ag.human_vs_human as M],
+    ["Annotator 1 vs annotator 2", ag.human_vs_human as M],
     ["LLM vs reconciled gold", ag.llm_vs_gold as M],
     ["VADER baseline vs gold", ag.vader_vs_gold as M],
     ["LLM vs VADER (all voices, no labels needed)", ag.llm_vs_vader_all as M],
@@ -35,6 +35,7 @@ export default function RegisterPage() {
   type F1 = { micro_f1?: number; n_voices?: number; status?: string } | undefined;
   const claimsAg = ag.claims_llm_vs_gold as F1;
   const claimsHH = ag.claims_human_human as F1;
+  const ann = (ag.annotators ?? {}) as { annotator_1?: string; annotator_2?: string };
   const pts = b.rubric.points;
   return (
     <div className="space-y-6">
@@ -84,8 +85,8 @@ export default function RegisterPage() {
 
         <Card id="agreement">
           <CardHeader
-            title="Agreement on the hand-checked sample"
-            subtitle={`Gold sample: ${ag.gold_sample_size ?? 0} voices (${ag.gold_mathematicians ?? 0} mathematicians), ${ag.gold_labelled ?? 0} labelled. Fixed seed; annotators blind to LLM labels.`}
+            title="Agreement on the gold sample"
+            subtitle={`Gold sample: ${ag.gold_sample_size ?? 0} voices (${ag.gold_mathematicians ?? 0} mathematicians), ${ag.gold_labelled ?? 0} labelled. Fixed seed; annotators blind to LLM labels.${ann.annotator_1 ? ` Annotator 1: ${ann.annotator_1}. Annotator 2: ${ann.annotator_2 || "none"}.` : ""}`}
           />
           <CardBody className="overflow-x-auto">
             <table className="w-full text-sm">
@@ -120,7 +121,7 @@ export default function RegisterPage() {
                 ))}
                 {(
                   [
-                    ["Claim tags micro-F1, human vs human", claimsHH],
+                    ["Claim tags micro-F1, annotator 1 vs 2", claimsHH],
                     ["Claim tags micro-F1, LLM vs gold (area, activity, impact)", claimsAg],
                   ] as [string, F1][]
                 ).map(([k, f]) => (

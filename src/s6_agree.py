@@ -154,6 +154,8 @@ def run() -> dict:
         if c["impact"] and c["voice_id"] in gold_t:
             pred_t.setdefault(c["voice_id"], set()).add((c["area"], c["activity"], c["impact"]))
     result["claims_llm_vs_gold"] = micro_f1(pred_t, gold_t) if gold_t else {"status": "pending", "n_voices": 0}
+    ann_path = GOLD / "annotators.json"
+    result["annotators"] = read_json(ann_path) if ann_path.exists() else {}
     hh_path = OUT / "claims_human_human.json"
     result["claims_human_human"] = read_json(hh_path) if hh_path.exists() else {"status": "pending", "n_voices": 0}
     write_json(result, OUT / "agreement.json")

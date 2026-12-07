@@ -495,7 +495,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/saha.abhishek",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "agmai",
@@ -505,7 +505,7 @@
       "math_areas": "whole_field",
       "coi": "false",
       "evidence_url": "https://agmai.org/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "ahm",
@@ -515,7 +515,7 @@
       "math_areas": "whole_field",
       "coi": "false",
       "evidence_url": "https://ahmath.org/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "alex-elzenaar",
@@ -525,7 +525,7 @@
       "math_areas": "geometry_topology;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://aelzenaar.github.io/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "alex-kontorovich",
@@ -535,7 +535,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/kontorovich.alex-v",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "andrew-granville",
@@ -545,7 +545,7 @@
       "math_areas": "number_theory;combinatorics",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/granville.andrew-j",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "andrew-sutherland",
@@ -555,7 +555,7 @@
       "math_areas": "algebra_algebraic_geometry;applied_computational;logic_formal_methods;number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/sutherland.andrew-v",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "ankur-moitra",
@@ -565,7 +565,7 @@
       "math_areas": "applied_computational;probability_statistics;combinatorics",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/moitra.ankur",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "austin-seipp",
@@ -575,7 +575,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://austinseipp.com",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "ben-green",
@@ -585,7 +585,7 @@
       "math_areas": "number_theory;combinatorics",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/green.ben",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "ben-tilly",
@@ -595,7 +595,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://news.ycombinator.com/user?id=btilly",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "brian-conrad",
@@ -605,7 +605,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/conrad.brian",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "carlo-pagano",
@@ -615,7 +615,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/pagano.carlo",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "chaim-goodman-strauss",
@@ -625,7 +625,7 @@
       "math_areas": "geometry_topology;combinatorics",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/goodman-strauss.chaim",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "charles-bordenave",
@@ -635,7 +635,7 @@
       "math_areas": "probability_statistics;combinatorics",
       "coi": "false",
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=144854",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "chenglong-ma",
@@ -645,7 +645,7 @@
       "math_areas": "number_theory;geometry_topology",
       "coi": "false",
       "evidence_url": "https://arxiv.org/abs/2610.10072",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "chris-bailey",
@@ -655,7 +655,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://github.com/ammkrn",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "christian-jah",
@@ -665,7 +665,7 @@
       "math_areas": "analysis_pde",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5051410875",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "dan-romik",
@@ -675,7 +675,7 @@
       "math_areas": "combinatorics;probability_statistics",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/romik.dan",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "daniel-litt",
@@ -685,7 +685,7 @@
       "math_areas": "algebra_algebraic_geometry;number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/litt.daniel",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "david-andersen",
@@ -695,7 +695,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "http://www.cs.cmu.edu/~dga/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "david-bessis",
@@ -705,7 +705,7 @@
       "math_areas": "algebra_algebraic_geometry;geometry_topology",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/bessis.david",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "david-white",
@@ -715,7 +715,7 @@
       "math_areas": "geometry_topology;probability_statistics",
       "coi": "false",
       "evidence_url": "https://personal.denison.edu/~whiteda/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "davide-castelvecchi",
@@ -725,7 +725,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://www.scientificamerican.com/author/davide-castelvecchi/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "eli-bendersky",
@@ -735,7 +735,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://eli.thegreenplace.net/pages/about",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "eric-mccorkle",
@@ -745,7 +745,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://indieweb.social/@emc2",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "filippo-nuccio",
@@ -755,7 +755,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/nuccio-mortarino-majno-di-capriglio.filippo-alberto-edoardo",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "frank-calegari",
@@ -765,7 +765,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=59351",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "frank-thorne",
@@ -775,17 +775,17 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5043912491",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "franka-waaldijk",
       "name": "Franka Waaldijk",
       "affiliation": "Independent (Netherlands)",
-      "person_class": "adjacent_academic",
+      "person_class": "mathematician",
       "math_areas": "logic_formal_methods;geometry_topology",
       "coi": "false",
       "evidence_url": "https://www.fwaaldijk.nl/mathematics.html",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "gareth-mccaughan",
@@ -795,7 +795,7 @@
       "math_areas": "whole_field",
       "coi": "false",
       "evidence_url": "http://www.mccaughan.org.uk/g/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "giovanni-brigati",
@@ -805,7 +805,7 @@
       "math_areas": "analysis_pde",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/brigati.giovanni",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "hallie-golden",
@@ -815,7 +815,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://www.bostonglobe.com/2026/11/21/nation/anthropic-worker-solve-math-problems-ai-riemann-hypothesis/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "heba-habib",
@@ -825,7 +825,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://www.aljazeera.com/author/heba-habib",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "hector-pasten",
@@ -835,7 +835,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/pasten.hector-v",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "james-maynard",
@@ -845,7 +845,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/maynard.james",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "james-stanley",
@@ -855,7 +855,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://incoherency.co.uk/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "jeremy-avigad",
@@ -865,7 +865,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/avigad.jeremy",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "jeremy-kun",
@@ -875,7 +875,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "https://jeremykun.com/about/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "jialong-deng",
@@ -885,7 +885,7 @@
       "math_areas": "geometry_topology",
       "coi": "false",
       "evidence_url": "https://sites.google.com/view/jialongdeng",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "johan-commelin",
@@ -895,7 +895,7 @@
       "math_areas": "logic_formal_methods;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/commelin.johan-m",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "john-carlos-baez",
@@ -905,7 +905,7 @@
       "math_areas": "geometry_topology;algebra_algebraic_geometry;applied_computational",
       "coi": "false",
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=25152",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "jordan-ellenberg",
@@ -915,7 +915,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/ellenberg.jordan-s",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "joseph-howlett",
@@ -925,7 +925,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://www.scientificamerican.com/author/joseph-howlett/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "joshua-p-swanson",
@@ -935,7 +935,7 @@
       "math_areas": "combinatorics",
       "coi": "false",
       "evidence_url": "http://www.jpswanson.org",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "kevin-buzzard",
@@ -945,7 +945,7 @@
       "math_areas": "logic_formal_methods;number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/buzzard.kevin",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "konstantin-kakaes",
@@ -955,7 +955,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://www.quantamagazine.org/authors/konstantin-kakaes/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "lean-fro-mathlib",
@@ -965,7 +965,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "levent-alpoge",
@@ -975,7 +975,7 @@
       "math_areas": "number_theory;combinatorics",
       "coi": "true",
       "evidence_url": "https://alpo.ge/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "maksym-radziwill",
@@ -985,7 +985,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/radziwill.maksym",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "manjul-bhargava",
@@ -995,7 +995,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/bhargava.manjul",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "martin-bridson",
@@ -1005,7 +1005,7 @@
       "math_areas": "algebra_algebraic_geometry;geometry_topology",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/bridson.martin-r",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "michael-harris",
@@ -1015,7 +1015,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://www.mathgenealogy.org/id.php?id=22503",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "mihalis-dafermos",
@@ -1025,7 +1025,7 @@
       "math_areas": "analysis_pde;geometry_topology",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/dafermos.mihalis",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "miroslav-olsak",
@@ -1035,7 +1035,7 @@
       "math_areas": "logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5028924645",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "national-museum-of-mathematics",
@@ -1045,7 +1045,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://youtu.be/voDtZqijetw",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "nik-weaver",
@@ -1055,7 +1055,7 @@
       "math_areas": "analysis_pde;logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5080013038",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "openai",
@@ -1065,7 +1065,7 @@
       "math_areas": "",
       "coi": "true",
       "evidence_url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "pace-nielsen",
@@ -1075,7 +1075,7 @@
       "math_areas": "algebra_algebraic_geometry",
       "coi": "false",
       "evidence_url": "https://mathdept.byu.edu/~pace/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "rafael-pass",
@@ -1085,7 +1085,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5081609749",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "richard-demillo",
@@ -1095,7 +1095,7 @@
       "math_areas": "applied_computational;logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5013154522",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "richard-lipton",
@@ -1105,7 +1105,7 @@
       "math_areas": "applied_computational;combinatorics",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5109812838",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "robin-houston",
@@ -1115,7 +1115,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://news.ycombinator.com/user?id=robinhouston",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "sam-hopkins",
@@ -1125,7 +1125,7 @@
       "math_areas": "combinatorics",
       "coi": "false",
       "evidence_url": "http://samuelfhopkins.com/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "simon-dedeo",
@@ -1135,7 +1135,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "https://www.cmu.edu/dietrich/sds/people/faculty/simon-dedeo.html",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "simon-willison",
@@ -1145,7 +1145,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://simonwillison.net/about/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "stanley-yao-xiao",
@@ -1155,7 +1155,7 @@
       "math_areas": "number_theory",
       "coi": "false",
       "evidence_url": "https://sites.google.com/view/stanleyyaoxiao",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "stephen-wolfram",
@@ -1165,7 +1165,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/wolfram.stephen",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "terence-tao",
@@ -1175,7 +1175,7 @@
       "math_areas": "analysis_pde;combinatorics;number_theory",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/tao.terence-c",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "the-pretrained-pod",
@@ -1185,7 +1185,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://youtu.be/DHNFtd0yfds",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "thomas-ahle",
@@ -1195,7 +1195,7 @@
       "math_areas": "applied_computational",
       "coi": "false",
       "evidence_url": "https://thomasahle.com",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "thomas-ptacek",
@@ -1205,7 +1205,7 @@
       "math_areas": "",
       "coi": "false",
       "evidence_url": "https://sockpuppet.org/me/",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "timothy-chow",
@@ -1215,7 +1215,7 @@
       "math_areas": "combinatorics;logic_formal_methods",
       "coi": "false",
       "evidence_url": "https://openalex.org/A5111797947",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "tristan-buckmaster",
@@ -1225,7 +1225,7 @@
       "math_areas": "analysis_pde",
       "coi": "true",
       "evidence_url": "https://zbmath.org/authors/buckmaster.tristan",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "ursula-martin",
@@ -1235,7 +1235,7 @@
       "math_areas": "logic_formal_methods;applied_computational",
       "coi": "false",
       "evidence_url": "https://zbmath.org/authors/martin.ursula",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     },
     {
       "person_id": "will-sawin",
@@ -1245,7 +1245,7 @@
       "math_areas": "number_theory;algebra_algebraic_geometry;combinatorics",
       "coi": "false",
       "evidence_url": "http://williamsawin.com",
-      "verified_by": ""
+      "verified_by": "AI checker (Claude Sonnet)"
     }
   ],
   "taxonomy": {

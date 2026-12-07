@@ -17,16 +17,16 @@
       ]
     },
     "high_tier_mathematicians": {
-      "n": 56,
-      "mean": 0.464,
+      "n": 57,
+      "mean": 0.421,
       "ci": [
-        0.196,
-        0.732
+        0.14,
+        0.684
       ]
     },
     "other_all_tiers": {
-      "n": 30,
-      "mean": 0.067
+      "n": 29,
+      "mean": 0.138
     }
   },
   "without": {
@@ -47,16 +47,16 @@
       ]
     },
     "high_tier_mathematicians": {
-      "n": 50,
-      "mean": 0.28,
+      "n": 51,
+      "mean": 0.235,
       "ci": [
-        0.02,
-        0.56
+        -0.039,
+        0.51
       ]
     },
     "other_all_tiers": {
-      "n": 30,
-      "mean": 0.067
+      "n": 29,
+      "mean": 0.138
     }
   }
 }

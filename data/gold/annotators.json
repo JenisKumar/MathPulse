@@ -1,0 +1,8 @@
+{
+  "annotator_1": "AI annotator 1 (Claude Sonnet, blind)",
+  "annotator_2": "AI annotator 2 (Claude Sonnet, blind)",
+  "files": [
+    "review_ai1.csv",
+    "review_ai2.csv"
+  ]
+}

@@ -23,7 +23,7 @@ export default async function ClaimPage({ params }: { params: Promise<{ id: stri
     ["Quote check", <Badge key="q" tone={c.quote_check === "exact" ? "high" : "medium"}>{c.quote_check}</Badge>],
     ["Character offsets", `${c.char_start}–${c.char_end} in the normalised source text`],
     ["Area / activity", `${humanize(c.area)} / ${humanize(c.activity)}`],
-    ["Impact", c.impact ? `${humanize(c.impact)}${c.impact_source === "review" ? " (second-pass human review)" : ""}` : "not stated"],
+    ["Impact", c.impact ? `${humanize(c.impact)}${c.impact_source === "review" ? " (second-pass review by Claude Code)" : ""}` : "not stated"],
     ["Explicitness", c.explicitness],
     ["Domain match", c.domain_match ? "yes (+1): claim is in the speaker's own area" : "no"],
     ["Claim score / tier", <span key="t">{c.claim_score} <TierBadge tier={c.claim_tier} /></span>],

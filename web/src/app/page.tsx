@@ -106,7 +106,7 @@ export default function Overview() {
               ))}
             </ol>
             <p className="mt-4 text-sm text-muted-foreground">
-              Hand-checked sample: {ag.gold_labelled ?? 0} of {ag.gold_sample_size ?? 0} voices labelled so far.{" "}
+              Agreement sample: {ag.gold_labelled ?? 0} of {ag.gold_sample_size ?? 0} voices labelled (by blind AI annotators; see the Register page).{" "}
               <Link className="link" href="/register/#agreement">
                 Agreement table →
               </Link>

@@ -38,7 +38,7 @@ def main(argv: list[str] | None = None) -> int:
     # sentiment
     sent = read_csv(SENT_PATH).fillna("")
     s = df[df.kind == "sentiment"]
-    for slot, who in zip(("annotator_1", "annotator_2"), annotators[:2]):
+    for slot, who in zip(("annotator_1", "annotator_2"), list(dict.fromkeys(s.annotator))[:2]):
         labels = dict(zip(s[s.annotator == who].id, s[s.annotator == who].label))
         for i, r in sent.iterrows():
             if r.voice_id in labels and (args.force or not str(r[slot]).strip()):
@@ -52,6 +52,13 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 disagree.append((r.voice_id, r.speaker_name, a, b))
     write_csv(sent, SENT_PATH)
+    sent_ann = list(dict.fromkeys(a for a in s.annotator if a.strip()))
+    if sent_ann:
+        write_json({"annotator_1": sent_ann[0], "annotator_2": sent_ann[1] if len(sent_ann) > 1 else "",
+                    "files": [str(f).rsplit("/", 1)[-1] for f in args.files]}, DATA / "gold" / "annotators.json")
+    if False:
+        write_json({"annotator_1": annotators[0], "annotator_2": annotators[1] if len(annotators) > 1 else "",
+                "files": [str(f) for f in args.files]}, DATA / "gold" / "annotators.json")
     log.info("sentiment: %d with both labels, %d gold, %d to reconcile",
              int(((sent.annotator_1 != "") & (sent.annotator_2 != "")).sum()), int((sent.gold != "").sum()), len(disagree))
     for d in disagree:

@@ -62,9 +62,9 @@ Lines in *italics* are what to click; everything else is what to say.
 
 *Go to **Overview**, point at the headline chart, then open **R1 Sentiment**.*
 
-> "The headline: **everyone averages +0.32. High-tier mathematicians average +0.46. Non-mathematicians average just +0.07.** So the credible voices are *more* positive than the crowd, not less.
+> "The headline: **everyone averages +0.32. High-tier mathematicians average +0.42. Non-mathematicians average just +0.14.** So the credible voices are *more* positive than the crowd, not less.
 >
-> *Click "Exclude" under Conflict of interest.* Remove conflict-of-interest voices and mathematicians drop to **+0.28**, still positive but more cautious. That is exactly the nuance a funder needs.
+> *Click "Exclude" under Conflict of interest.* Remove conflict-of-interest voices and mathematicians drop to **+0.24**, still positive but more cautious. That is exactly the nuance a funder needs.
 >
 > Every cell has its sample size, its distribution, and a 90% confidence interval from 2,000 resamples. *Scroll to the voices table.* Every row links to the verified quote."
 
@@ -77,7 +77,7 @@ Lines in *italics* are what to click; everything else is what to say.
 > - **Contested:** proof (21 vs 2), number theory and the field as a whole. The design rule marks a row contested on any credible dissent, and we show the counts so you can judge. Refereeing is contested on thin evidence (1 vs 1): Dan Romik argues the refereeing bar hasn't changed.
 > - **Insufficient evidence:** teaching and mathematics education. Credible voices are simply silent there, which is itself a finding for an ed-tech company.
 >
-> The AI left 70 quotes without an impact verdict, so we reviewed all 70 by hand and logged a reason for each. That added 28 impacted and our first 2 *not impacted* verdicts.
+> The AI left 70 quotes without an impact verdict, so we ran a second review pass over all 70 with Claude Code and logged a reason for each. That added 28 impacted and our first 2 *not impacted* verdicts.
 >
 > Every row links to its strongest quote. *Click the heatmap to drill into an area.*"
 
@@ -118,7 +118,7 @@ Lines in *italics* are what to click; everything else is what to say.
 | **No LLM API key** on the build machine. | A Claude Code agent did the reading with the *same* prompt and schema. Results are cached, quotes are still machine-verified, and a key switches it to the API with one setting. |
 | Forum threads created a **fake person called "multiple"**. | Merge step skips placeholders; each commenter becomes their own voice. |
 | **Duplicate people** from different search slices (Tao, Buzzard…). | Merged rows; if any slice flagged a conflict of interest, the flag wins. |
-| The LLM left **70 of 185 quotes untagged** for impact and almost never said "not impacted". | Hand-reviewed all 70 with a logged reason each; 30 verdicts added, marked as review on the site. |
+| The LLM left **70 of 185 quotes untagged** for impact and almost never said "not impacted". | Second-pass review of all 70 with a logged reason each; 30 verdicts added, marked as review on the site. |
 | **VADER** misreads academic hedging (31% agreement). | Kept only as a baseline, which proves why the hard part isn't the sentiment model. |
 | We **can't publish full article texts** (copyright). | Texts stay local; a fresh clone rebuilds every result offline from the committed, already-verified quotes. |
 | **Installing Node would take hours** on this macOS (no prebuilt package). | Installed the official Node binary after checking its checksum. |
@@ -139,12 +139,12 @@ Lines in *italics* are what to click; everything else is what to say.
 
 | Likely question | Answer |
 |---|---|
-| *Who checked the labels?* | Two team members, blind to the model's labels, on our Hand check page. *(Show /annotate/.)* It exports a CSV that one command merges into the gold set and recomputes κ. |
+| *Who checked the labels?* | Honestly: two independent, blind Claude Sonnet annotators, because no team member was free before the freeze. We say so in the README and REPORT. The Hand check page *(show /annotate/)* lets humans redo it in about 15 minutes, and one command recomputes κ. |
 | *How do you define a mathematician?* | A maths PhD (Genealogy Project) or at least 3 MSC-coded papers on zbMATH, and currently active. It's one rule in `config.yaml` / `RUBRIC.md`; change it and rerun stages S5–S7. |
 | *Why trust the AI's labels?* | It only reads. Quotes are machine-verified, credibility comes from a fixed rulebook, and we compare it with a human-labelled sample (25 voices) and the VADER baseline. |
-| *What's your agreement rate?* | Human–human, LLM–gold and VADER–gold are shown on the Register page. *(Fill this in once the gold labels are done.)* LLM vs VADER is 31% exact, quadratic κ 0.40. |
+| *What's your agreement rate?* | On the 25-voice sample: annotators agree with each other 84% exactly (QWK 0.91); our extraction matches gold 80% on 3 classes (QWK 0.90); VADER only 32% (QWK 0.24). All annotators are AI, so this is consistency between models, not human validity. |
 | *Why is proof "contested" at 19 vs 1?* | The design rule is "at least 1 High source on each side". We show the counts, and the threshold is configurable. It's on our list of open items for judges. |
 | *Conflicts of interest?* | Flagged, never removed. Every R1 figure is shown with and without them. |
 | *Only 47 sources?* | Deliberate: small, verified and complete. 78 more were rejected with reasons. |
 | *Does the demo need the internet?* | No. It's a static site; the pipeline reruns from cache with zero network calls. |
-| *How did you use AI assistants?* | Claude Code for scaffolding, corpus search and extraction, all disclosed in REPORT.md. Checked by quote verification, unit tests and human review. |
+| *How did you use AI assistants?* | Claude Code for scaffolding, corpus search and extraction, all disclosed in REPORT.md. Checked by quote verification, unit tests, and blind AI annotators whose agreement we report. |

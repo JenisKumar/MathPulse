@@ -1,0 +1,6 @@
+{
+  "n_voices": 15,
+  "precision": 0.636,
+  "recall": 0.259,
+  "micro_f1": 0.368
+}

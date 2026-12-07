@@ -1,0 +1,77 @@
+kind,annotator,id,label,area,activity,impact,person_class,note
+people,AI checker (Claude Sonnet),abhishek-saha,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),agmai,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),ahm,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),alex-elzenaar,confirm,,,,adjacent_academic,"record only; doctoral student, adjacent per rubric"
+people,AI checker (Claude Sonnet),alex-kontorovich,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),andrew-granville,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),andrew-sutherland,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),ankur-moitra,confirm,,,,mathematician,"record only; zbMATH 75 pubs, MIT maths professor per MoMath"
+people,AI checker (Claude Sonnet),austin-seipp,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),ben-green,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),ben-tilly,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),brian-conrad,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),carlo-pagano,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),chaim-goodman-strauss,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),charles-bordenave,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),chenglong-ma,confirm,,,,adjacent_academic,"record only; PhD student, adjacent per rubric"
+people,AI checker (Claude Sonnet),chris-bailey,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),christian-jah,confirm,,,,mathematician,"Fetched OpenAlex: Goettingen, 12 PDE/analysis works (>=3 MSC-type); PhD not shown, moderate confidence"
+people,AI checker (Claude Sonnet),dan-romik,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),daniel-litt,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),david-andersen,confirm,,,,adjacent_academic,record only; class fits bio
+people,AI checker (Claude Sonnet),david-bessis,confirm,,,,other,"record only; states he quit research 15+ years ago, writer; not active so other"
+people,AI checker (Claude Sonnet),david-white,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),davide-castelvecchi,confirm,,,,journalist,record only; class fits bio
+people,AI checker (Claude Sonnet),eli-bendersky,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),eric-mccorkle,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),filippo-nuccio,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),frank-calegari,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),frank-thorne,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),franka-waaldijk,change,,,,mathematician,"Fetched own maths page: PhD 1996 Radboud Nijmegen (intuitionistic topology), ongoing research and recent submitted paper; no affiliation needed for rule; was adjacent_academic"
+people,AI checker (Claude Sonnet),gareth-mccaughan,confirm,,,,other,"record only; former pure maths fellow, homepage 2009, no current activity confirmed"
+people,AI checker (Claude Sonnet),giovanni-brigati,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),hallie-golden,confirm,,,,journalist,record only; class fits bio
+people,AI checker (Claude Sonnet),heba-habib,confirm,,,,journalist,record only; class fits bio
+people,AI checker (Claude Sonnet),hector-pasten,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),james-maynard,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),james-stanley,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),jeremy-avigad,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),jeremy-kun,confirm,,,,industry,"Fetched about page: maths PhD UIC but now Google staff engineer, no current maths research/teaching; stays industry"
+people,AI checker (Claude Sonnet),jialong-deng,confirm,,,,mathematician,"record only; Goettingen maths PhD, active geometer"
+people,AI checker (Claude Sonnet),johan-commelin,confirm,,,,mathematician,"record only; zbMATH 15 pubs, Mathlib Initiative director"
+people,AI checker (Claude Sonnet),john-carlos-baez,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),jordan-ellenberg,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),joseph-howlett,confirm,,,,journalist,record only; class fits bio
+people,AI checker (Claude Sonnet),joshua-p-swanson,confirm,,,,mathematician,"record only; UW maths PhD 2018, active combinatorics researcher at IDA CCR"
+people,AI checker (Claude Sonnet),kevin-buzzard,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),konstantin-kakaes,confirm,,,,journalist,record only; class fits bio
+people,AI checker (Claude Sonnet),lean-fro-mathlib,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),levent-alpoge,confirm,,,,mathematician,"record only; Princeton maths PhD, active number theory papers; COI (Anthropic)"
+people,AI checker (Claude Sonnet),maksym-radziwill,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),manjul-bhargava,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),martin-bridson,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),michael-harris,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),mihalis-dafermos,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),miroslav-olsak,confirm,,,,adjacent_academic,"checker proposed mathematician from OpenAlex only; not on zbMATH/Genealogy evidence, kept by orchestrator"
+people,AI checker (Claude Sonnet),national-museum-of-mathematics,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),nik-weaver,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),openai,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),pace-nielsen,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),rafael-pass,confirm,,,,adjacent_academic,record only; class fits bio
+people,AI checker (Claude Sonnet),richard-demillo,confirm,,,,adjacent_academic,record only; class fits bio
+people,AI checker (Claude Sonnet),richard-lipton,confirm,,,,adjacent_academic,record only; class fits bio
+people,AI checker (Claude Sonnet),robin-houston,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),sam-hopkins,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),simon-dedeo,confirm,,,,adjacent_academic,record only; class fits bio
+people,AI checker (Claude Sonnet),simon-willison,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),stanley-yao-xiao,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),stephen-wolfram,confirm,,,,industry,"record only; zbMATH 27 pubs but CEO, not active in maths research/teaching; industry"
+people,AI checker (Claude Sonnet),terence-tao,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),the-pretrained-pod,confirm,,,,other,record only; class fits bio
+people,AI checker (Claude Sonnet),thomas-ahle,confirm,,,,industry,"record only; CS researcher, last at Meta; industry"
+people,AI checker (Claude Sonnet),thomas-ptacek,confirm,,,,industry,record only; class fits bio
+people,AI checker (Claude Sonnet),timothy-chow,confirm,,,,mathematician,"record only; 53 OpenAlex works combinatorics, active MathOverflow, Princeton affiliation"
+people,AI checker (Claude Sonnet),tristan-buckmaster,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
+people,AI checker (Claude Sonnet),ursula-martin,confirm,,,,mathematician,"record only; fetch 403; zbMATH 45 pubs, Oxford Mathematical Institute"
+people,AI checker (Claude Sonnet),will-sawin,confirm,,,,mathematician,record only; zbMATH/Genealogy/faculty evidence consistent with class
