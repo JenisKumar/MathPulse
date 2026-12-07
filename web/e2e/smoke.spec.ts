@@ -12,3 +12,12 @@ test("overview, R1, R2, R3 and hover bio work", async ({ page }) => {
   await name.hover();
   await expect(page.getByTestId("bio")).toBeVisible();
 });
+
+test("hand-check page labels a voice and keeps it after reload", async ({ page }) => {
+  await page.goto("/annotate/");
+  await page.getByLabel("Your name").fill("Smoke Test");
+  await page.getByRole("radio").first().click();
+  await expect(page.getByText(/Sentiment 1\/25/)).toBeVisible();
+  await page.reload();
+  await expect(page.getByText(/Sentiment 1\/25/)).toBeVisible();
+});

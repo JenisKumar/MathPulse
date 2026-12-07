@@ -1,0 +1,1281 @@
+{
+  "sentiment": [
+    {
+      "voice_id": "A06-V03",
+      "speaker_name": "Terence Tao",
+      "source_id": "A06",
+      "source_title": "Deluge of 377 OpenAI proofs bewilders the math world",
+      "source_url": "https://www.quantamagazine.org/update/167703/",
+      "date": "2026-10-06",
+      "quotes": [
+        "solutions to open problems are now being harvested at large scale in an unsustainable fashion, leaving entire fields of mathematics much less fertile than when such problems were solved in the traditional ‘Math 1.0’ fashion."
+      ]
+    },
+    {
+      "voice_id": "A07-V01",
+      "speaker_name": "Johan Commelin",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "That’s not something that can be established automatically, it needs human experts to read the Lean code",
+        "some of the formalizations [appear to] prove weaker statements than what’s claimed in the paper. Or only formalize parts of the result claimed on paper."
+      ]
+    },
+    {
+      "voice_id": "A07-V03",
+      "speaker_name": "Mihalis Dafermos",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "In their current form at least, the papers are written in a very synoptic style and look far from constituting in of themselves a proof, let alone a proof that a person could verify,"
+      ]
+    },
+    {
+      "voice_id": "A09-V01",
+      "speaker_name": "Ursula Martin",
+      "source_id": "A09",
+      "source_title": "‘Mathematics is more than a mechanical process’ — why I think the field will survive OpenAI’s disruption",
+      "source_url": "https://www.nature.com/articles/d41586-026-03622-x",
+      "date": "2026-11-06",
+      "quotes": [
+        "Now that mathematicians have started analysing the AI-assisted proofs, it’s clear that many of the 700 preprints are presented in a sloppy, rough-and-ready style, making them hard to understand.",
+        "Some AI companies have agreed to follow the declaration. OpenAI has not.",
+        "It will take mathematicians a lot of time and effort to check the work in the preprints and rewrite it in a professional format that is suitable for judgement by peer reviewers.",
+        "It would be a disservice to the field if AI companies are allowed to set the norms on how to do mathematics without wide-ranging input from academics."
+      ]
+    },
+    {
+      "voice_id": "A12-V01",
+      "speaker_name": "James Maynard",
+      "source_id": "A12",
+      "source_title": "Mathematicians astounded by AI and human-written proofs of iconic Riemann hypothesis",
+      "source_url": "https://www.nature.com/articles/d41586-026-03812-7",
+      "date": "2026-11-20",
+      "quotes": [
+        "If this fully checks out, it is clearly a historic milestone in mathematics,",
+        "I suspect that the proof will turn out to be correct,"
+      ]
+    },
+    {
+      "voice_id": "A13-V04",
+      "speaker_name": "Levent Alpöge",
+      "source_id": "A13",
+      "source_title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+      "source_url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "date": "2026-11-20",
+      "quotes": [
+        "It is natural to feel that this is an end, in my case a loss of a principal guiding light,"
+      ]
+    },
+    {
+      "voice_id": "A13-V05",
+      "speaker_name": "Joseph Howlett",
+      "source_id": "A13",
+      "source_title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+      "source_url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "date": "2026-11-20",
+      "quotes": [
+        "There is no superlative strong enough for how this will transform mathematics, instantly unlocking a deluge of truths contingent upon the ambitious conjecture.",
+        "But after a year of watching LLMs surpass one math benchmark after another, there is no more staggering achievement it could possibly reach."
+      ]
+    },
+    {
+      "voice_id": "A14-V03",
+      "speaker_name": "Levent Alpöge",
+      "source_id": "A14",
+      "source_title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
+      "source_url": "https://www.bostonglobe.com/2026/11/21/nation/anthropic-worker-solve-math-problems-ai-riemann-hypothesis/",
+      "date": "2026-11-21",
+      "quotes": [
+        "Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line,"
+      ]
+    },
+    {
+      "voice_id": "A15-V02",
+      "speaker_name": "Abhishek Saha",
+      "source_id": "A15",
+      "source_title": "Riemann hypothesis: Has the world’s most famous maths problem been cracked?",
+      "source_url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+      "date": "2026-11-21",
+      "quotes": [
+        "This claimed proof, if correct, shatters my model of reality,",
+        "AI is creating a revolution in mathematics,",
+        "Asking the right questions, creating new research directions, writing good expositions, and acting as an effective director or conductor for AI will become increasingly important, while technical brilliance in constructing proofs may become less so.",
+        "The honour of proving RH, if the proof holds up, belongs largely to him. He should get a Fields Medal for this."
+      ]
+    },
+    {
+      "voice_id": "B06-V01",
+      "speaker_name": "Kevin Buzzard",
+      "source_id": "B06",
+      "source_title": "“And the proof is checked in Lean”",
+      "source_url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "date": "2026-11-12",
+      "quotes": [
+        "The summary is: there is an important signal that can be extracted from Lean code, but if this code is AI-generated then you need to do some tests first. We explain the tests, and note that in many cases (such as the OpenAI theorem dump) these tests have not yet been systematically done.",
+        "It is worth noting that of the 290 OpenAI theorems which come with Lean code, around 38 of them have the property that the Lean code does not even state, let alone prove, the main theorem of the paper.",
+        "my impression is that OpenAI decided to go live when some of the formalizations were incomplete, so just dumped what they had."
+      ]
+    },
+    {
+      "voice_id": "B08-V01",
+      "speaker_name": "Michael Harris",
+      "source_id": "B08",
+      "source_title": "Mathematics as gift economy",
+      "source_url": "https://siliconreckoner.substack.com/p/mathematics-as-gift-economy",
+      "date": "2026-11-20",
+      "quotes": [
+        "My decision to begin the talk with the parallel between the despair felt by the indigenous inhabitants of North America at the massive arrival of settlers in their homeland and the despair felt by members of my audience at OpenAI’s massive incursion on the mathematical landscape turned out to be prescient.",
+        "So my prediction was of the right order of magnitude. No one is talking of understanding yet, and very little sense can be extracted from the sketch in Alpöge’s four-page announcement, but some, starting with Alpöge himself, anticipate that some kind of understanding will eventually emerge.",
+        "Concretely, a mathematician who chooses to work for OpenAI after October 6 should be shunned."
+      ]
+    },
+    {
+      "voice_id": "B10-V02",
+      "speaker_name": "Brian Conrad",
+      "source_id": "B10",
+      "source_title": "Initial Thoughts on RH",
+      "source_url": "https://galoisrepresentations.org/2026/11/23/initial-thoughts-on-rh/",
+      "date": "2026-11-23",
+      "quotes": [
+        "Dr. Conrad also said that it was “frankly completely outrageous” of Dr. Alpöge to release a proof that he did not fully understand."
+      ]
+    },
+    {
+      "voice_id": "B11-V01",
+      "speaker_name": "David Bessis",
+      "source_id": "B11",
+      "source_title": "Beyond the theorem economy",
+      "source_url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "date": "2026-11-23",
+      "quotes": [
+        "Two days after my talk, on November 20, Levent Alpöge announced his proposed AI-assisted proof of the Riemann hypothesis.",
+        "In theory, I should feel vindicated and happy. In practice, I am also puzzled, worried, and sad.",
+        "The mix of colors (two greens, two reds, and the rest in between) reflects my ambivalence about the fall of the theorem economy, which I view as both a first-order disaster and a near-miracle."
+      ]
+    },
+    {
+      "voice_id": "C01-V01",
+      "speaker_name": "Sam Hopkins",
+      "source_id": "C01",
+      "source_title": "MathOverflow: How to \"humanly understand\" enormous AI math output?",
+      "source_url": "https://mathoverflow.net/questions/518033/how-to-humanly-understand-enormous-ai-math-output",
+      "date": "2026-11-20",
+      "quotes": [
+        "This Lean code has been formally checked and verified, which should give confidence in the correctness of this proof of the GRH.",
+        "But the apparent size of, and lack of exposition for, this AI-produced proof make this seem like a daunting task for any single mathematician."
+      ]
+    },
+    {
+      "voice_id": "C01-V05",
+      "speaker_name": "Franka Waaldijk",
+      "source_id": "C01",
+      "source_title": "MathOverflow: How to \"humanly understand\" enormous AI math output?",
+      "source_url": "https://mathoverflow.net/questions/518033/how-to-humanly-understand-enormous-ai-math-output",
+      "date": "2026-11-20",
+      "quotes": [
+        "Now just at the release of Anthropic on the stock markets, a claimed proof of RH is dropped on us like a bombshell. There is however no proof in human-written (or resembling) form.",
+        "AI, you're welcome to (dis)prove famous conjectures. But do not claim to have done so without a human-readable verification method supported by some real experts not in your employment."
+      ]
+    },
+    {
+      "voice_id": "C04-V02",
+      "speaker_name": "David White",
+      "source_id": "C04",
+      "source_title": "MathOverflow: Current projects and the recent AI news",
+      "source_url": "https://mathoverflow.net/questions/515861/current-projects-and-the-recent-ai-news",
+      "date": "2026-10-08",
+      "quotes": [
+        "If thousands of mathematicians now think \"I had better dump my nearly finished work onto arXiv before AI gets there,\" we may collectively overwhelm arXiv, journals, and referees with work that we ourselves would previously have regarded as premature.",
+        "Anyway, for those  with job security, this seems like a good moment to resist the panic rather than contribute to it."
+      ]
+    },
+    {
+      "voice_id": "C05-V02",
+      "speaker_name": "Chris Bailey",
+      "source_id": "C05",
+      "source_title": "MathOverflow: After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
+      "source_url": "https://mathoverflow.net/questions/518109/after-the-lean-verification-of-the-riemann-hypothesis-proof-what-residual-trust",
+      "date": "2026-11-22",
+      "quotes": [
+        "No one in practice (not even for this RH announcement) is visually inspecting pretty-printed export contents in any real depth",
+        "if I had to point to the weakest part of the whole process relatively speaking, it would be this."
+      ]
+    },
+    {
+      "voice_id": "C10-V02",
+      "speaker_name": "Richard Lipton",
+      "source_id": "C10",
+      "source_title": "The Industrialization of Noise: Why Automated Proof-Solving is the Same Old Dead End",
+      "source_url": "https://arxiv.org/abs/2611.31286",
+      "date": "2026-11-19",
+      "quotes": [
+        "we demonstrate that decoupling the act of mechanical solving from the human social process of understanding produces a sterile repository of dead logical artifacts.",
+        "In this sense, posting a result is not the same act as submitting it to the community processes by which mathematics is vetted, digested, and incorporated into shared knowledge."
+      ]
+    },
+    {
+      "voice_id": "C12-V04",
+      "speaker_name": "Thomas Ahle",
+      "source_id": "C12",
+      "source_title": "Hacker News thread: Sharing AI progress in mathematics (selected identifiable comments)",
+      "source_url": "https://news.ycombinator.com/item?id=49984923",
+      "date": "2026-10-06",
+      "quotes": [
+        "The current/frontier generation of math AI is unfortunately very bad at citing the relevant literature for techniques its using.",
+        "But it's definitely worth it having a research assistant AI with you when reading these papers."
+      ]
+    },
+    {
+      "voice_id": "C12-V05",
+      "speaker_name": "James Stanley",
+      "source_id": "C12",
+      "source_title": "Hacker News thread: Sharing AI progress in mathematics (selected identifiable comments)",
+      "source_url": "https://news.ycombinator.com/item?id=49984923",
+      "date": "2026-10-06",
+      "quotes": [
+        "If someone can solve open problems in mathematics then they should do so, isn't it as simple as that?",
+        "I don't see how anybody loses by the answer being discovered sooner."
+      ]
+    },
+    {
+      "voice_id": "C14-V03",
+      "speaker_name": "Eli Bendersky",
+      "source_id": "C14",
+      "source_title": "Hacker News thread: Lean verification of the Riemann Hypothesis (selected identifiable comments)",
+      "source_url": "https://news.ycombinator.com/item?id=50589618",
+      "date": "2026-11-21",
+      "quotes": [
+        "3) This is so exciting. Please prove P != NP already and spare us the tension",
+        "2) con-leche is vibe coded; isn't it a concern w.r.t. trusting its soundness?"
+      ]
+    },
+    {
+      "voice_id": "C14-V04",
+      "speaker_name": "Thomas Ahle",
+      "source_id": "C14",
+      "source_title": "Hacker News thread: Lean verification of the Riemann Hypothesis (selected identifiable comments)",
+      "source_url": "https://news.ycombinator.com/item?id=50589618",
+      "date": "2026-11-21",
+      "quotes": [
+        "For some mathematicians it's only \"proven\" once it's peer reviewed and published in a respectable journal."
+      ]
+    },
+    {
+      "voice_id": "C14-V05",
+      "speaker_name": "Robin Houston",
+      "source_id": "C14",
+      "source_title": "Hacker News thread: Lean verification of the Riemann Hypothesis (selected identifiable comments)",
+      "source_url": "https://news.ycombinator.com/item?id=50589618",
+      "date": "2026-11-21",
+      "quotes": [
+        "The project of review, refactoring, etc. is already in full swing on the Lean zulip."
+      ]
+    },
+    {
+      "voice_id": "C16-V01",
+      "speaker_name": "Eric McCorkle",
+      "source_id": "C16",
+      "source_title": "Mastodon post by Eric McCorkle on the LLM-generated RH proof (1/..)",
+      "source_url": "https://indieweb.social/@emc2/117668363948503853",
+      "date": "2026-11-23",
+      "quotes": [
+        "My takeaway regarding the LLM-generated proof of the Remann Hypothesis is that we didn't actually care about proving it.",
+        "If you'd tried to get grant money, you'd have been denied."
+      ]
+    },
+    {
+      "voice_id": "C18-V01",
+      "speaker_name": "Gareth McCaughan",
+      "source_id": "C18",
+      "source_title": "Hacker News thread: Levent Alpöge comments on his Riemann Hypothesis proof (comment by Gareth McCaughan)",
+      "source_url": "https://news.ycombinator.com/item?id=50620250",
+      "date": "2026-11-23",
+      "quotes": [
+        "So if by \"massive pile of bullshit\" you mean \"something that doesn't really guarantee that GRH is true\" then I'm afraid you're going to have to live with disappointment: it does really seem to have been proved.",
+        "17 million lines of Lean definitely aren't the greatest means of conveying understanding, and no human mathematician is going to have a good time trying to read through them all and figure out what the hell is going on."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "voice_id": "A07-V01",
+      "speaker_name": "Johan Commelin",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "That’s not something that can be established automatically, it needs human experts to read the Lean code",
+        "some of the formalizations [appear to] prove weaker statements than what’s claimed in the paper. Or only formalize parts of the result claimed on paper."
+      ]
+    },
+    {
+      "voice_id": "A07-V02",
+      "speaker_name": "Chaim Goodman-Strauss",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "unnecessarily difficult to read… I figure this is pretty representative across the corpus."
+      ]
+    },
+    {
+      "voice_id": "A07-V03",
+      "speaker_name": "Mihalis Dafermos",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "In their current form at least, the papers are written in a very synoptic style and look far from constituting in of themselves a proof, let alone a proof that a person could verify,"
+      ]
+    },
+    {
+      "voice_id": "A07-V05",
+      "speaker_name": "Daniel Litt",
+      "source_id": "A07",
+      "source_title": "Cracks appear in OpenAI’s wall of proofs",
+      "source_url": "https://www.quantamagazine.org/update/167798/",
+      "date": "2026-10-09",
+      "quotes": [
+        "something like ‘research findings’ or ‘raw data’ at this point",
+        "very unusual situation"
+      ]
+    },
+    {
+      "voice_id": "A13-V05",
+      "speaker_name": "Joseph Howlett",
+      "source_id": "A13",
+      "source_title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+      "source_url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "date": "2026-11-20",
+      "quotes": [
+        "There is no superlative strong enough for how this will transform mathematics, instantly unlocking a deluge of truths contingent upon the ambitious conjecture.",
+        "But after a year of watching LLMs surpass one math benchmark after another, there is no more staggering achievement it could possibly reach."
+      ]
+    },
+    {
+      "voice_id": "A15-V01",
+      "speaker_name": "Kevin Buzzard",
+      "source_id": "A15",
+      "source_title": "Riemann hypothesis: Has the world’s most famous maths problem been cracked?",
+      "source_url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+      "date": "2026-11-21",
+      "quotes": [
+        "At the minute, the proof is just millions of lines of gobbledygook written in a strange programming language,",
+        "The rumours that maths is dead have been greatly exaggerated,",
+        "What’s actually happening is that mathematics has a very exciting and powerful brand new tool."
+      ]
+    },
+    {
+      "voice_id": "B05-V01",
+      "speaker_name": "Charles Bordenave",
+      "source_id": "B05",
+      "source_title": "Mathematics, Year Zero",
+      "source_url": "https://proofsandprompts.com/2026/10/29/mathematics-year-zero/",
+      "date": "2026-10-29",
+      "quotes": [
+        "It was the image of a bombardment that came to my mind on the day OpenAI announced the resolution of 372 major problems in mathematics across 719 manuscripts: destroyed theses, shattered academic lives, research fields in ruins, and the evidence of a brutal shift of era in which a company asserts its superpower without regard for those it has just crushed.",
+        "Let us stop using OpenAI tools to conduct research and let us write in our articles “We did not use for this project generative AI provided by OpenAI, whose practices do not meet the standards of our community”.",
+        "A decline in positions is to be feared as early as 2027 in North American universities, and it could spread throughout the world.",
+        "Obviously, the production of new knowledge in mathematics has exploded and one can only marvel at the truly superhuman feats accomplished by generative AIs."
+      ]
+    },
+    {
+      "voice_id": "B07-V01",
+      "speaker_name": "Terence Tao",
+      "source_id": "B07",
+      "source_title": "Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis",
+      "source_url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+      "date": "2026-11-20",
+      "quotes": [
+        "Levent Alpöge, using an internal AI model, has generated an (enormous) Lean-only proof of the Generalized Riemann Hypothesis.",
+        "I imagine the digestion process will take some time, though in this case at least we have a human author to communicate with to assist with this task."
+      ]
+    },
+    {
+      "voice_id": "B14-V01",
+      "speaker_name": "Giovanni Brigati",
+      "source_id": "B14",
+      "source_title": "Riemann’s Hypothesis and AI: an open letter to society",
+      "source_url": "https://proofsandprompts.com/2026/12/02/riemanns-hypothesis-and-ai-an-open-letter-to-society/",
+      "date": "2026-12-02",
+      "quotes": [
+        "Assuming there are no errors in the formalization or in the compilation, this is a historic moment. On the other hand, it will take an enormous amount of time for the scientific community to understand and absorb something of this magnitude.",
+        "OpenAI, too, has published hundreds of papers (of varying correctness) in recent months, settling entire areas of mathematics.",
+        "Within our community, every paradigm is in question: publication, research, teaching, our very raison d’être.",
+        "Support us, and keep funding our discoveries, and with them university positions for our students and for our colleagues on precarious contracts."
+      ]
+    },
+    {
+      "voice_id": "C01-V01",
+      "speaker_name": "Sam Hopkins",
+      "source_id": "C01",
+      "source_title": "MathOverflow: How to \"humanly understand\" enormous AI math output?",
+      "source_url": "https://mathoverflow.net/questions/518033/how-to-humanly-understand-enormous-ai-math-output",
+      "date": "2026-11-20",
+      "quotes": [
+        "This Lean code has been formally checked and verified, which should give confidence in the correctness of this proof of the GRH.",
+        "But the apparent size of, and lack of exposition for, this AI-produced proof make this seem like a daunting task for any single mathematician."
+      ]
+    },
+    {
+      "voice_id": "C01-V02",
+      "speaker_name": "Timothy Chow",
+      "source_id": "C01",
+      "source_title": "MathOverflow: How to \"humanly understand\" enormous AI math output?",
+      "source_url": "https://mathoverflow.net/questions/518033/how-to-humanly-understand-enormous-ai-math-output",
+      "date": "2026-11-20",
+      "quotes": [
+        "Anyway, the point is, interrogating a frontier model in this fashion seems to be the only feasible way to get started understanding the proof.",
+        "Probably the first order of business is to tease out the \"well-known ideas\" from the new \"not-already-well-known\" ideas."
+      ]
+    },
+    {
+      "voice_id": "C01-V03",
+      "speaker_name": "Will Sawin",
+      "source_id": "C01",
+      "source_title": "MathOverflow: How to \"humanly understand\" enormous AI math output?",
+      "source_url": "https://mathoverflow.net/questions/518033/how-to-humanly-understand-enormous-ai-math-output",
+      "date": "2026-11-20",
+      "quotes": [
+        "For proofs of big conjectures, mathematicans should attain human understanding mainly by working together.",
+        "as I attempted to do for OpenAI's recent upper bound on the unit distance problem (though in that case I now understand more of the proof, which of course is not nearly as long as the RH proof, and hope to eventually produce a more detailed exposition)"
+      ]
+    },
+    {
+      "voice_id": "C05-V01",
+      "speaker_name": "Miroslav Olšák",
+      "source_id": "C05",
+      "source_title": "MathOverflow: After the Lean verification of the Riemann Hypothesis proof, what residual trust assumptions remain against a deliberately adversarial proof author?",
+      "source_url": "https://mathoverflow.net/questions/518109/after-the-lean-verification-of-the-riemann-hypothesis-proof-what-residual-trust",
+      "date": "2026-11-22",
+      "quotes": [
+        "Currently, there is no known exploit to any of the Lean kernels, and it is practically impossible for a bug to be lurking in the con-... unless it for a hardware issue.",
+        "Alpöge also proved certain generalizations, but I am unsure if people looked into the exact generalizations in this paranoid settings"
+      ]
+    },
+    {
+      "voice_id": "C17-V01",
+      "speaker_name": "Andrew Sutherland",
+      "source_id": "C17",
+      "source_title": "Verification files for the Lean proof of the Riemann Hypothesis",
+      "source_url": "https://math.mit.edu/~drew/grh/",
+      "date": "2026-11-21",
+      "quotes": [
+        "All checks have finished.",
+        "The published Lean source compiles without errors, the five headline theorems depend only on the three standard axioms, every module has been replayed through the Lean kernel, two independently written kernels, nanoda and con-leche, accept the full exported proof, and lean4lean accepts every compiled module."
+      ]
+    },
+    {
+      "voice_id": "C18-V01",
+      "speaker_name": "Gareth McCaughan",
+      "source_id": "C18",
+      "source_title": "Hacker News thread: Levent Alpöge comments on his Riemann Hypothesis proof (comment by Gareth McCaughan)",
+      "source_url": "https://news.ycombinator.com/item?id=50620250",
+      "date": "2026-11-23",
+      "quotes": [
+        "So if by \"massive pile of bullshit\" you mean \"something that doesn't really guarantee that GRH is true\" then I'm afraid you're going to have to live with disappointment: it does really seem to have been proved.",
+        "17 million lines of Lean definitely aren't the greatest means of conveying understanding, and no human mathematician is going to have a good time trying to read through them all and figure out what the hell is going on."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "person_id": "abhishek-saha",
+      "name": "Abhishek Saha",
+      "affiliation": "Queen Mary University of London",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/saha.abhishek",
+      "verified_by": ""
+    },
+    {
+      "person_id": "agmai",
+      "name": "Advisory Group on Mathematics and Artificial Intelligence",
+      "affiliation": "Hosted at Institute for Advanced Study (organisation)",
+      "person_class": "other",
+      "math_areas": "whole_field",
+      "coi": "false",
+      "evidence_url": "https://agmai.org/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "ahm",
+      "name": "Association for Human Mathematics",
+      "affiliation": "Association for Human Mathematics (organisation)",
+      "person_class": "other",
+      "math_areas": "whole_field",
+      "coi": "false",
+      "evidence_url": "https://ahmath.org/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "alex-elzenaar",
+      "name": "Alex Elzenaar",
+      "affiliation": "Monash University",
+      "person_class": "adjacent_academic",
+      "math_areas": "geometry_topology;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://aelzenaar.github.io/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "alex-kontorovich",
+      "name": "Alex Kontorovich",
+      "affiliation": "Rutgers University",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/kontorovich.alex-v",
+      "verified_by": ""
+    },
+    {
+      "person_id": "andrew-granville",
+      "name": "Andrew Granville",
+      "affiliation": "Université de Montréal",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/granville.andrew-j",
+      "verified_by": ""
+    },
+    {
+      "person_id": "andrew-sutherland",
+      "name": "Andrew Sutherland",
+      "affiliation": "Massachusetts Institute of Technology",
+      "person_class": "mathematician",
+      "math_areas": "algebra_algebraic_geometry;applied_computational;logic_formal_methods;number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/sutherland.andrew-v",
+      "verified_by": ""
+    },
+    {
+      "person_id": "ankur-moitra",
+      "name": "Ankur Moitra",
+      "affiliation": "Massachusetts Institute of Technology",
+      "person_class": "mathematician",
+      "math_areas": "applied_computational;probability_statistics;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/moitra.ankur",
+      "verified_by": ""
+    },
+    {
+      "person_id": "austin-seipp",
+      "name": "Austin Seipp",
+      "affiliation": "ERSC",
+      "person_class": "industry",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://austinseipp.com",
+      "verified_by": ""
+    },
+    {
+      "person_id": "ben-green",
+      "name": "Ben Green",
+      "affiliation": "University of Oxford",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/green.ben",
+      "verified_by": ""
+    },
+    {
+      "person_id": "ben-tilly",
+      "name": "Ben Tilly",
+      "affiliation": "Not stated (programmer)",
+      "person_class": "industry",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://news.ycombinator.com/user?id=btilly",
+      "verified_by": ""
+    },
+    {
+      "person_id": "brian-conrad",
+      "name": "Brian Conrad",
+      "affiliation": "Stanford University",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/conrad.brian",
+      "verified_by": ""
+    },
+    {
+      "person_id": "carlo-pagano",
+      "name": "Carlo Pagano",
+      "affiliation": "Concordia University; visiting researcher, Google DeepMind",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/pagano.carlo",
+      "verified_by": ""
+    },
+    {
+      "person_id": "chaim-goodman-strauss",
+      "name": "Chaim Goodman-Strauss",
+      "affiliation": "National Museum of Mathematics",
+      "person_class": "mathematician",
+      "math_areas": "geometry_topology;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/goodman-strauss.chaim",
+      "verified_by": ""
+    },
+    {
+      "person_id": "charles-bordenave",
+      "name": "Charles Bordenave",
+      "affiliation": "CNRS / Aix-Marseille University",
+      "person_class": "mathematician",
+      "math_areas": "probability_statistics;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://www.mathgenealogy.org/id.php?id=144854",
+      "verified_by": ""
+    },
+    {
+      "person_id": "chenglong-ma",
+      "name": "Chenglong Ma",
+      "affiliation": "PhD student (institution not confirmed)",
+      "person_class": "adjacent_academic",
+      "math_areas": "number_theory;geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://arxiv.org/abs/2610.10072",
+      "verified_by": ""
+    },
+    {
+      "person_id": "chris-bailey",
+      "name": "Chris Bailey",
+      "affiliation": "Independent developer (nanoda Lean type checker)",
+      "person_class": "other",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://github.com/ammkrn",
+      "verified_by": ""
+    },
+    {
+      "person_id": "christian-jah",
+      "name": "Christian Jäh",
+      "affiliation": "University of Göttingen",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5051410875",
+      "verified_by": ""
+    },
+    {
+      "person_id": "dan-romik",
+      "name": "Dan Romik",
+      "affiliation": "University of California, Davis",
+      "person_class": "mathematician",
+      "math_areas": "combinatorics;probability_statistics",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/romik.dan",
+      "verified_by": ""
+    },
+    {
+      "person_id": "daniel-litt",
+      "name": "Daniel Litt",
+      "affiliation": "University of Toronto",
+      "person_class": "mathematician",
+      "math_areas": "algebra_algebraic_geometry;number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/litt.daniel",
+      "verified_by": ""
+    },
+    {
+      "person_id": "david-andersen",
+      "name": "David Andersen",
+      "affiliation": "Carnegie Mellon University; Enriched Ag",
+      "person_class": "adjacent_academic",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "http://www.cs.cmu.edu/~dga/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "david-bessis",
+      "name": "David Bessis",
+      "affiliation": "none (independent writer)",
+      "person_class": "other",
+      "math_areas": "algebra_algebraic_geometry;geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/bessis.david",
+      "verified_by": ""
+    },
+    {
+      "person_id": "david-white",
+      "name": "David White",
+      "affiliation": "Denison University",
+      "person_class": "mathematician",
+      "math_areas": "geometry_topology;probability_statistics",
+      "coi": "false",
+      "evidence_url": "https://personal.denison.edu/~whiteda/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "davide-castelvecchi",
+      "name": "Davide Castelvecchi",
+      "affiliation": "Nature",
+      "person_class": "journalist",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://www.scientificamerican.com/author/davide-castelvecchi/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "eli-bendersky",
+      "name": "Eli Bendersky",
+      "affiliation": "Not stated on evidence page (software engineer)",
+      "person_class": "industry",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://eli.thegreenplace.net/pages/about",
+      "verified_by": ""
+    },
+    {
+      "person_id": "eric-mccorkle",
+      "name": "Eric McCorkle",
+      "affiliation": "Non-profit (employer not named)",
+      "person_class": "industry",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://indieweb.social/@emc2",
+      "verified_by": ""
+    },
+    {
+      "person_id": "filippo-nuccio",
+      "name": "Filippo A. E. Nuccio",
+      "affiliation": "Université Jean Monnet (Saint-Étienne)",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/nuccio-mortarino-majno-di-capriglio.filippo-alberto-edoardo",
+      "verified_by": ""
+    },
+    {
+      "person_id": "frank-calegari",
+      "name": "Frank Calegari",
+      "affiliation": "University of Chicago",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://www.mathgenealogy.org/id.php?id=59351",
+      "verified_by": ""
+    },
+    {
+      "person_id": "frank-thorne",
+      "name": "Frank Thorne",
+      "affiliation": "University of South Carolina",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5043912491",
+      "verified_by": ""
+    },
+    {
+      "person_id": "franka-waaldijk",
+      "name": "Franka Waaldijk",
+      "affiliation": "Independent (Netherlands)",
+      "person_class": "adjacent_academic",
+      "math_areas": "logic_formal_methods;geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://www.fwaaldijk.nl/mathematics.html",
+      "verified_by": ""
+    },
+    {
+      "person_id": "gareth-mccaughan",
+      "name": "Gareth McCaughan",
+      "affiliation": "Not stated (software/mathematics; formerly Light Blue Optics)",
+      "person_class": "other",
+      "math_areas": "whole_field",
+      "coi": "false",
+      "evidence_url": "http://www.mccaughan.org.uk/g/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "giovanni-brigati",
+      "name": "Giovanni Brigati",
+      "affiliation": "Université de Haute-Alsace",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/brigati.giovanni",
+      "verified_by": ""
+    },
+    {
+      "person_id": "hallie-golden",
+      "name": "Hallie Golden",
+      "affiliation": "The Associated Press",
+      "person_class": "journalist",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://www.bostonglobe.com/2026/11/21/nation/anthropic-worker-solve-math-problems-ai-riemann-hypothesis/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "heba-habib",
+      "name": "Heba Habib",
+      "affiliation": "Al Jazeera",
+      "person_class": "journalist",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://www.aljazeera.com/author/heba-habib",
+      "verified_by": ""
+    },
+    {
+      "person_id": "hector-pasten",
+      "name": "Hector Pasten",
+      "affiliation": "Pontifical Catholic University of Chile",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/pasten.hector-v",
+      "verified_by": ""
+    },
+    {
+      "person_id": "james-maynard",
+      "name": "James Maynard",
+      "affiliation": "University of Oxford",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/maynard.james",
+      "verified_by": ""
+    },
+    {
+      "person_id": "james-stanley",
+      "name": "James Stanley",
+      "affiliation": "Not stated (software developer and blogger)",
+      "person_class": "other",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://incoherency.co.uk/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "jeremy-avigad",
+      "name": "Jeremy Avigad",
+      "affiliation": "Carnegie Mellon University (Institute for Computer-Aided Reasoning in Mathematics)",
+      "person_class": "mathematician",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/avigad.jeremy",
+      "verified_by": ""
+    },
+    {
+      "person_id": "jeremy-kun",
+      "name": "Jeremy Kun",
+      "affiliation": "Google",
+      "person_class": "industry",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "https://jeremykun.com/about/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "jialong-deng",
+      "name": "Jialong Deng",
+      "affiliation": "Independent (formerly Tsinghua YMSC; Oberwolfach Leibniz fellow)",
+      "person_class": "mathematician",
+      "math_areas": "geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://sites.google.com/view/jialongdeng",
+      "verified_by": ""
+    },
+    {
+      "person_id": "johan-commelin",
+      "name": "Johan Commelin",
+      "affiliation": "Mathlib Initiative (director)",
+      "person_class": "mathematician",
+      "math_areas": "logic_formal_methods;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/commelin.johan-m",
+      "verified_by": ""
+    },
+    {
+      "person_id": "john-carlos-baez",
+      "name": "John Carlos Baez",
+      "affiliation": "University of California, Riverside",
+      "person_class": "mathematician",
+      "math_areas": "geometry_topology;algebra_algebraic_geometry;applied_computational",
+      "coi": "false",
+      "evidence_url": "https://www.mathgenealogy.org/id.php?id=25152",
+      "verified_by": ""
+    },
+    {
+      "person_id": "jordan-ellenberg",
+      "name": "Jordan Ellenberg",
+      "affiliation": "University of Wisconsin–Madison",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/ellenberg.jordan-s",
+      "verified_by": ""
+    },
+    {
+      "person_id": "joseph-howlett",
+      "name": "Joseph Howlett",
+      "affiliation": "Scientific American",
+      "person_class": "journalist",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://www.scientificamerican.com/author/joseph-howlett/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "joshua-p-swanson",
+      "name": "Joshua P. Swanson",
+      "affiliation": "IDA Center for Communications Research, La Jolla",
+      "person_class": "mathematician",
+      "math_areas": "combinatorics",
+      "coi": "false",
+      "evidence_url": "http://www.jpswanson.org",
+      "verified_by": ""
+    },
+    {
+      "person_id": "kevin-buzzard",
+      "name": "Kevin Buzzard",
+      "affiliation": "Imperial College London",
+      "person_class": "mathematician",
+      "math_areas": "logic_formal_methods;number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/buzzard.kevin",
+      "verified_by": ""
+    },
+    {
+      "person_id": "konstantin-kakaes",
+      "name": "Konstantin Kakaes",
+      "affiliation": "Quanta Magazine",
+      "person_class": "journalist",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://www.quantamagazine.org/authors/konstantin-kakaes/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "lean-fro-mathlib",
+      "name": "Lean FRO and Mathlib Initiative",
+      "affiliation": "Lean Focused Research Organization; Mathlib Initiative (organisations)",
+      "person_class": "other",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "levent-alpoge",
+      "name": "Levent Alpöge",
+      "affiliation": "Anthropic (member of technical staff); junior fellow, Harvard Society of Fellows",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;combinatorics",
+      "coi": "true",
+      "evidence_url": "https://alpo.ge/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "maksym-radziwill",
+      "name": "Maksym Radziwiłł",
+      "affiliation": "New York University",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/radziwill.maksym",
+      "verified_by": ""
+    },
+    {
+      "person_id": "manjul-bhargava",
+      "name": "Manjul Bhargava",
+      "affiliation": "Princeton University; President, National Museum of Mathematics",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/bhargava.manjul",
+      "verified_by": ""
+    },
+    {
+      "person_id": "martin-bridson",
+      "name": "Martin Bridson",
+      "affiliation": "University of Oxford; President, Clay Mathematics Institute",
+      "person_class": "mathematician",
+      "math_areas": "algebra_algebraic_geometry;geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/bridson.martin-r",
+      "verified_by": ""
+    },
+    {
+      "person_id": "michael-harris",
+      "name": "Michael Harris",
+      "affiliation": "Columbia University",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://www.mathgenealogy.org/id.php?id=22503",
+      "verified_by": ""
+    },
+    {
+      "person_id": "mihalis-dafermos",
+      "name": "Mihalis Dafermos",
+      "affiliation": "Princeton University",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde;geometry_topology",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/dafermos.mihalis",
+      "verified_by": ""
+    },
+    {
+      "person_id": "miroslav-olsak",
+      "name": "Miroslav Olšák",
+      "affiliation": "University of Cambridge (per OpenAlex)",
+      "person_class": "adjacent_academic",
+      "math_areas": "logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5028924645",
+      "verified_by": ""
+    },
+    {
+      "person_id": "national-museum-of-mathematics",
+      "name": "National Museum of Mathematics",
+      "affiliation": "National Museum of Mathematics",
+      "person_class": "other",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://youtu.be/voDtZqijetw",
+      "verified_by": ""
+    },
+    {
+      "person_id": "nik-weaver",
+      "name": "Nik Weaver",
+      "affiliation": "Washington University in St. Louis",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde;logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5080013038",
+      "verified_by": ""
+    },
+    {
+      "person_id": "openai",
+      "name": "OpenAI",
+      "affiliation": "OpenAI",
+      "person_class": "other",
+      "math_areas": "",
+      "coi": "true",
+      "evidence_url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "pace-nielsen",
+      "name": "Pace Nielsen",
+      "affiliation": "Brigham Young University",
+      "person_class": "mathematician",
+      "math_areas": "algebra_algebraic_geometry",
+      "coi": "false",
+      "evidence_url": "https://mathdept.byu.edu/~pace/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "rafael-pass",
+      "name": "Rafael Pass",
+      "affiliation": "Cornell Tech; Tel Aviv University",
+      "person_class": "adjacent_academic",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5081609749",
+      "verified_by": ""
+    },
+    {
+      "person_id": "richard-demillo",
+      "name": "Richard DeMillo",
+      "affiliation": "Georgia Institute of Technology",
+      "person_class": "adjacent_academic",
+      "math_areas": "applied_computational;logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5013154522",
+      "verified_by": ""
+    },
+    {
+      "person_id": "richard-lipton",
+      "name": "Richard Lipton",
+      "affiliation": "Georgia Institute of Technology",
+      "person_class": "adjacent_academic",
+      "math_areas": "applied_computational;combinatorics",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5109812838",
+      "verified_by": ""
+    },
+    {
+      "person_id": "robin-houston",
+      "name": "Robin Houston",
+      "affiliation": "Not stated (co-founder of Flourish)",
+      "person_class": "industry",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://news.ycombinator.com/user?id=robinhouston",
+      "verified_by": ""
+    },
+    {
+      "person_id": "sam-hopkins",
+      "name": "Sam Hopkins",
+      "affiliation": "Howard University",
+      "person_class": "mathematician",
+      "math_areas": "combinatorics",
+      "coi": "false",
+      "evidence_url": "http://samuelfhopkins.com/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "simon-dedeo",
+      "name": "Simon DeDeo",
+      "affiliation": "Carnegie Mellon University; Santa Fe Institute",
+      "person_class": "adjacent_academic",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "https://www.cmu.edu/dietrich/sds/people/faculty/simon-dedeo.html",
+      "verified_by": ""
+    },
+    {
+      "person_id": "simon-willison",
+      "name": "Simon Willison",
+      "affiliation": "Independent open source developer",
+      "person_class": "industry",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://simonwillison.net/about/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "stanley-yao-xiao",
+      "name": "Stanley Yao Xiao",
+      "affiliation": "University of Northern British Columbia",
+      "person_class": "mathematician",
+      "math_areas": "number_theory",
+      "coi": "false",
+      "evidence_url": "https://sites.google.com/view/stanleyyaoxiao",
+      "verified_by": ""
+    },
+    {
+      "person_id": "stephen-wolfram",
+      "name": "Stephen Wolfram",
+      "affiliation": "Wolfram Research (founder and CEO)",
+      "person_class": "industry",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/wolfram.stephen",
+      "verified_by": ""
+    },
+    {
+      "person_id": "terence-tao",
+      "name": "Terence Tao",
+      "affiliation": "University of California, Los Angeles",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde;combinatorics;number_theory",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/tao.terence-c",
+      "verified_by": ""
+    },
+    {
+      "person_id": "the-pretrained-pod",
+      "name": "The Pretrained Pod (hosts Pierce Freeman and Richard Diehl Martinez)",
+      "affiliation": "",
+      "person_class": "other",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://youtu.be/DHNFtd0yfds",
+      "verified_by": ""
+    },
+    {
+      "person_id": "thomas-ahle",
+      "name": "Thomas Ahle",
+      "affiliation": "Not confirmed (industry; OpenAlex last lists Meta)",
+      "person_class": "industry",
+      "math_areas": "applied_computational",
+      "coi": "false",
+      "evidence_url": "https://thomasahle.com",
+      "verified_by": ""
+    },
+    {
+      "person_id": "thomas-ptacek",
+      "name": "Thomas Ptacek",
+      "affiliation": "Fly.io",
+      "person_class": "industry",
+      "math_areas": "",
+      "coi": "false",
+      "evidence_url": "https://sockpuppet.org/me/",
+      "verified_by": ""
+    },
+    {
+      "person_id": "timothy-chow",
+      "name": "Timothy Chow",
+      "affiliation": "Princeton, NJ (per OpenAlex; employer not confirmed)",
+      "person_class": "mathematician",
+      "math_areas": "combinatorics;logic_formal_methods",
+      "coi": "false",
+      "evidence_url": "https://openalex.org/A5111797947",
+      "verified_by": ""
+    },
+    {
+      "person_id": "tristan-buckmaster",
+      "name": "Tristan Buckmaster",
+      "affiliation": "New York University (Courant Institute)",
+      "person_class": "mathematician",
+      "math_areas": "analysis_pde",
+      "coi": "true",
+      "evidence_url": "https://zbmath.org/authors/buckmaster.tristan",
+      "verified_by": ""
+    },
+    {
+      "person_id": "ursula-martin",
+      "name": "Ursula Martin",
+      "affiliation": "University of Oxford",
+      "person_class": "mathematician",
+      "math_areas": "logic_formal_methods;applied_computational",
+      "coi": "false",
+      "evidence_url": "https://zbmath.org/authors/martin.ursula",
+      "verified_by": ""
+    },
+    {
+      "person_id": "will-sawin",
+      "name": "Will Sawin",
+      "affiliation": "Princeton University",
+      "person_class": "mathematician",
+      "math_areas": "number_theory;algebra_algebraic_geometry;combinatorics",
+      "coi": "false",
+      "evidence_url": "http://williamsawin.com",
+      "verified_by": ""
+    }
+  ],
+  "taxonomy": {
+    "areas": [
+      "number_theory",
+      "combinatorics",
+      "algebra_algebraic_geometry",
+      "analysis_pde",
+      "geometry_topology",
+      "probability_statistics",
+      "logic_formal_methods",
+      "applied_computational",
+      "math_education",
+      "whole_field"
+    ],
+    "activities": [
+      "conjecture",
+      "proof",
+      "verification",
+      "refereeing",
+      "teaching",
+      "publishing",
+      "careers_training"
+    ],
+    "person_classes": [
+      "mathematician",
+      "adjacent_academic",
+      "journalist",
+      "industry",
+      "other"
+    ]
+  }
+}

@@ -25,5 +25,9 @@
   "claims_llm_vs_gold": {
     "status": "pending",
     "n_voices": 0
+  },
+  "claims_human_human": {
+    "status": "pending",
+    "n_voices": 0
   }
 }

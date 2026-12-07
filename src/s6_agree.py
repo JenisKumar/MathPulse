@@ -16,7 +16,7 @@ import random
 import pandas as pd
 from sklearn.metrics import cohen_kappa_score
 
-from .common import DATA, OUT, config, read_csv, read_jsonl, stage_log, write_csv, write_json
+from .common import DATA, OUT, WEB_DATA, config, read_csv, read_json, read_jsonl, stage_log, write_csv, write_json
 
 GOLD = DATA / "gold"
 SENT_PATH = GOLD / "sentiment_gold.csv"
@@ -84,6 +84,41 @@ def build_templates(voices: list[dict], claims: list[dict]) -> None:
                                 for vid in sorted(claim_voices)]), CLAIM_PATH)
 
 
+def export_review_tasks(voices: list[dict], claims: list[dict]) -> None:
+    """Blind task list for the website's /annotate page (no LLM sentiment, stance or tags).
+
+    Annotators see who spoke, where, and the verified verbatim quotes, then label in the browser
+    and download a CSV that `python -m src.import_review` merges into data/gold/ and people.csv.
+    """
+    sources = {r["source_id"]: r for r in read_csv(DATA / "sources.csv").to_dict("records")}
+    people = read_csv(DATA / "people.csv").fillna("").to_dict("records")
+    vmap = {v["voice_id"]: v for v in voices}
+    quotes: dict[str, list[str]] = {}
+    for c in claims:
+        quotes.setdefault(c["voice_id"], []).append(c["quote"])
+
+    def task(vid: str) -> dict:
+        v = vmap[vid]
+        s = sources[v["source_id"]]
+        return {"voice_id": vid, "speaker_name": v["speaker_name"], "source_id": v["source_id"],
+                "source_title": s["title"], "source_url": s["url"], "date": s["date"],
+                "quotes": quotes.get(vid, [])}
+
+    sent = read_csv(SENT_PATH)
+    cg = read_csv(CLAIM_PATH)
+    cfg = config()
+    payload = {
+        "sentiment": [task(v) for v in sent.voice_id if v in vmap],
+        "claims": [task(v) for v in dict.fromkeys(cg.voice_id) if v in vmap],
+        "people": [{k: p[k] for k in ("person_id", "name", "affiliation", "person_class", "math_areas",
+                                       "coi", "evidence_url", "verified_by")} for p in people],
+        "taxonomy": {"areas": cfg["taxonomy"]["areas"], "activities": cfg["taxonomy"]["activities"],
+                     "person_classes": cfg["taxonomy"]["person_classes"]},
+    }
+    WEB_DATA.mkdir(parents=True, exist_ok=True)
+    write_json(payload, WEB_DATA / "review_tasks.json")
+
+
 def _ints(series: pd.Series) -> list[int | None]:
     return [int(x) if str(x).strip().lstrip("-").isdigit() else None for x in series]
 
@@ -92,6 +127,7 @@ def run() -> dict:
     voices = read_jsonl(OUT / "voices.jsonl")
     claims = read_jsonl(OUT / "claims.jsonl")
     build_templates(voices, claims)
+    export_review_tasks(voices, claims)
     vmap = {v["voice_id"]: v for v in voices}
     result: dict = {"llm_vs_vader_all": sentiment_metrics([v["sentiment"] for v in voices],
                                                          [v["baseline_sentiment"] for v in voices])}
@@ -118,5 +154,7 @@ def run() -> dict:
         if c["impact"] and c["voice_id"] in gold_t:
             pred_t.setdefault(c["voice_id"], set()).add((c["area"], c["activity"], c["impact"]))
     result["claims_llm_vs_gold"] = micro_f1(pred_t, gold_t) if gold_t else {"status": "pending", "n_voices": 0}
+    hh_path = OUT / "claims_human_human.json"
+    result["claims_human_human"] = read_json(hh_path) if hh_path.exists() else {"status": "pending", "n_voices": 0}
     write_json(result, OUT / "agreement.json")
     return stage_log("S6_agree", len(voices), len(labelled), 0, gold_labelled=len(labelled))

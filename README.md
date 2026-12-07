@@ -47,7 +47,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 cd web && npm install
 npm run build                                    # validates bundle.json against the Zod contract, static export to web/out
 npm start                                        # serves web/out on http://localhost:3000
-npm test                                         # Vitest unit tests;  npm run e2e for the Playwright smoke test
+npm test                                         # Vitest unit tests
+PW_CHANNEL=chrome npm run e2e                    # Playwright smoke tests (uses installed Chrome)
 ```
 
 Source texts are **not committed** (copyright): `data/manual_text/` and `data/text/` are git-ignored.
@@ -95,11 +96,19 @@ Documentation: [RUBRIC.md](RUBRIC.md) · [REPORT.md](REPORT.md) · [FAILED_ATTEM
 ## Hand-checked sample (to do before the demo)
 
 `data/gold/sentiment_gold.csv` holds 25 voices (13 mathematicians, 12 others, seed 7), and
-`data/gold/claims_gold.csv` holds 15 voices for claim tags. The templates are **blind**: they contain the
-source URL and speaker, not the LLM's label. Two members who did not write the prompt fill `annotator_1`
-and `annotator_2` independently, then reconcile into `gold`. Then run `python -m src.run s6 s7`. The
-Register page shows human–human, LLM–gold and VADER–gold agreement (raw, κ 3-class, quadratic-weighted
-κ) and claim micro-F1. Until then, only the LLM-vs-VADER comparison is shown.
+`data/gold/claims_gold.csv` holds 15 voices for claim tags. The sample is **blind**: annotators see the
+speaker, the source and the verified quotes, never the LLM's label.
+
+1. Two members who did not write the prompt each open the site's **Hand check** page (`/annotate/`, works
+   on a phone over the shared Wi-Fi link), enter their name and label the three tabs: sentiment (25),
+   claim tags (15) and people (confirm each person's class against the evidence link). Labels are saved
+   in the browser as you go; **Download CSV** when done.
+2. `python -m src.import_review review_a.csv review_b.csv` fills `annotator_1`/`annotator_2`, sets `gold`
+   where they agree, prints the disagreements to reconcile by discussion (edit `gold`), writes claim tags
+   and fills `verified_by` in `data/people.csv`.
+3. `python -m src.run s5 s6 s7` and rebuild the site. The Register page then shows human–human, LLM–gold
+   and VADER–gold agreement (raw, κ 3-class, quadratic-weighted κ) and claim micro-F1 (human–human and
+   LLM–gold). Until then, only the LLM-vs-VADER comparison is shown.
 
 ## Human verification still required
 

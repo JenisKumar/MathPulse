@@ -32,7 +32,9 @@ export default function RegisterPage() {
     ["VADER baseline vs gold", ag.vader_vs_gold as M],
     ["LLM vs VADER (all voices, no labels needed)", ag.llm_vs_vader_all as M],
   ];
-  const claimsAg = ag.claims_llm_vs_gold as { micro_f1?: number; n_voices?: number; status?: string } | undefined;
+  type F1 = { micro_f1?: number; n_voices?: number; status?: string } | undefined;
+  const claimsAg = ag.claims_llm_vs_gold as F1;
+  const claimsHH = ag.claims_human_human as F1;
   const pts = b.rubric.points;
   return (
     <div className="space-y-6">
@@ -116,16 +118,32 @@ export default function RegisterPage() {
                     )}
                   </tr>
                 ))}
-                <tr className="border-t border-border">
-                  <td className="py-1.5">Claim tags micro-F1 (area, activity, impact)</td>
-                  <td colSpan={5} className="py-1.5 text-right tabular-nums">
-                    {claimsAg?.micro_f1 !== undefined
-                      ? `${fmt(claimsAg.micro_f1)} on ${claimsAg.n_voices} voices`
-                      : "pending human labels (data/gold/claims_gold.csv)"}
-                  </td>
-                </tr>
+                {(
+                  [
+                    ["Claim tags micro-F1, human vs human", claimsHH],
+                    ["Claim tags micro-F1, LLM vs gold (area, activity, impact)", claimsAg],
+                  ] as [string, F1][]
+                ).map(([k, f]) => (
+                  <tr key={k} className="border-t border-border">
+                    <td className="py-1.5">{k}</td>
+                    <td colSpan={5} className="py-1.5 text-right tabular-nums">
+                      {f?.micro_f1 !== undefined
+                        ? `${fmt(f.micro_f1)} on ${f.n_voices} voices`
+                        : "pending human labels (data/gold/claims_gold.csv)"}
+                    </td>
+                  </tr>
+                ))}
               </tbody>
             </table>
+            {(ag.gold_labelled ?? 0) === 0 && (
+              <p className="mt-3 text-sm">
+                Label the blind sample on the{" "}
+                <a className="font-medium text-accent underline" href="/annotate/">
+                  Hand check
+                </a>{" "}
+                page, then run <code className="rounded bg-muted px-1">python -m src.import_review</code>.
+              </p>
+            )}
           </CardBody>
         </Card>
       </div>

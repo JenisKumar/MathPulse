@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/explore/", label: "R3 Sources & People" },
   { href: "/brief/", label: "Decision brief" },
   { href: "/register/", label: "Register" },
+  { href: "/annotate/", label: "Hand check" },
 ];
 
 export function Nav() {

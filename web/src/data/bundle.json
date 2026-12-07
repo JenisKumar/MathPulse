@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T09:45:07+00:00",
+  "generated_at": "2026-12-07T09:52:57+00:00",
   "config": {
     "llm": {
       "provider": "agent",
@@ -13882,6 +13882,10 @@
     "claims_llm_vs_gold": {
       "status": "pending",
       "n_voices": 0
+    },
+    "claims_human_human": {
+      "status": "pending",
+      "n_voices": 0
     }
   },
   "stage_log": {
@@ -13943,14 +13947,14 @@
     "S7_aggregate": {
       "stage": "S7_aggregate",
       "in": 90,
-      "out": 38,
+      "out": 39,
       "dropped": 0,
-      "r2_rows": 38,
+      "r2_rows": 39,
       "r2_status": {
-        "impacted": 8,
+        "impacted": 9,
         "not_impacted": 0,
-        "contested": 3,
-        "insufficient": 6
+        "contested": 4,
+        "insufficient": 4
       }
     }
   },
